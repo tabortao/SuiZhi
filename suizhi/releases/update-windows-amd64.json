@@ -1,0 +1,23 @@
+{
+  "version": "0.12.3",
+  "notes": "### Added\n\n- 新增 GitHub 备用更新源：GitCode 限流时自动切换，并经加速中转下载。\n- 发版脚本将全部发布内容同步镜像到 GitHub 仓库与 Release。\n\n### Changed\n\n- 系统设置「自动更新」改为「更新」，「查看更新内容」改为「更新日志」。\n- 更新日志弹窗仅显示最近 5 个版本。\n- 自动更新改为每天最多检查一次，手动「检查更新」不受限制。\n\n### Fixed\n\n- 更新检查遇 429 限流自动等待重试，失败时提示「更新源暂时限流」。\n- 修复 release.bat、build.bat 换行符错误导致的乱码报错。",
+  "date": "2026-12-08T08:08:24Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.3/suizhi-0.12.3-windows-amd64.tar.gz",
+  "size": 53413245,
+  "signature": "+ydw5eZUnZJZl/J4ImtLOzO6B2K9EMzu31q6GqzjIt8+aKTnjBmHpdD+EbcTyqWP6BVGjyll8h07ypfqZvnSBg==",
+  "deltas": [
+    {
+      "from": "0.12.2",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.3/suizhi-0.12.2-to-0.12.3-windows-amd64.delta",
+      "size": 400360,
+      "signature": "rxdm60cITJiy2aX3SZZMNBBIXyQZKXCV5patytCY2IGHFcDbL1Y5xKws+D7ovZ8AAYX8NebbiI2mmp43jNi2Dg=="
+    },
+    {
+      "from": "0.12.1",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.3/suizhi-0.12.1-to-0.12.3-windows-amd64.delta",
+      "size": 759872,
+      "signature": "yuK8XRrAf8C5HuVLMB8ZT8vu+0BieSTF4o3eniwHt1atsxeEkilU7Itb8tOvI4TYxcWem0F6FFgPNryEf7SkCQ=="
+    }
+  ],
+  "previous": []
+}
