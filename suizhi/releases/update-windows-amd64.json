@@ -1,29 +1,9 @@
 {
   "version": "0.12.5",
-  "notes": "### Changed\n\n- 标题栏左侧图标换成与软件图标一致的品牌标识。\n- 系统设置「Word 导出」的说明文字收进标题旁的 ⓘ 悬浮气泡，点击可展开。\n\n### Fixed\n\n- 修复正文字号为「跟随模板」时右侧预览文字消失的问题。",
-  "date": "2026-12-09T03:15:13Z",
+  "notes": "### Changed\n\n- 标题栏左侧图标换成与软件图标一致的品牌标识。\n- 系统设置「Word 导出」的说明文字收进标题旁的 ⓘ 悬浮气泡，点击可展开。\n\n### Fixed\n\n- 修复正文字号为「跟随模板」时右侧预览文字消失的问题。\n- 修复 MinerU 将题图标为 chart 类型时该图片丢失的问题。",
+  "date": "2026-12-09T03:36:23Z",
   "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.5/suizhi-0.12.5-windows-amd64.tar.gz",
-  "size": 53425944,
-  "signature": "+DIPFc8PzGoMlNlBXuioyk2u2I3jSr2rc86ZA4pb3unsjofFlonAAftcK4SDm91rWVXb7phvFLEjDLkXhr/nDw==",
-  "deltas": [
-    {
-      "from": "0.12.4",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.5/suizhi-0.12.4-to-0.12.5-windows-amd64.delta",
-      "size": 196271,
-      "signature": "pH4IBglJ8wrSy2gBTz8JNf/DTZ6WcTOh4WxskNrAzeuoMZb9H+PPKSG3u12fOEpXjENjHyKgu1bL9FuUhfQJAA=="
-    },
-    {
-      "from": "0.12.3",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.5/suizhi-0.12.3-to-0.12.5-windows-amd64.delta",
-      "size": 792986,
-      "signature": "O1aS28eUSSYdDh+hFR+pAjxRfoKSSAK+ZcArAyfFrmIEEgcU2yb+wAdcGETwBSFuHV9JTx1TA6vTitgsakKzBw=="
-    },
-    {
-      "from": "0.12.2",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.5/suizhi-0.12.2-to-0.12.5-windows-amd64.delta",
-      "size": 845881,
-      "signature": "caLQgH9fFr/oqNm1wfDrj6Oyb3rEQ1eJlRLupEMMeelvzlK/hn0+ShZ0L3tmloHAlbd7A/XhML6iaZ7dMpWZDw=="
-    }
-  ],
+  "size": 53426223,
+  "signature": "lnVbhJsGIk2RH/2MIA2xUQ1CwcX/YvYFpnluTV5v+yd+4dCTvNCtDyU9+ADUxxGr5AJY1x2usw3PEdYYLNzwDA==",
   "previous": []
 }
