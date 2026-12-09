@@ -15,6 +15,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- 修正 README 中 GitCode 发布页链接格式，改为可访问的 `/releases/<tag>`。
+
 ## [0.12.5] - 2026-12-09
 
 ### Changed
