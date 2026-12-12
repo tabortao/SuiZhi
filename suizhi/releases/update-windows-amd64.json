@@ -1,36 +1,42 @@
 {
-  "version": "0.12.7",
-  "notes": "### Added\n\n- 切题录题新增「遮挡」框选：版面白色填充、识别时按白色处理，标签仅在悬停提示，可随时删除。\n- 切题录题题目卡底部按框选顺序显示「T 文字 / 图 图片」区域标签，可直接删除未锁定区域。\n- 切题录题同一题多个文字区域按顺序识别后，合并整体题干交 AI 统一判定题型并组织题干与选项。\n- 切题录题新增默认课程/年级/学期/学科/教材版本设置，后续新增题目自动套用，也可对选中题目一并应用。\n- 切题录题每道已识别题可合并查看其识别用的截图，便于核对。\n\n### Changed\n\n- 切题录题已识别题目的框选区域自动锁定（不再显示删除），删除对应题目后区域随之删除。\n- 切题录题题目卡按创建顺序编号，新增「添加题目」始终排在最后。\n- 切题录题右侧题目列表滚动到顶部/底部再滚可自动翻页。\n\n### Fixed\n\n- 修复切题录题编辑题目保存后卡片仍显示旧内容的问题，改为替换数组元素立即刷新。\n- 修复切题录题点击左侧选区偶发跳错题目卡的问题，改为按列表自身位置定位。",
-  "date": "2026-12-11T13:35:39Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.7/suizhi-0.12.7-windows-amd64.tar.gz",
-  "size": 57302422,
-  "signature": "C+Yg2y+bK/oSO43uiNgQLEVsO2ZDCjxDbO0KWBSec2EtNQnKTYItEBNW5Y+wAWdbCzkM5MrJALQSO5OcwyygCg==",
+  "version": "0.12.8",
+  "notes": "### Added\n\n- 网页版开放试题编辑与切题录题：局域网用户通过浏览器上传文件，识别与数据统一由主机处理。\n- 激活码新增网页版授权等级（不开放/基础/完整），激活器可独立设置，桌面授权不受影响。\n- 切题录题默认课程设置新增年份、地区、来源，可统一设置并批量应用到已选题目。\n\n### Changed\n\n- 网页版授权默认不开放，旧激活码需重新授权才能开放网页版，并新增同时在线人数限制（默认 2 人）。\n- 网页版按账号在主机分别保存试卷草稿，识别图片与导出文件均通过主机服务访问和下载。\n- 网页版改为继承主机真实激活状态与授权模块，不再固定显示已激活。\n- 题目图片统一按运行环境转换地址，网页端可正常显示主机图片，网页录入的图片桌面端也可显示。\n- 点击切题录题右侧题目时，左侧对应选区显示黄色虚线高亮，便于快速定位。\n- 启动时缓存迁移、过期会话清理与更新检查改为后台执行，加快首屏显示。\n- 软件默认进入试题录入页面，首屏不再等待设置与授权接口返回。\n- 主机服务默认关闭，未开通网页版授权的激活码不可开启并提示所需权限。\n\n### Fixed\n\n- 修复激活器默认窗口过小导致内容显示不全的问题，并放大默认窗口、支持滚动。\n- 修复网页端识别页面缩略图加载失败的问题，识别进度中的图片地址统一按环境转换。",
+  "date": "2026-12-12T13:24:25Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.8/suizhi-0.12.8-windows-amd64.tar.gz",
+  "size": 57326470,
+  "signature": "sdjHyrM+pxptMFtTcMAl70nLgjnNApLIVBU6Hqjr+OqwfPUZC1IEdNQpP8q98wWvJi56UTCsMCoI5j/njR/nBw==",
   "deltas": [
     {
+      "from": "0.12.7",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.8/suizhi-0.12.7-to-0.12.8-windows-amd64.delta",
+      "size": 1506840,
+      "signature": "hN4Dc62DMlC6dH+D03NCBdMQwco3QrLtewmS/tYgwRVWV9GOtYJFHHLBeHY4s3iLN6a8zzN56AZW18ejfkJ1DA=="
+    },
+    {
       "from": "0.12.6",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.7/suizhi-0.12.6-to-0.12.7-windows-amd64.delta",
-      "size": 983584,
-      "signature": "LhU/nd1s1emUF5QFkTP0QXYFXb63klwmgTgqfOhMbdM+F5qxX9GoK34Zo6KN6AsA55qePyg/gsbIJjFm2XB0AA=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.8/suizhi-0.12.6-to-0.12.8-windows-amd64.delta",
+      "size": 1530419,
+      "signature": "rv6SgrgSFv8FDOrB6Znw1OAFvNOkg12Pt+KoL9W2JoBlKnCxlxQSV48Bf/YxyfXgTFT8ElRXqUG/6IJcWOF5Ag=="
     },
     {
       "from": "0.12.5",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.7/suizhi-0.12.5-to-0.12.7-windows-amd64.delta",
-      "size": 5265868,
-      "signature": "9ymIPDLsdGyp9DyVYijR0V5MQ9zHfZmJQVX8/tfJ686K2Ev2ko/EdcZX94ffyZRaGOn25OmGxhWLMvzrDYIFCg=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.8/suizhi-0.12.5-to-0.12.8-windows-amd64.delta",
+      "size": 5294506,
+      "signature": "cTf/ZmvaupgHtXlSirgExpm2EhVXetoLGifveNBmHSH2LVcldg5COeQmyRXlth6iHdcE16VCzv0NsdBWxMLXDw=="
     }
   ],
   "previous": [
+    {
+      "version": "0.12.7",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.7/suizhi-0.12.7-windows-amd64.tar.gz",
+      "size": 57302422,
+      "signature": "C+Yg2y+bK/oSO43uiNgQLEVsO2ZDCjxDbO0KWBSec2EtNQnKTYItEBNW5Y+wAWdbCzkM5MrJALQSO5OcwyygCg=="
+    },
     {
       "version": "0.12.6",
       "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.6/suizhi-0.12.6-windows-amd64.tar.gz",
       "size": 57286381,
       "signature": "vWIwcY/+N951gngCe8KaVY7aJe1U9Z/39u8/i3uSSdDDxPhZyliZen/7iENat/9CI4HRPhEDWrCWFuuNTQluAQ=="
-    },
-    {
-      "version": "0.12.5",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.5/suizhi-0.12.5-windows-amd64.tar.gz",
-      "size": 53426223,
-      "signature": "lnVbhJsGIk2RH/2MIA2xUQ1CwcX/YvYFpnluTV5v+yd+4dCTvNCtDyU9+ADUxxGr5AJY1x2usw3PEdYYLNzwDA=="
     }
   ]
 }
