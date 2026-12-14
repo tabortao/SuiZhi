@@ -4,13 +4,13 @@
   "plugins": [
     {
       "id": "suizhi-oar-ocr",
-      "name": "本地OCR（OCR离线）",
+      "name": "本地OCR（OAR离线）",
       "kind": "sidecar",
       "version": "0.2.0",
       "protocol": 1,
       "minAppVersion": "0.12.8",
-      "sizeBytes": 18104180,
-      "sha256": "eb9add22e1b8e1a2b334cc218410e363992e856ff089d63859e4709a4f7e42eb",
+      "sizeBytes": 18104179,
+      "sha256": "823cf04652a1d14263108929a9608fb21eacbdd7f1dce3b0ce8d44c712f358f8",
       "urls": [
         "https://gitcode.com/tabortao/SuiZhi/releases/download/plugin-suizhi-oar-ocr-0.2.0/suizhi-oar-ocr-0.2.0-win-x64.zip",
         "https://github.com/tabortao/SuiZhi/releases/download/plugin-suizhi-oar-ocr-0.2.0/suizhi-oar-ocr-0.2.0-win-x64.zip"
