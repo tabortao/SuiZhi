@@ -9,11 +9,11 @@
       "version": "0.1.1",
       "protocol": 1,
       "minAppVersion": "0.12.8",
-      "sizeBytes": 18106882,
-      "sha256": "c21be3bb27d2f53006bae5bf4df5c8c9b1150d9b58c522a5dd24a61a2424b5b7",
+      "sizeBytes": 18106509,
+      "sha256": "ddfc0cefbeb71f000ba29785064ab5c0214edbf3714e16fb96504b5c9492591d",
       "urls": [
-        "https://gitcode.com/tabortao/SuiZhi/releases/download/v0.12.10/oar-ocr-0.1.1-win-x64-20261214.zip",
-        "https://github.com/tabortao/SuiZhi/releases/download/v0.12.10/oar-ocr-0.1.1-win-x64-20261214.zip"
+        "https://gitcode.com/tabortao/SuiZhi/releases/download/plugin-oar-ocr-0.1.1/oar-ocr-0.1.1-win-x64.zip",
+        "https://github.com/tabortao/SuiZhi/releases/download/plugin-oar-ocr-0.1.1/oar-ocr-0.1.1-win-x64.zip"
       ],
       "notes": "离线识别试卷，支持版面、公式与表格；首次使用需下载模型（快速档约 871 MB）"
     }
