@@ -1,28 +1,22 @@
 {
-  "version": "0.12.9",
-  "notes": "### Added\n\n- 新增插件系统：系统设置「扩展 → 插件」可下载、更新、卸载扩展，插件与模型均不随安装包分发。\n- 插件页可下载「本地 OCR（离线）」引擎：断网也能识别版面、公式与表格，选好模型档位即可使用。\n- 识别引擎的密钥输入框旁新增「如何申请？」图文引导，含 DeepSeek、通义千问、MinerU、PaddleOCR-VL 的申请地址与步骤。\n- 学生档案支持自定义头像，未设置时按性别显示不同的内置头像。\n\n### Changed\n\n- 学生卡片操作改为悬停显示编辑与删除图标，删除需输入账号密码确认。",
-  "date": "2026-12-14T03:19:52Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.9/suizhi-0.12.9-windows-amd64.tar.gz",
-  "size": 57875214,
-  "signature": "vpdeHKT3UYL4SfpUwAb6Q+0Y6TTBIhTCejzMNxhDyjxYSE5/Or6WS2QWdzKRRI6uACwCLOPUM/nAkVbssUXQAw==",
+  "version": "0.12.11",
+  "notes": "### Added\n\n- 插件页支持在快速档与精度档之间切换，未下载的档位可直接下载。\n- 托盘右键菜单新增「重启软件」。\n\n### Changed\n\n- 本地 OCR 插件更名为 suizhi-oar-ocr 0.2.0，菜单统一显示「本地OCR（OAR离线）」。\n- 识别出的题图统一保存到 media/images 按日期分目录，与编辑器图片同一命名规则，不再依赖会过期的缓存目录。\n\n### Fixed\n\n- 修复离线 OCR 插件输出的表格行列错乱、被压成一行的问题。\n- 插件页的安装与下载过程始终显示状态文字和进度，失败时自动滚动到错误提示。\n- 修复本地 OCR 插件识别出的题图没有随题目保存的问题。",
+  "date": "2026-12-14T10:41:24Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.11/suizhi-0.12.11-windows-amd64.tar.gz",
+  "size": 57879803,
+  "signature": "3hP+TvEAc0o/MCMXijbqBOkiQGtwGyfvofwyTEhrsTa49L5zLhadTCeLL7gxAjiTvR7ZrFzap95IP1+u3iTRCg==",
   "deltas": [
     {
-      "from": "0.12.8",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.9/suizhi-0.12.8-to-0.12.9-windows-amd64.delta",
-      "size": 2197683,
-      "signature": "7xgRM+AMH8k/42XxqFVR10WS2wG5pP7NWu7UZbrfYsCCYi5BkzDmPcZ/LWkjfB2ica6oBC3k8+9nL+EMKwnyCA=="
+      "from": "0.12.10",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.11/suizhi-0.12.10-to-0.12.11-windows-amd64.delta",
+      "size": 1618600,
+      "signature": "pRdqRKualGkVPxdewWToDAvgCFxzOZ+AqsHVvjUkYDPAzcu6vePkkyzl/VX2NM65ZXUDlvDTGLluCM8UoMFAAQ=="
     },
     {
-      "from": "0.12.7",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.9/suizhi-0.12.7-to-0.12.9-windows-amd64.delta",
-      "size": 2308071,
-      "signature": "Nklnr6sR7ZnvYJgSsfbUjD9xeE9qkqFUvx37TilNIhnoLdBBX3IwSrEzdugiKnCXyS4tIs7AbwS6RTV/Boq0BA=="
-    },
-    {
-      "from": "0.12.6",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.9/suizhi-0.12.6-to-0.12.9-windows-amd64.delta",
-      "size": 2320136,
-      "signature": "OeaEqsHctqhSwENsyBdkC67ib5iRQodQWxctSWVyhyilNR+gM/OKgcP3jHtKJiruYbCsOcMiYj5GCO6OoIoxAA=="
+      "from": "0.12.9",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.11/suizhi-0.12.9-to-0.12.11-windows-amd64.delta",
+      "size": 1628015,
+      "signature": "P/WLXeKs7jwD9zNbuPaJ70wMpNfmi9KwYG/v/6b2lZWnADYRRNkrnq59IgWRB3i/nKcPb9BvH/lTkjjnlJ9ABA=="
     }
   ],
   "previous": []
