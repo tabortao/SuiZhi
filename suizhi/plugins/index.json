@@ -16,6 +16,21 @@
         "https://github.com/tabortao/SuiZhi/releases/download/plugin-suizhi-oar-ocr-0.2.0/suizhi-oar-ocr-0.2.0-win-x64.zip"
       ],
       "notes": "离线识别试卷，支持版面、公式与表格；首次使用需下载模型（快速档约 871 MB）"
+    },
+    {
+      "id": "suizhi-rapiddoc-ocr",
+      "name": "本地OCR（ RapidDoc离线）",
+      "kind": "sidecar",
+      "version": "0.1.0",
+      "protocol": 1,
+      "minAppVersion": "0.12.8",
+      "sizeBytes": 25358017,
+      "sha256": "da2a89c0cd50b08a1e13043cd3806f7ce814fdbc92953a944952190203e15443",
+      "urls": [
+        "https://gitcode.com/tabortao/SuiZhi/releases/download/plugin-suizhi-rapiddoc-ocr-0.1.0/suizhi-rapiddoc-ocr-0.1.0-win-x64.zip",
+        "https://github.com/tabortao/SuiZhi/releases/download/plugin-suizhi-rapiddoc-ocr-0.1.0/suizhi-rapiddoc-ocr-0.1.0-win-x64.zip"
+      ],
+      "notes": "RapidDoc 离线识别，支持图片/PDF/Office；三档模型组合（快速/均衡/精度），首次需下载模型"
     }
   ]
 }
