@@ -1,23 +1,9 @@
 {
-  "version": "0.12.11",
-  "notes": "### Added\n\n- 插件页支持在快速档与精度档之间切换，未下载的档位可直接下载。\n- 托盘右键菜单新增「重启软件」。\n\n### Changed\n\n- 本地 OCR 插件更名为 suizhi-oar-ocr 0.2.0，菜单统一显示「本地OCR（OAR离线）」。\n- 识别出的题图统一保存到 media/images 按日期分目录，与编辑器图片同一命名规则，不再依赖会过期的缓存目录。\n\n### Fixed\n\n- 修复离线 OCR 插件输出的表格行列错乱、被压成一行的问题。\n- 插件页的安装与下载过程始终显示状态文字和进度，失败时自动滚动到错误提示。\n- 修复本地 OCR 插件识别出的题图没有随题目保存的问题。",
-  "date": "2026-12-14T10:41:24Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.11/suizhi-0.12.11-windows-amd64.tar.gz",
-  "size": 57879803,
-  "signature": "3hP+TvEAc0o/MCMXijbqBOkiQGtwGyfvofwyTEhrsTa49L5zLhadTCeLL7gxAjiTvR7ZrFzap95IP1+u3iTRCg==",
-  "deltas": [
-    {
-      "from": "0.12.10",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.11/suizhi-0.12.10-to-0.12.11-windows-amd64.delta",
-      "size": 1618600,
-      "signature": "pRdqRKualGkVPxdewWToDAvgCFxzOZ+AqsHVvjUkYDPAzcu6vePkkyzl/VX2NM65ZXUDlvDTGLluCM8UoMFAAQ=="
-    },
-    {
-      "from": "0.12.9",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.11/suizhi-0.12.9-to-0.12.11-windows-amd64.delta",
-      "size": 1628015,
-      "signature": "P/WLXeKs7jwD9zNbuPaJ70wMpNfmi9KwYG/v/6b2lZWnADYRRNkrnq59IgWRB3i/nKcPb9BvH/lTkjjnlJ9ABA=="
-    }
-  ],
+  "version": "0.12.12",
+  "notes": "### Added\n\n- 新增「本地OCR（ RapidDoc离线）」插件，支持快速/均衡/精度三档模型组合，可切换档位与下载模型。\n\n### Changed\n\n- 本地 OCR 插件支持自定义模型目录环境变量，兼容不同引擎的插件包。\n\n### Fixed\n\n- 修复离线 OCR 表格中数据行与表头顺序错乱的问题。\n- 插件安装或模型下载完成后立即刷新识别引擎下拉列表，无需重启。\n- 托盘重启改为隐藏命令行窗口，避免闪黑窗与路径解析失败。\n- 修复模型下载进度文字被截断看不见的问题。\n- 插件页将已安装插件与可安装插件分组显示。",
+  "date": "2026-12-14T13:47:31Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.12/suizhi-0.12.12-windows-amd64.tar.gz",
+  "size": 57884725,
+  "signature": "WUBXI3MYpzlFV88235zDeP2xadhRwiAFYfOJmCf5Bqetf5PNI7gpEu+p8DWwB/iNSEbzx72IStbmTgik7Ca6CA==",
   "previous": []
 }
