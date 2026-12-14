@@ -3,17 +3,17 @@
   "updated": "2026-12-14",
   "plugins": [
     {
-      "id": "oar-ocr",
-      "name": "本地 OCR（离线）",
+      "id": "suizhi-oar-ocr",
+      "name": "本地OCR（OCR离线）",
       "kind": "sidecar",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "protocol": 1,
       "minAppVersion": "0.12.8",
-      "sizeBytes": 18106509,
-      "sha256": "ddfc0cefbeb71f000ba29785064ab5c0214edbf3714e16fb96504b5c9492591d",
+      "sizeBytes": 18104180,
+      "sha256": "eb9add22e1b8e1a2b334cc218410e363992e856ff089d63859e4709a4f7e42eb",
       "urls": [
-        "https://gitcode.com/tabortao/SuiZhi/releases/download/plugin-oar-ocr-0.1.1/oar-ocr-0.1.1-win-x64.zip",
-        "https://github.com/tabortao/SuiZhi/releases/download/plugin-oar-ocr-0.1.1/oar-ocr-0.1.1-win-x64.zip"
+        "https://gitcode.com/tabortao/SuiZhi/releases/download/plugin-suizhi-oar-ocr-0.2.0/suizhi-oar-ocr-0.2.0-win-x64.zip",
+        "https://github.com/tabortao/SuiZhi/releases/download/plugin-suizhi-oar-ocr-0.2.0/suizhi-oar-ocr-0.2.0-win-x64.zip"
       ],
       "notes": "离线识别试卷，支持版面、公式与表格；首次使用需下载模型（快速档约 871 MB）"
     }
