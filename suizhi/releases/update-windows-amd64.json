@@ -1,9 +1,17 @@
 {
-  "version": "0.12.12",
-  "notes": "### Added\n\n- 新增「本地OCR（ RapidDoc离线）」插件，支持快速/均衡/精度三档模型组合，可切换档位与下载模型。\n\n### Changed\n\n- 本地 OCR 插件支持自定义模型目录环境变量，兼容不同引擎的插件包。\n\n### Fixed\n\n- 修复离线 OCR 表格中数据行与表头顺序错乱的问题。\n- 插件安装或模型下载完成后立即刷新识别引擎下拉列表，无需重启。\n- 托盘重启改为隐藏命令行窗口，避免闪黑窗与路径解析失败。\n- 修复模型下载进度文字被截断看不见的问题。\n- 插件页将已安装插件与可安装插件分组显示。",
-  "date": "2026-12-14T13:47:31Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.12/suizhi-0.12.12-windows-amd64.tar.gz",
-  "size": 57884725,
-  "signature": "WUBXI3MYpzlFV88235zDeP2xadhRwiAFYfOJmCf5Bqetf5PNI7gpEu+p8DWwB/iNSEbzx72IStbmTgik7Ca6CA==",
+  "version": "0.12.13",
+  "notes": "### Added\n\n- OCR 模型档位下拉只列出已下载的档位，未下载的档位不再可选。\n- pandoc 安装到用户目录（%AppData%\\suizhi\\tools\\pandoc），重装或升级不再重复安装。\n\n### Changed\n\n- 托盘右键菜单移除「重启软件」。\n\n### Fixed\n\n- 修复插件进度文字被全局样式压扁而看不见的问题。\n- 插件列表抓取改为多源并行、镜像优先，已安装插件不再长时间等待。\n- 修复 RapidDoc 插件缺少原生运行库导致模型下载失败的问题。\n- suizhi-oar-ocr 插件更新至 0.2.1，适配新版模型文件。\n- 修复托盘重启在单实例锁未释放时无法拉起新进程的问题，且不再闪出命令行黑框。\n- 修复只下载均衡档时测试连接误报模型未下载的问题。\n- OCR 设置页与插件页模型档位双向同步，均衡档不再被重置为快速档。",
+  "date": "2026-12-15T01:45:09Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.13/suizhi-0.12.13-windows-amd64.tar.gz",
+  "size": 57888993,
+  "signature": "sZuIdos4pjFIf4b4QZYXCL8pZxDEZiMmE3MZOAFwHplYRDip4S0SR2R6QVbW6q2foY7gZfqEdVxMdhCCgV1eDA==",
+  "deltas": [
+    {
+      "from": "0.12.12",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.13/suizhi-0.12.12-to-0.12.13-windows-amd64.delta",
+      "size": 1599484,
+      "signature": "HRRgL1ifr1EoUz3tMc6OHflhM/fkzVWk/Yi1ApRx67OSFbSoXJtnZ4AKcelVkkbmDJHD+hFUJ3ny8+GR3BEmAQ=="
+    }
+  ],
   "previous": []
 }
