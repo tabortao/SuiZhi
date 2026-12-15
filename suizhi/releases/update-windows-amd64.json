@@ -1,17 +1,24 @@
 {
-  "version": "0.12.13",
-  "notes": "### Added\n\n- OCR 模型档位下拉只列出已下载的档位，未下载的档位不再可选。\n- pandoc 安装到用户目录（%AppData%\\suizhi\\tools\\pandoc），重装或升级不再重复安装。\n\n### Changed\n\n- 托盘右键菜单移除「重启软件」。\n\n### Fixed\n\n- 修复插件进度文字被全局样式压扁而看不见的问题。\n- 插件列表抓取改为多源并行、镜像优先，已安装插件不再长时间等待。\n- 修复 RapidDoc 插件缺少原生运行库导致模型下载失败的问题。\n- suizhi-oar-ocr 插件更新至 0.2.1，适配新版模型文件。\n- 修复托盘重启在单实例锁未释放时无法拉起新进程的问题，且不再闪出命令行黑框。\n- 修复只下载均衡档时测试连接误报模型未下载的问题。\n- OCR 设置页与插件页模型档位双向同步，均衡档不再被重置为快速档。",
-  "date": "2026-12-15T01:45:09Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.13/suizhi-0.12.13-windows-amd64.tar.gz",
-  "size": 57888993,
-  "signature": "sZuIdos4pjFIf4b4QZYXCL8pZxDEZiMmE3MZOAFwHplYRDip4S0SR2R6QVbW6q2foY7gZfqEdVxMdhCCgV1eDA==",
+  "version": "0.12.14",
+  "notes": "### Added\n\n- 题目编辑字段增加 Markdown 格式工具栏（加粗/斜体/列表/标题/链接/图片/公式等）。\n\n### Changed\n\n- 智能题库题图改为纯查看模式：不显示拖拽/尺寸/工具行，点击只放大。\n- 编辑题目页的图片工具条改为点击图片显示，支持对齐、块状/行内、标注、编辑、信息、删除与拖拽调宽。\n- 识别结果里的题图内联到题干，保证试题录入页可见可编辑。\n- 图片编辑弹窗重构为画布编辑器：左侧工具栏（选择/矩形/画笔/橡皮/文字/裁剪/翻转/背景转透明/取色/撤销重做/颜色），中央棋盘格画布，并新增增强历史标签。\n\n### Fixed\n\n- 修复 lite 升级包误将 pandoc 打入导致与完整包同大小的问题。\n- 修复题库只读题图未生效：题图组件漏接只读参数，历史题目已一并清爽。\n- 修复图片工具条与拖拽调宽失效：图片属性末尾的 `}` 被误并入宽度值，导致对齐/块行写回破坏属性块、预览不更新。\n- 插件页先显示已安装插件，远程索引改为后台检查，避免已安装插件被网络阻塞。\n- 题目编辑图片支持浮动工具条：左右对齐、块行/行内、图片标注、编辑图片、图片信息、删除；拖拽可调宽度。\n- 自定义 AI 绘图提示词可保存；识别出的题图自动进入题干，以内联图片方式编辑。\n\n### Changed\n\n- 试题录入页标题从「试题编辑」改为「试题录入」。\n- 智能题库题图区保持清爽：隐藏工具行与新增提示，悬停显示拖拽手柄，点击图片放大。\n- 题目编辑抽屉不再显示独立的「题图」区。\n\n### Fixed\n\n- 智能题库入库前自动去重：精确指纹、SimHash 与相似度粗筛、数学/物理公式结构比对，疑似重复由人工确认。\n- 题目编辑与试题编辑预览支持题图裁剪、去除蓝框、AI 重画。\n- 识别引擎新增「绘图大模型」：支持 Seedream（火山方舟）、Qwen-Image（阿里百炼）、GLM-Image（智谱），可填提示词改图并显示进度。\n- 通用图片编辑弹窗：裁剪、去蓝框、AI 重画/修改、前后对比、上传本地图片替换，并提供豆包/即梦网页免费入口。\n- 智能题库与题目编辑中的题图和题干/选项/答案/解析内联图片支持点击编辑。\n\n### Changed\n\n- OCR 识别时显示具体本地 OCR 引擎（插件名与档位）。\n- RapidDoc 插件更名为「RapidDoc 离线识别（推荐）」。\n\n### Fixed\n\n- 修复深色模式活动窗口外沿出现白色描边的问题。\n- 重做「系统设置 → 关于」页面。\n- 修复离线 OCR 题图未写入 media/images 导致识别后图片丢失的问题。\n- 修复 AI 重画题图无法回传图片的问题：改用独立绘图模型直接返回位图并存入 media/images。\n- 题图操作扩展到智能题库列表与题目编辑，题图来源不再带引擎名。\n- 修复离线 OCR 题图未写入 media/images 导致识别后图片丢失的问题。\n- 题图操作扩展到智能题库列表与题目编辑，题图来源不再带引擎名。",
+  "date": "2026-12-15T11:45:31Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.14/suizhi-0.12.14-windows-amd64.tar.gz",
+  "size": 58109061,
+  "signature": "ASEHRNPtIEvGtkw9a4oN/KO2E13HXrg7zzuGEMpDfuiIwao2+EiYxvQLwU0k32AYRyI5/KVOeh1Q0EF1gRvQAw==",
   "deltas": [
     {
-      "from": "0.12.12",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.13/suizhi-0.12.12-to-0.12.13-windows-amd64.delta",
-      "size": 1599484,
-      "signature": "HRRgL1ifr1EoUz3tMc6OHflhM/fkzVWk/Yi1ApRx67OSFbSoXJtnZ4AKcelVkkbmDJHD+hFUJ3ny8+GR3BEmAQ=="
+      "from": "0.12.13",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.14/suizhi-0.12.13-to-0.12.14-windows-amd64.delta",
+      "size": 1904387,
+      "signature": "n/ZWJOrqK7Vu3Y2hEfXqwqiIMFGMp4NzNLRhMR6OXnBQgzCqv+n9LhwwCOyy9kAzt2a9u2zIWXD/KgYS/RWIAA=="
     }
   ],
-  "previous": []
+  "previous": [
+    {
+      "version": "0.12.13",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.13/suizhi-0.12.13-windows-amd64.tar.gz",
+      "size": 57888993,
+      "signature": "sZuIdos4pjFIf4b4QZYXCL8pZxDEZiMmE3MZOAFwHplYRDip4S0SR2R6QVbW6q2foY7gZfqEdVxMdhCCgV1eDA=="
+    }
+  ]
 }
