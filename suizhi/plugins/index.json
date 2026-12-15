@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "plugins": [
     {
       "id": "suizhi-oar-ocr",
@@ -19,16 +19,16 @@
     },
     {
       "id": "suizhi-rapiddoc-ocr",
-      "name": "本地OCR（ RapidDoc离线）",
+      "name": "RapidDoc 离线识别（推荐）",
       "kind": "sidecar",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "protocol": 1,
       "minAppVersion": "0.12.8",
-      "sizeBytes": 77818499,
-      "sha256": "af624b5ce9df85a8e81c9744c4bda7c1c175533136d08541e1e180e622fe1f9f",
+      "sizeBytes": 77818492,
+      "sha256": "659d6330fa6a4775dc6a00c2ed4ac0161c767ce016d4a0466e8eebd31590f28f",
       "urls": [
-        "https://gitcode.com/tabortao/SuiZhi/releases/download/plugin-suizhi-rapiddoc-ocr-0.1.1/suizhi-rapiddoc-ocr-0.1.1-win-x64.zip",
-        "https://github.com/tabortao/SuiZhi/releases/download/plugin-suizhi-rapiddoc-ocr-0.1.1/suizhi-rapiddoc-ocr-0.1.1-win-x64.zip"
+        "https://gitcode.com/tabortao/SuiZhi/releases/download/plugin-suizhi-rapiddoc-ocr-0.1.2/suizhi-rapiddoc-ocr-0.1.2-win-x64.zip",
+        "https://github.com/tabortao/SuiZhi/releases/download/plugin-suizhi-rapiddoc-ocr-0.1.2/suizhi-rapiddoc-ocr-0.1.2-win-x64.zip"
       ],
       "notes": "RapidDoc 离线识别，支持图片/PDF/Office；三档模型组合（快速/均衡/精度），首次需下载模型"
     }
