@@ -32,7 +32,7 @@
 | --- | --- | --- |
 | Go | 1.27.4（`go.mod` 要求 ≥ 1.27.3） | 后端与桌面构建 |
 | Bun | 1.4.5 | 前端依赖安装与脚本执行 |
-| MyGo CLI | 0.11.1 | 由 `devDependencies` 安装，无需全局安装 |
+| MyGo CLI | 1.0.0-beta.6 | 由 `devDependencies` 安装，无需全局安装 |
 | Vue | 3.5.46 | 前端框架 |
 | TypeScript | 5.9.3 | 类型检查 |
 | Vite | 8.x | 前端构建 |
@@ -51,8 +51,8 @@ bun install
 
 ## 下载
 
-- 完整安装包（含 pandoc）：[v0.12.14 Release](https://gitcode.com/tabortao/SuiZhi/releases/v0.12.14)
-- lite 升级包（不含 pandoc，适合已安装用户）：[v0.12.14 Release](https://gitcode.com/tabortao/SuiZhi/releases/v0.12.14)
-- GitHub 备用下载：[v0.12.14 Release](https://github.com/tabortao/SuiZhi/releases/tag/v0.12.14)
+- 完整安装包（含 pandoc）：[v0.12.15 Release](https://gitcode.com/tabortao/SuiZhi/releases/v0.12.15)
+- lite 升级包（不含 pandoc，适合已安装用户）：[v0.12.15 Release](https://gitcode.com/tabortao/SuiZhi/releases/v0.12.15)
+- GitHub 备用下载：[v0.12.15 Release](https://github.com/tabortao/SuiZhi/releases/tag/v0.12.15)
 
 应用内「设置 → 更新」可检查并安装新版本；GitCode 限流时自动切换 GitHub 备用源。
