@@ -1,19 +1,31 @@
 {
-  "version": "0.12.16",
-  "notes": "### Added\n\n- 新增本机 MCP Server，支持 Claude、WordBuddy 等外部 Agent 连接完成文档解析、试题录入与标签整理，系统设置新增「MCP 服务」面板。\n- 新增穗知 MCP 使用技能文档，并同步放置到本地 Trae 与 WorkBuddy 技能目录。\n- 穗知技能补充标签、知识点、考法、难度与教材维度的填写规范，标签只打末级知识点。\n- MCP 新增 `check_duplicates` 查重工具，`import_questions` 默认拦截疑似重复题需确认后录入。\n- 穗知技能补充入库查重、Word 拆题去杂、原卷答案解析摘录与按需解答规则。\n- 穗知技能要求结合材料名称、章节与题目内容并通过 AI 联网分析补全分类字段，不确定留空。\n- 试题录入支持 `.docx` 本地自动解析拆题并保留公式与图片，默认不再调用视觉或 OCR 模型。\n- Word 导入可选 AI 校对，直接分析本地解析后的题卡内容检查排版、公式与文字错误，不再转换 PDF 或上传页面图片。\n- 选择 `.doc` 文档时改为提示用户在 Word / WPS 中手动另存为 `.docx` 后重试，不再自动转换。\n- 编辑试题新增「考法」字段，位于知识点下方，支持创建、搜索与 AI 生成，并随题目保存和复用已有考法候选。\n- 图片悬浮工具栏新增「居中对齐」，点击后图片在题干与解析中居中显示。\n- 切题录题存入题库时一并保存合并识别截图，智能题库编辑页可点击图标查看题目截图。\n- 智能题库编辑页的识别截图改为左侧悬浮面板，不遮挡题干，方便对照原图与识别结果。\n- 试题录入支持多选或全选题目后点击入库图标批量加入智能题库，入库前自动查重。\n- 入库查重改为「疑似重复题目」左右对比确认弹窗，多道题用标签页切换并逐题判断，完全重复自动跳过，试题录入与切题录题统一使用。\n- 试题录入的「存入智能题库」与「AI 自动标注知识点与标签」图标移到题目列表「全选」按钮右侧，滚动时整条操作栏悬浮固定。\n\n### Changed\n\n- 导出 Word 与 Markdown 题号改为按当前顺序从 1 连续编号，并移除「保留题序」开关。\n- AI 录入栏改为独立列停靠，展开时主界面自动让出宽度，不再覆盖右侧内容。\n- AI 录入展开时，编辑题目、新建题目等右侧抽屉从 AI 栏左侧弹出，不再被 AI 面板遮挡。\n- 智能题库编辑题目保存时不再强制要求填写知识点。\n- 智能题库标签列支持拖动调整宽度并记住上次设置。\n- 试题录入与组卷页面支持拖动调整左右分栏宽度并记住上次设置。\n- Word 文档勾选「AI 校对」后由 AI 智能拆题、去除标题章节名等无关内容并校对排版与错误。\n\n### Fixed\n\n- 修复已配置 DeepSeek 视觉大模型时，AI 解答、AI 一键补全、AI 答案与解析仍提示未配置 API Key 的问题。\n- 导出 Word 中图片下方不再出现「题图」等替代文字题注。\n- 修复试题录入导出 Markdown 或 Word 时未弹出保存位置选择，直接写入默认下载目录的问题。\n- 切题录题框选多道题拆分后，每道拆分题都能定位并查看同一张原识别截图。\n- 修复智能题库增删题目标签、拖拽归类或导入后，左侧标签数量未同步更新的问题。\n- 修复查重将无关数学题误判为相似重复的问题：公式结构仅比较真实公式并需文本上下文相似，同时忽略图片链接差异。",
-  "date": "2026-12-17T02:31:17Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.16/suizhi-0.12.16-windows-amd64.tar.gz",
-  "size": 63316687,
-  "signature": "fKlHLV5iR+vTxCE6LnUARbB0FZNeWgeIdCSQID5xVM8VjDYBdQzz4Sk5Z9Gej0LQJoJ2t//hQVONmJ2xwEOvBA==",
+  "version": "0.12.17",
+  "notes": "### Added\n\n- 新增「智能组卷」模块：智能题库勾选题目后可进入组卷页，支持普通作业（所有学生题目一致）与智能作业（按每个学生错题薄弱点生成不同题单）。\n- 新增智能组卷引擎：基于错题历史分析薄弱知识点，按模板题型分区配额从题库抽取同知识点、同考法、同题型、难度相近的相似题，自动跳过原错题、已掌握题与近期已布置题，缺口明确列出并支持「换一批」。\n- 新增 AI 候选题补缺口：题库候选不足时按薄弱知识点/考法调用大模型生成候选题，教师审核采纳后自动入库并重新计算题单。\n- 新增文档模板体系与组卷模板管理页：内置标准测试卷、单元作业、智能巩固练习三套组件树模板，支持新建、复制、编辑页面/字体/组件与设为默认。\n- 新增 LaTeX 导出模板体系：内置 exam-zh 模板与自研 `<<>>` 模板引擎，支持新建、复制、编辑模板文件、参数校验与默认模板设置；本机 XeLaTeX 两遍编译精排 PDF，未安装 TeX 时降级导出 `.tex` 与 Overleaf 素材包。\n- 新增作业详情与批改页：勾选错题并填写错因/掌握度后一键回收至学生错题本，重复保存不重复累加错题次数，已批改作业自动锁定题单。\n- 新增作业导出：Word（学生版/教师版/答案版）、精排 PDF、LaTeX 精排 PDF；生成作业时冻结模板与题目快照，题库后续修改不影响已下发作业。\n- 新增导出效果预览：作业详情页与文档模板页支持 A4 版面实时预览，预览与 PDF 使用同一套排版样式和 MathJax 公式渲染，并可在预览中切换学生版/教师版/答案版、学生与导出格式。\n- 组卷页支持选择文档模板后直接预览当前题目与模板的排版效果，模板编辑器也支持预览未保存的模板修改；模板预览会把内置示例试题按题型放入对应分区。\n- 组卷模板页改为点击模板进入独立详情页面（`/paper-templates/:id`）：「左侧可折叠编辑 + 右侧实时预览」，修改标题、页面、字体或组件后自动刷新预览，预览内置示例试题展示实际排版；模板卡片移除预览/查看/复制按钮，详情页支持复制模板创建新模板；删除模板改用应用内确认弹窗。\n- 智能题库移除「智能组卷」按钮，每题右下角新增「+」加入试题篮，右下角悬浮试题篮显示已选数量，点击进入智能组卷页并自动带入题目清单；已加入试题显示选中态且不可重复加入，返回题库继续加题后题目会保留。\n- 取消独立的 LaTeX 导出入口与 LaTeX 模板选择：PDF 统一由内置 HTML/CSS + MathJax + 本机 Edge/Chrome 排版生成，无需安装 XeLaTeX 等额外软件。\n- 新增学科题目书写规范（公共协议 + 9 科规则 + 学段学科追加规则），注入 AI 出题、解答、变式与候选题补题提示词，并统一 `\\fillin`、`\\paren`、`\\underdot`、`\\circled`、`\\ce` 等协议命令在预览、Word、LaTeX 三端的渲染。\n- 安装包内置穗知 MCP 技能，安装或启动时自动同步到用户 WorkBuddy 技能目录。\n\n### Changed\n\n- 作业与试卷列表新增「智能组卷」入口与每份作业的「详情 / 批改」入口；侧边栏新增「组卷模板」。\n- 作业列表移除重复的展开详情入口，只保留「查看详情与批改」；桌面端导出不再在导出目录额外生成 `.zip` 压缩包，浏览器端仅在多文件时打包下载，单文件直接下载。\n- 作业与试卷页拆分为「作业」「试卷」两个 Tab，移除旧的「导出 Word」按钮（该入口未使用模板排版），点击卡片直接进入详情页。\n- 作业/试卷详情页改为「左侧编辑 + 右侧实时预览」双栏布局：左侧支持内容、外观、页面、批改四个 Tab，右侧实时预览学生版/教师版/答案版并直接导出；支持保存标题、元信息、模板外观与页面修改，且不影响已有题单与批改数据。\n- PDF 导出改为 HTML/CSS + MathJax 精排后通过本机 Edge/Chrome 无头打印生成，标题、注意事项、分区分值、题号、双栏选项、题图、答案解析与答题卡均按 A4 版式排版；未找到浏览器时才降级为简易 PDF。\n- 未安装 XeLaTeX 时，LaTeX 精排导出改为自动生成内置精排 PDF，不再直接输出 `.tex` 与素材压缩包；仅在没有浏览器时保留源码降级方案。\n\n### Fixed\n\n- 修复系统设置 MCP 服务提示「当前版本不支持 MCPStatus」及开启后刷新丢失状态的问题。\n- 清理智能组卷页未使用的组件导入与后端冗余引用，并补全 LaTeX 模板的默认标记显示。\n- 修复组卷与导出相关代码的静态诊断：改用带标签 switch、移除未使用的参数/字段与冗余赋值、使用 `strconv` 与 `min`/`max` 内建函数、改用范围循环，并修正横版页面可用宽度计算。\n- 清理全仓 Go 静态诊断：字符串拼接写入改用 `fmt.Fprintf`/`fmt.Appendf`、换行遍历改用 `strings.SplitSeq`、前缀判断改用 `strings.CutPrefix`、循环查找改用 `slices.Contains`，并消除剩余的现代语法提示。\n- 修复试卷导出标题区 `{subtitle}` 占位符未替换导致成品出现原始占位符的问题，并为分区标题自动补全每题分值与总分。\n- 修复作业详情页、组卷页、错题本与学情分析页直接输出 HTML 导致 LaTeX 公式显示为源码的问题，统一通过 MathText 组件渲染 Markdown 与 MathJax 公式。\n- 作业与试卷卡片删除按钮改为鼠标悬停显示，删除前弹出应用内确认框；组卷与渲染按题型校验分区，选择题不会进入填空/解答分区，模板中无对应题型的空分区自动隐藏。\n- 答案版仅显示答案与解析，不再重复显示原题目；教师版题目内联显示答案与解析，移除重复的「参考答案与解析」分区。",
+  "date": "2026-12-17T12:22:31Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.17/suizhi-0.12.17-windows-amd64.tar.gz",
+  "size": 64406097,
+  "signature": "at3WPU0lnk00i6YGyp5KEdzS/qxEJxm2Ol4FF9iUggZxar3lKScikuuKU5uuY7XSdceOPNbzDk9tMxiJH/BPCg==",
   "deltas": [
     {
+      "from": "0.12.16",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.17/suizhi-0.12.16-to-0.12.17-windows-amd64.delta",
+      "size": 2907279,
+      "signature": "9pvNian5hnuy2KHWVPVwmRlrM4LEDYOWG0OBkaLKxZIeu+msK6boMY3aFtiltha/AEiJrLwouAcA2LzRUx4ZCw=="
+    },
+    {
       "from": "0.12.15",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.16/suizhi-0.12.15-to-0.12.16-windows-amd64.delta",
-      "size": 7836176,
-      "signature": "pl1mVNisCCqyjYFGENtBePghT1A0boskaXjkEj1JAMbyRbalQtjJzaGT0R8ezQ/d5axk0NjfHtPDZBDFsxOyDA=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.17/suizhi-0.12.15-to-0.12.17-windows-amd64.delta",
+      "size": 8509528,
+      "signature": "DHXP3xtG7qk6Ics6IiFPDj51iyawPge/4ywRm+VQbEciVPtLaTc6weQE2g8sROCJ+Dp0w87iBVl0auw+S6HHBw=="
     }
   ],
   "previous": [
+    {
+      "version": "0.12.16",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.16/suizhi-0.12.16-windows-amd64.tar.gz",
+      "size": 63316687,
+      "signature": "fKlHLV5iR+vTxCE6LnUARbB0FZNeWgeIdCSQID5xVM8VjDYBdQzz4Sk5Z9Gej0LQJoJ2t//hQVONmJ2xwEOvBA=="
+    },
     {
       "version": "0.12.15",
       "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.15/suizhi-0.12.15-windows-amd64.tar.gz",
