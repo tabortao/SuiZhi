@@ -1,9 +1,42 @@
 {
   "version": "0.12.18",
   "notes": "### Added\n\n- 标题栏新增全局搜索框，按当前页面搜索对应内容：智能题库支持题干、答案、解析、题号、标签与来源，作业与试卷支持标题/学科/学生，学生档案支持姓名/班级/学校，组卷模板支持名称/说明，错题本支持题干/知识点/错因。\n- 智能题库教材版本支持搜索、手动新建与删除自定义版本，自定义版本保存在本地并在题目编辑器中共享；内置版本仅保留人教版，旧数据中的人教A版/人教B版自动归并为人教版。\n\n### Changed\n\n- 智能题库教材上下文默认「全部版本 + 全部册次」，只选年级与科目即可出题并显示该课程所有版本、册次的题目；用户选定的版本与册次会被记住，下次进入自动恢复上次的题库上下文。\n- 教材上下文选好年级与科目后自动折叠为一行摘要（含「修改」入口），把空间留给题目列表；版本、册次留空时按「全部版本 / 全部册次」处理，只选年级与科目即可显示该课程所有版本与册次的题目和标签。\n- 标签树改为灵活层级：新建顶层标签最低只需年级与科目，版本与册次可选；同一课程下的标签可跨版本聚合展示，并在标签行标注所属版本/册次，不再强制先选完整教材。\n- MCP `list_tags` / `save_tag` 同步放宽为至少提供年级与科目，版本与册次可选，并同步更新 `suizhi` Skill 文档。\n- 教材上下文与筛选栏改为悬浮下拉选择：年级、科目、版本、册次、课程、学期、题型、来源统一为胶囊式下拉面板，支持分组、搜索与选中标记，选择后自动收起；折叠态以标签块展示当前上下文。\n- 移除与筛选重复的独立「教材上下文」栏，筛选栏统一承载年级、科目、版本、册次、题型、来源与知识点；筛选条件自动持久化，下次进入恢复上次筛选状态，左侧标签树随年级/科目/版本/册次实时变化，新建标签直接使用当前筛选上下文。\n- 版本与册次均允许留空：只选「人教版」不选册次时同时显示上册与下册题目，版本、册次全空时显示该年级科目的全部题目。\n- 智能题库筛选顺序调整为「科目 → 年级」，只选科目即可筛出该学科全部题目；年级支持按学段（小学 / 初中 / 高中）整体筛选，选择初中会同时命中初一至初三的题目，左侧标签树按年级分组展示各组标签。\n- 智能题库筛选栏移除本地关键词搜索框，统一使用标题栏搜索；后端关键词检索支持标签名并自动包含其子标签，搜索「有理数」等章/节名也能找到归在子标签下的题目。\n- 智能题库筛选栏收起后，在标题旁以胶囊标签精简展示当前题库范围（如「七年级·数学」「七年级·数学·人教版·上册」），点击可展开筛选修改。\n- MCP `list_tags` / `save_tag` 支持仅按学科+年级查询与创建课程通用标签，并补充部分上下文测试；同步更新 `suizhi` Skill（v1.2.0）：明确标签随学科/年级变化，无法判断学科或年级时必须先向用户征询确认，不得猜测或跨课程复用标签。",
-  "date": "2026-12-18T06:18:27Z",
+  "date": "2026-12-18T07:32:18Z",
   "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.18/suizhi-0.12.18-windows-amd64.tar.gz",
-  "size": 64439880,
-  "signature": "sGn2+wh0PnDzCtEyqCyMCGBwrA2jekvTxNQp1snQI1OBsSgdFyBDHgsvxobCRaKjV3dh5s6As1pbdE98dKSgDw==",
-  "previous": []
+  "size": 64439925,
+  "signature": "dUBo5N7wZ0F8qMQx9A9VUeLIqdkQ+ZYKPI8YU/Oduly6aiDfJndsSRdsL8EwB5HV4It4pm8KN54stTrDVNZ3BQ==",
+  "deltas": [
+    {
+      "from": "0.12.17",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.18/suizhi-0.12.17-to-0.12.18-windows-amd64.delta",
+      "size": 1824954,
+      "signature": "Rh9GR0RtlV0FM2KPq0CjdpO25aBgoX3VpPwG4z/uzy4k8A74pAKEysYv3mvKqH8ct59MP77yuuDj+lhjwLeGDQ=="
+    },
+    {
+      "from": "0.12.16",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.18/suizhi-0.12.16-to-0.12.18-windows-amd64.delta",
+      "size": 2990480,
+      "signature": "ql+SKQjmQlZgWKVRtYqDpTn9epEZ68z+Ry+WFL5MqQTvxcFPtSlFOgEdX/Y2ER7pRqO680vtT37NG9Yb1W7ECA=="
+    },
+    {
+      "from": "0.12.15",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.18/suizhi-0.12.15-to-0.12.18-windows-amd64.delta",
+      "size": 8565237,
+      "signature": "bJA64aw32pPtTz5EaE4MHpEWEdlTNCPmXgGbP8dqaTJmhZsoyHkawaM/swS4t14cSGsfB258JtHHIQOIBu91BA=="
+    }
+  ],
+  "previous": [
+    {
+      "version": "0.12.17",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.17/suizhi-0.12.17-windows-amd64.tar.gz",
+      "size": 64406097,
+      "signature": "at3WPU0lnk00i6YGyp5KEdzS/qxEJxm2Ol4FF9iUggZxar3lKScikuuKU5uuY7XSdceOPNbzDk9tMxiJH/BPCg=="
+    },
+    {
+      "version": "0.12.16",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.16/suizhi-0.12.16-windows-amd64.tar.gz",
+      "size": 63316687,
+      "signature": "fKlHLV5iR+vTxCE6LnUARbB0FZNeWgeIdCSQID5xVM8VjDYBdQzz4Sk5Z9Gej0LQJoJ2t//hQVONmJ2xwEOvBA=="
+    }
+  ]
 }
