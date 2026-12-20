@@ -1,42 +1,42 @@
 {
-  "version": "0.12.21",
-  "notes": "### Added\n\n- 系统设置「备份与恢复」页新增「Word 图片尺寸恢复」：选择当时导入的原始 Word 文档，即可把已入库题目的内联图片和题图恢复为 Word 里的原始大小。\n- 外部 Agent 通过 MCP 解析 Word 时，图片资源会附带 Word 原始宽度，入库后题图大小与 Word 保持一致。\n- 视觉大模型、OCR 大模型、绘图大模型的服务商列表新增「自定义（OpenAI兼容）」，可填写自己的接口地址、模型名称与 API Key。\n\n### Changed\n\n- 视觉大模型服务商「DeepSeek（OpenAI 兼容）」更名为「DeepSeek」。\n\n### Fixed\n\n- 修复 Word 导入题库后题图显示过大：内联题图和独立题图均按 Word 中的原始大小显示。",
-  "date": "2026-12-20T05:08:10Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.21-windows-amd64.tar.gz",
-  "size": 66634242,
-  "signature": "kyR+BDo6rpjSl+OLhFqkNtAgSn150pvBxMOptc1wPVUrPWYxWWJV/Da+aBII+Gh8eVWsmWJX23lySguefFsuBw==",
+  "version": "0.12.22",
+  "notes": "### Changed\n\n- 记住侧边栏收起状态与 AI 录入窗口的打开状态，下次启动自动恢复。\n\n### Fixed\n\n- 修复通过 MCP 录入的 Word 题目题图仍然偏大的问题：解析 Word 时记录题图原始宽度，入库时自动应用到题图，无需依赖外部 Agent 手动填写；已入库的旧题目仍可在「系统设置 → 备份与恢复 → Word 图片尺寸恢复」中选择原始 Word 修复。",
+  "date": "2026-12-20T05:57:16Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.22/suizhi-0.12.22-windows-amd64.tar.gz",
+  "size": 66634398,
+  "signature": "hiY8oNc1QxlCHMH/0ydZNcGXf8leUZObtCvgXEQCqDuFPln4rxhE5BPa7A2WOo7bK0De5usugF7yHMLgoQqBAw==",
   "deltas": [
     {
+      "from": "0.12.21",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.22/suizhi-0.12.21-to-0.12.22-windows-amd64.delta",
+      "size": 1539241,
+      "signature": "IWlGQLTX0FdBwm+VDNBocscowfR2lqHw0idZODEzCpr+ya0+sQ4w1y+vrrbaqK/+O4KhkpBpe5bM1m8ammsHDg=="
+    },
+    {
       "from": "0.12.20",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.20-to-0.12.21-windows-amd64.delta",
-      "size": 2336589,
-      "signature": "T0DVyKfCqE6yw3qFicqDtkjQbIndAGW7GO+/nTDl32PvVQqEBw40P5hguNcPbmNCkViwMrObce0Gla6AaVeKAQ=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.22/suizhi-0.12.20-to-0.12.22-windows-amd64.delta",
+      "size": 2345217,
+      "signature": "JAKXWijPM17+toEv/WBmFe+iY0Q9Img0bSxYHobdXm6aSMHFS2I4DhhnRcQJzK9yqNpPQWFI+3T7VyguW814Bw=="
     },
     {
       "from": "0.12.19",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.19-to-0.12.21-windows-amd64.delta",
-      "size": 2666830,
-      "signature": "ZkliJ+WhER63gjJsgTdS8RKFAnxKfi7IUcLuCYM3GVR+OMCtuDqhY6BhiCDjpRCtbc1R5PojqrcrjVNSrw8zDg=="
-    },
-    {
-      "from": "0.12.18",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.18-to-0.12.21-windows-amd64.delta",
-      "size": 5150893,
-      "signature": "XqB/OrhJJ1WjoBrBBjRLK72hTzXshXleAaNYq64TrLmSlLkgUn9Bn579CcjY5729FbCjvyrVYUfJ7/86dS4CBw=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.22/suizhi-0.12.19-to-0.12.22-windows-amd64.delta",
+      "size": 2679891,
+      "signature": "ZDVDQTjUorsShk+ZIJIGzkmm98qjjfXikGZ1Cl9/dLYWkY+jP/lncVInIMzvqnrg9sG4yL59iLotTcMqQ5+vCA=="
     }
   ],
   "previous": [
+    {
+      "version": "0.12.21",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.21-windows-amd64.tar.gz",
+      "size": 66634242,
+      "signature": "kyR+BDo6rpjSl+OLhFqkNtAgSn150pvBxMOptc1wPVUrPWYxWWJV/Da+aBII+Gh8eVWsmWJX23lySguefFsuBw=="
+    },
     {
       "version": "0.12.20",
       "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.20/suizhi-0.12.20-windows-amd64.tar.gz",
       "size": 66601875,
       "signature": "4Ky8Q3/SqmAi8MCacHD+1S8qNUP0oxl4GFYypTNZwikhRb+wxBGM0SDnYXNV6Q2y71BR55HYoMgLWqg8s1R4BQ=="
-    },
-    {
-      "version": "0.12.19",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.19/suizhi-0.12.19-windows-amd64.tar.gz",
-      "size": 66517748,
-      "signature": "4doRUwQDOGQTfKECXNWDuqLJQMn9G7EAImMiIlFun1vyxKffh3y5jHRyNs0qrNXpN4KgRTR8fEgmolt8vfFQDQ=="
     }
   ]
 }
