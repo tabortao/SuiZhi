@@ -1,42 +1,42 @@
 {
-  "version": "0.12.20",
-  "notes": "### Added\n\n- Word（.docx）导入支持旧版 MathType / Equation 公式自动转 LaTeX；无法直译的 WMF 公式会自动转 PDF 识别，提升题号切分与公式显示的准确性。\n- 智能题库题目卡片新增「截图重新识别」：可最小化穗知后框选题目重新识别，更新题目内容并重新生成标签与知识点；识别中显示旋转图标和「正在识别中……」提示。\n- 题目编辑器的题干、选项、答案、解析新增「AI 排版」，可一键修复乱码、排版错乱与 LaTeX 公式问题。\n- 外部 Agent 通过 MCP 解析 Word 时，竖式公式会自动转为 LaTeX；遇到无法转换的公式会提示改用 PDF 或桌面端导入。\n\n### Changed\n\n- 更新提示移至侧边栏「AI 录入」上方：展开时显示爱心图标、下载进度与重启入口，收起时缩为可点击重启的爱心小图标。\n- 截图工具条移除「Enter 确认 · Esc 取消」文字，仅保留「取消」与「识别」按钮，框选后立即显示。\n- 系统设置「关于」页移除数据目录展示；「备份与恢复」页新增数据目录展示与「打开」按钮。\n\n### Fixed\n\n- 修复截图框选结束后偶尔不出现工具条、需要再点一下鼠标才显示的问题。",
-  "date": "2026-12-19T16:06:37Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.20/suizhi-0.12.20-windows-amd64.tar.gz",
-  "size": 66601875,
-  "signature": "4Ky8Q3/SqmAi8MCacHD+1S8qNUP0oxl4GFYypTNZwikhRb+wxBGM0SDnYXNV6Q2y71BR55HYoMgLWqg8s1R4BQ==",
+  "version": "0.12.21",
+  "notes": "### Added\n\n- 系统设置「备份与恢复」页新增「Word 图片尺寸恢复」：选择当时导入的原始 Word 文档，即可把已入库题目的内联图片和题图恢复为 Word 里的原始大小。\n- 外部 Agent 通过 MCP 解析 Word 时，图片资源会附带 Word 原始宽度，入库后题图大小与 Word 保持一致。\n- 视觉大模型、OCR 大模型、绘图大模型的服务商列表新增「自定义（OpenAI兼容）」，可填写自己的接口地址、模型名称与 API Key。\n\n### Changed\n\n- 视觉大模型服务商「DeepSeek（OpenAI 兼容）」更名为「DeepSeek」。\n\n### Fixed\n\n- 修复 Word 导入题库后题图显示过大：内联题图和独立题图均按 Word 中的原始大小显示。",
+  "date": "2026-12-20T05:08:10Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.21-windows-amd64.tar.gz",
+  "size": 66634242,
+  "signature": "kyR+BDo6rpjSl+OLhFqkNtAgSn150pvBxMOptc1wPVUrPWYxWWJV/Da+aBII+Gh8eVWsmWJX23lySguefFsuBw==",
   "deltas": [
     {
+      "from": "0.12.20",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.20-to-0.12.21-windows-amd64.delta",
+      "size": 2336589,
+      "signature": "T0DVyKfCqE6yw3qFicqDtkjQbIndAGW7GO+/nTDl32PvVQqEBw40P5hguNcPbmNCkViwMrObce0Gla6AaVeKAQ=="
+    },
+    {
       "from": "0.12.19",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.20/suizhi-0.12.19-to-0.12.20-windows-amd64.delta",
-      "size": 2244372,
-      "signature": "/OJnp5jQH3Soa2txVpVaSDCOrX10CxB/Z/0izk8kNxs9KPoEStbS7rKXSDcbM1L6xM2qx+uG7eHpWWf3thcjDA=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.19-to-0.12.21-windows-amd64.delta",
+      "size": 2666830,
+      "signature": "ZkliJ+WhER63gjJsgTdS8RKFAnxKfi7IUcLuCYM3GVR+OMCtuDqhY6BhiCDjpRCtbc1R5PojqrcrjVNSrw8zDg=="
     },
     {
       "from": "0.12.18",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.20/suizhi-0.12.18-to-0.12.20-windows-amd64.delta",
-      "size": 5069856,
-      "signature": "dOEy0qx61ERWNSKqj0b/1UKho8QbbsRyI9hPB70U1dN69nnCIrZHoc1qwzOD/ecfiL+pfiWMbsO4MYh+1+8ACw=="
-    },
-    {
-      "from": "0.12.17",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.20/suizhi-0.12.17-to-0.12.20-windows-amd64.delta",
-      "size": 5124263,
-      "signature": "J4l/BDumvICyvc+DrbSkK/w7vZP6EIM9rdZBYvs6NkXC3pLXHl1XR4bqUbTA23NDGF9re1UuxSo12+fcvCM3CQ=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.18-to-0.12.21-windows-amd64.delta",
+      "size": 5150893,
+      "signature": "XqB/OrhJJ1WjoBrBBjRLK72hTzXshXleAaNYq64TrLmSlLkgUn9Bn579CcjY5729FbCjvyrVYUfJ7/86dS4CBw=="
     }
   ],
   "previous": [
+    {
+      "version": "0.12.20",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.20/suizhi-0.12.20-windows-amd64.tar.gz",
+      "size": 66601875,
+      "signature": "4Ky8Q3/SqmAi8MCacHD+1S8qNUP0oxl4GFYypTNZwikhRb+wxBGM0SDnYXNV6Q2y71BR55HYoMgLWqg8s1R4BQ=="
+    },
     {
       "version": "0.12.19",
       "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.19/suizhi-0.12.19-windows-amd64.tar.gz",
       "size": 66517748,
       "signature": "4doRUwQDOGQTfKECXNWDuqLJQMn9G7EAImMiIlFun1vyxKffh3y5jHRyNs0qrNXpN4KgRTR8fEgmolt8vfFQDQ=="
-    },
-    {
-      "version": "0.12.18",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.18/suizhi-0.12.18-windows-amd64.tar.gz",
-      "size": 64439925,
-      "signature": "dUBo5N7wZ0F8qMQx9A9VUeLIqdkQ+ZYKPI8YU/Oduly6aiDfJndsSRdsL8EwB5HV4It4pm8KN54stTrDVNZ3BQ=="
     }
   ]
 }
