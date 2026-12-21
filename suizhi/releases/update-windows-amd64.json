@@ -1,42 +1,42 @@
 {
-  "version": "0.12.22",
-  "notes": "### Changed\n\n- 记住侧边栏收起状态与 AI 录入窗口的打开状态，下次启动自动恢复。\n\n### Fixed\n\n- 修复通过 MCP 录入的 Word 题目题图仍然偏大的问题：解析 Word 时记录题图原始宽度，入库时自动应用到题图，无需依赖外部 Agent 手动填写；已入库的旧题目仍可在「系统设置 → 备份与恢复 → Word 图片尺寸恢复」中选择原始 Word 修复。",
-  "date": "2026-12-20T05:57:16Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.22/suizhi-0.12.22-windows-amd64.tar.gz",
-  "size": 66634398,
-  "signature": "hiY8oNc1QxlCHMH/0ydZNcGXf8leUZObtCvgXEQCqDuFPln4rxhE5BPa7A2WOo7bK0De5usugF7yHMLgoQqBAw==",
+  "version": "0.13.0",
+  "notes": "### Added\n\n- 系统设置新增「AI 查重」：先全库扫描疑似重复题，再由 AI 复核，人工确认后批量删除重复题；可调整置信度阈值与相似度标准。\n\n### Changed\n\n- AI 查重的人工与 AI 判定结果会记入历史，已判定为不重复的题目以后不再重复分析或出现在疑似列表。\n- 添加试题时的重复题复核会显示 AI 复核结论与把握度，并跳过 AI 判定不重复的题目。\n- 智能题库改为按题库编号增量加载，编辑题目后原地更新，浏览长列表更流畅；页面加载与数学公式渲染进一步提速。\n\n### Fixed\n\n- 系统设置「AI 查重结果」每组题目现在可自由选择删除左侧或右侧题目，也可两侧都保留。\n- 修复题库查重时跨科目题目被误判为重复题的问题。\n\n### Security\n\n- 浏览器端登录增加失败次数限制，并提升密码存储强度。",
+  "date": "2026-12-21T09:57:16Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.13.0/suizhi-0.13.0-windows-amd64.tar.gz",
+  "size": 66671028,
+  "signature": "tp/kVP+3G/5fEqLW2fwJSl1/8EsJLzp43e4zhBW1ZNFWBv4ulzvhbZtLAwtFeD3acFwlPKZBWsd4/IeGiRaXDQ==",
   "deltas": [
     {
+      "from": "0.12.22",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.13.0/suizhi-0.12.22-to-0.13.0-windows-amd64.delta",
+      "size": 2184744,
+      "signature": "6jxSdAAgfMrOL31UooYJCkoixTNmdf0IVnzpPNW1Do400i3oiomg/TW6btlEHvx3wh2LyfaIaYm8w0Ft6YaSAg=="
+    },
+    {
       "from": "0.12.21",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.22/suizhi-0.12.21-to-0.12.22-windows-amd64.delta",
-      "size": 1539241,
-      "signature": "IWlGQLTX0FdBwm+VDNBocscowfR2lqHw0idZODEzCpr+ya0+sQ4w1y+vrrbaqK/+O4KhkpBpe5bM1m8ammsHDg=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.13.0/suizhi-0.12.21-to-0.13.0-windows-amd64.delta",
+      "size": 2074798,
+      "signature": "bzPYEVWxMR3p2pnZ0jI45jrKcoMGfq/+eoO6+xE9kvE7l0bZMbTB7X98mBgsyO1pMvKFp8zaeOCRiJAFRhvFBw=="
     },
     {
       "from": "0.12.20",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.22/suizhi-0.12.20-to-0.12.22-windows-amd64.delta",
-      "size": 2345217,
-      "signature": "JAKXWijPM17+toEv/WBmFe+iY0Q9Img0bSxYHobdXm6aSMHFS2I4DhhnRcQJzK9yqNpPQWFI+3T7VyguW814Bw=="
-    },
-    {
-      "from": "0.12.19",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.22/suizhi-0.12.19-to-0.12.22-windows-amd64.delta",
-      "size": 2679891,
-      "signature": "ZDVDQTjUorsShk+ZIJIGzkmm98qjjfXikGZ1Cl9/dLYWkY+jP/lncVInIMzvqnrg9sG4yL59iLotTcMqQ5+vCA=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.13.0/suizhi-0.12.20-to-0.13.0-windows-amd64.delta",
+      "size": 2549374,
+      "signature": "h6w86yfd6LjMaBUB2AFvwM7DQUPg5eesD/kk+2BaNgTlxT0CTfA9NRlxb/bTsaI62BGjjsr91K6s1aWhwFYTAQ=="
     }
   ],
   "previous": [
+    {
+      "version": "0.12.22",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.22/suizhi-0.12.22-windows-amd64.tar.gz",
+      "size": 66634398,
+      "signature": "hiY8oNc1QxlCHMH/0ydZNcGXf8leUZObtCvgXEQCqDuFPln4rxhE5BPa7A2WOo7bK0De5usugF7yHMLgoQqBAw=="
+    },
     {
       "version": "0.12.21",
       "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.21/suizhi-0.12.21-windows-amd64.tar.gz",
       "size": 66634242,
       "signature": "kyR+BDo6rpjSl+OLhFqkNtAgSn150pvBxMOptc1wPVUrPWYxWWJV/Da+aBII+Gh8eVWsmWJX23lySguefFsuBw=="
-    },
-    {
-      "version": "0.12.20",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.12.20/suizhi-0.12.20-windows-amd64.tar.gz",
-      "size": 66601875,
-      "signature": "4Ky8Q3/SqmAi8MCacHD+1S8qNUP0oxl4GFYypTNZwikhRb+wxBGM0SDnYXNV6Q2y71BR55HYoMgLWqg8s1R4BQ=="
     }
   ]
 }
