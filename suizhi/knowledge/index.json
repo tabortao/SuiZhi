@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "updated": "2026-12-24",
+  "catalogs": [
+    {
+      "stage": "小学",
+      "subject": "道德与法治",
+      "name": "小学道德与法治知识点",
+      "file": "xiaoxue-daodeyufazhi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 261
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "name": "小学科学知识点",
+      "file": "xiaoxue-kexue.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1643
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "name": "小学数学知识点",
+      "file": "xiaoxue-shuxue.json",
+      "updated": "2026-12-23",
+      "nodeCount": 1209
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "name": "小学英语知识点",
+      "file": "xiaoxue-yingyu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 384
+    },
+    {
+      "stage": "小学",
+      "subject": "语文",
+      "name": "小学语文知识点",
+      "file": "xiaoxue-yuwen.json",
+      "updated": "2026-12-24",
+      "nodeCount": 494
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "name": "初中数学知识点",
+      "file": "chuzhong-shuxue.json",
+      "updated": "2026-12-23",
+      "nodeCount": 1696
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "name": "初中英语知识点",
+      "file": "chuzhong-yingyu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 992
+    },
+    {
+      "stage": "初中",
+      "subject": "语文",
+      "name": "初中语文知识点",
+      "file": "chuzhong-yuwen.json",
+      "updated": "2026-12-24",
+      "nodeCount": 806
+    },
+    {
+      "stage": "高中",
+      "subject": "数学",
+      "name": "高中数学知识点",
+      "file": "gaozhong-shuxue.json",
+      "updated": "2026-12-23",
+      "nodeCount": 2131
+    }
+  ]
+}
