@@ -1,31 +1,37 @@
 {
-  "version": "0.14.0",
-  "notes": "### Added\n\n- 学生详情错题 Tab 改为错题统计与知识星云：按知识点自动生成可交互星图（学科筛选、搜索、只看未掌握、共现连线与详情），点击错题图标进入错题本。\n- 录入错题上传手写错题图片时自动压缩为高质量 WebP 并保留原图，头像/原图查看更清晰、体积更小；录入后 AI 自动分析客观错因标签与主观错因诊断、课堂讲解提示。\n- 学生错题页面支持老师标记客观错因标签（常用标签点选 + 自定义新增）、AI 评判并人工微调主观错因诊断与课堂讲解提示。\n- 错题本改为「未掌握 / 已掌握」两个 Tab，标记已掌握的错题自动进入已掌握 Tab。\n- 智能题库右键标签支持全选该标签题目（含子标签），再次点击取消选择。\n- 智能题库右侧新增统计分析图标，支持按概览、学科年级、题型难度、标签知识点、趋势洞察多标签页查看饼图、柱状图、曲线图、热力图等。\n- 导入题库分享包时显示导入进度条，导入完成或失败会弹出提示并发送系统通知。\n- 学生档案新增固定学号，录入学生时按年份、年级自动生成且不重复，编辑页可查看但不能修改。\n- 学生档案支持按已录入学生的年级筛选，默认显示全部并按年级分组、组内按学号排序。\n- 系统设置「AI 查重」支持后台运行、完成后系统通知，并新增可查看的历史查重记录。\n- 系统设置「AI 查重」新增「两道都保留」标记，标记后不再把该组题目列为重复题。\n\n### Changed\n\n- 分享包导出题目携带完整题目信息（选项、答案、解析、配图、知识点、考法、难度、年级版本等元数据及完整标签层级），导出全部题目不再漏题。\n- 优化 PDF 识别题图大小：按 A4 页面比例估算厘米宽度并写入题干预览，已导入的旧题图在题库显示时也自动按 A4/识别 DPI 缩放。\n- 智能题库改回按页浏览，支持设置每页题数、上一页/下一页及跳转到指定页。\n- 智能题库返回时保留当前页与筛选状态，侧栏标签与年级分组数量改为题目数量，页面打开更快。\n- 穗知技能在开始任务前先检查 MCP 连接，发现异常立即停止并提示检查穗知 MCP 或 WorkBuddy「自定义连接器」中的 `suizhi` 连接状态。\n\n### Fixed\n\n- 知识星云恢复为固定的深色宇宙星空效果，不再随浅色主题变灰。\n- 修复深色主题下学生档案、学生详情、错题本与错因面板中文字看不清、背景与边框突兀的问题，并让下拉框、弹层、输入框等 Naive UI 控件适配深色主题。\n- 修复导入题库分享包后标签缺少学科/年级/版本归属、标签树出现重复章节和历史未分类标签的问题，并自动修复已有数据。\n- 修复智能题库左侧分组计数与下方题目数量不一致、「未分版本」分组显示 0 的问题。\n- 修复导入大型题库分享包时预览卡慢、界面无反应的问题，预览列表改为分页显示并增加读取提示。\n- 修复智能题库只选学科时总题目数与年级分组数量、分组内标签数量不一致的问题。",
-  "date": "2026-12-22T12:35:50Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.14.0/suizhi-0.14.0-windows-amd64.tar.gz",
-  "size": 66920271,
-  "signature": "naux7ojcih6FhkaYzmvQypF8h7DdEGaUkgktIwEMoYOey8oxSBn/bij4LaJOxIuiFn/cYNcIGwsOIIV0B9C0Aw==",
+  "version": "0.15.0",
+  "notes": "### Added\n\n- MCP 与穗知技能新增学习管理能力：其他 Agent 可通过 MCP 批量创建与查询学生档案、识别错题照片（OCR）、记录错题与错因、按错题生成练习题（导出 Word/PDF 学生版与教师版）、生成并导出学情报告（HTML/PDF），相关工具用法同步更新到穗知技能文档。\n\n### Changed\n\n- 智能题库支持拖拽调整同级标签顺序。",
+  "date": "2026-12-23T08:00:52Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.0/suizhi-0.15.0-windows-amd64.tar.gz",
+  "size": 67007054,
+  "signature": "oqxYVgZbtZHyBL+gHEUHalcparJkK3EtmNd2brJcbdXQUW3wl0a2wV4G2XFLvkDBG/IOysZufpv+hXBwu07qCA==",
   "deltas": [
     {
+      "from": "0.14.0",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.0/suizhi-0.14.0-to-0.15.0-windows-amd64.delta",
+      "size": 2346088,
+      "signature": "foL8bw0+XsQt6om+6bMwlKiAnLO9ehVQc+86hlakku4QZKNdZQ7mTeymI8b9IkL6lvL29mZ9v1NDhVpgRhS2Ag=="
+    },
+    {
       "from": "0.13.0",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.14.0/suizhi-0.13.0-to-0.14.0-windows-amd64.delta",
-      "size": 2941389,
-      "signature": "TgQQwasiUtU3KkfLF1fFFP4ULdE56Zwbite3jUeaiDH5G1e0XDkUtY7YJTPv6HdP+/Xfsxih+jgeQSLysu64CQ=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.0/suizhi-0.13.0-to-0.15.0-windows-amd64.delta",
+      "size": 3102751,
+      "signature": "bulG/lQDm8r+whQyLreHXk8Zyk+Tlh36G97G+jJRrjMiR3sj9RwtW9stk5VgzHgl5ePgBxOZIP1FT0/4mfXbDg=="
     },
     {
       "from": "0.12.22",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.14.0/suizhi-0.12.22-to-0.14.0-windows-amd64.delta",
-      "size": 3001525,
-      "signature": "/sKw0b1WDVRPlWUcDbS6RYWsZNSvuLPfsJvBDhR4zIjQuiw++zvzucRZHES8P8O0uXNrhk64ABz0vUhWqgWlCQ=="
-    },
-    {
-      "from": "0.12.21",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.14.0/suizhi-0.12.21-to-0.14.0-windows-amd64.delta",
-      "size": 3006221,
-      "signature": "MOTbjFO1n1N/1sUzABU94cwvcjphm3YqcaKEJZzOQy8NaqVkt2JA/oyFcB+1Lt+rm2CEDxeKVcDrkL3aNHtEBg=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.0/suizhi-0.12.22-to-0.15.0-windows-amd64.delta",
+      "size": 3109469,
+      "signature": "VdxbtkpLh+jjh9+iBHXKR12hUa5ICsZ2zfwUEQbITk5FqVHMuN59GunBBHHgxrOO0d+bNm3keFEBVbzNZ0dmDQ=="
     }
   ],
   "previous": [
+    {
+      "version": "0.14.0",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.14.0/suizhi-0.14.0-windows-amd64.tar.gz",
+      "size": 66920271,
+      "signature": "naux7ojcih6FhkaYzmvQypF8h7DdEGaUkgktIwEMoYOey8oxSBn/bij4LaJOxIuiFn/cYNcIGwsOIIV0B9C0Aw=="
+    },
     {
       "version": "0.13.0",
       "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.13.0/suizhi-0.13.0-windows-amd64.tar.gz",
