@@ -51,8 +51,8 @@ bun install
 
 ## 下载
 
-- 完整安装包（含 pandoc）：[v0.14.0 Release](https://gitcode.com/tabortao/SuiZhi/releases/v0.14.0)
-- lite 升级包（不含 pandoc，适合已安装用户）：[v0.14.0 Release](https://gitcode.com/tabortao/SuiZhi/releases/v0.14.0)
-- GitHub 备用下载：[v0.14.0 Release](https://github.com/tabortao/SuiZhi/releases/tag/v0.14.0)
+- 完整安装包（含 pandoc）：[v0.15.0 Release](https://gitcode.com/tabortao/SuiZhi/releases/v0.15.0)
+- lite 升级包（不含 pandoc，适合已安装用户）：[v0.15.0 Release](https://gitcode.com/tabortao/SuiZhi/releases/v0.15.0)
+- GitHub 备用下载：[v0.15.0 Release](https://github.com/tabortao/SuiZhi/releases/tag/v0.15.0)
 
 应用内「设置 → 更新」可检查并安装新版本；GitCode 限流时自动切换 GitHub 备用源。
