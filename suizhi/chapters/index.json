@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "updated": "2026-12-23",
+  "catalogs": [
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "人教版",
+      "name": "初中数学·人教版",
+      "file": "chuzhong-shuxue-renjiao.json",
+      "updated": "2026-12-23",
+      "nodeCount": 1265
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "人教版",
+      "name": "小学数学·人教版",
+      "file": "xiaoxue-shuxue-renjiao.json",
+      "updated": "2026-12-23",
+      "nodeCount": 872
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "人教版",
+      "name": "初中物理·人教版",
+      "file": "chuzhong-wuli-renjiao.json",
+      "updated": "2026-12-23",
+      "nodeCount": 949
+    },
+    {
+      "stage": "高中",
+      "subject": "数学",
+      "curriculum": "人教版",
+      "name": "高中数学·人教版",
+      "file": "gaozhong-shuxue-renjiao.json",
+      "updated": "2026-12-23",
+      "nodeCount": 2131
+    }
+  ]
+}
