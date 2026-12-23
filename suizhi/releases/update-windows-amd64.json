@@ -1,42 +1,42 @@
 {
-  "version": "0.15.0",
-  "notes": "### Added\n\n- MCP 与穗知技能新增学习管理能力：其他 Agent 可通过 MCP 批量创建与查询学生档案、识别错题照片（OCR）、记录错题与错因、按错题生成练习题（导出 Word/PDF 学生版与教师版）、生成并导出学情报告（HTML/PDF），相关工具用法同步更新到穗知技能文档。\n\n### Changed\n\n- 智能题库支持拖拽调整同级标签顺序。",
-  "date": "2026-12-23T08:00:52Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.0/suizhi-0.15.0-windows-amd64.tar.gz",
-  "size": 67007054,
-  "signature": "oqxYVgZbtZHyBL+gHEUHalcparJkK3EtmNd2brJcbdXQUW3wl0a2wV4G2XFLvkDBG/IOysZufpv+hXBwu07qCA==",
+  "version": "0.15.1",
+  "notes": "### Changed\n\n- 内置 pandoc 升级到 3.15，升级应用后启动时会自动把用户目录中的旧版 pandoc 替换为新版。",
+  "date": "2026-12-23T10:06:52Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.1/suizhi-0.15.1-windows-amd64.tar.gz",
+  "size": 69647142,
+  "signature": "RgWh+oPN0Ytth+ftBpGxw3xdzsTBc5Tr6RXgarzXE+TMnD2W01nXBrflgvs9rW72mAVgjIS0obGnaIdVaH/xBA==",
   "deltas": [
     {
+      "from": "0.15.0",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.1/suizhi-0.15.0-to-0.15.1-windows-amd64.delta",
+      "size": 19352498,
+      "signature": "9HdTgUyomFET4+wJMF9b0p3X7SiIdBjIvGdjYB31G0WXXquJVT/jEymyG2pm4uPyDeVDfOyjBLU6ixhywKA4Dg=="
+    },
+    {
       "from": "0.14.0",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.0/suizhi-0.14.0-to-0.15.0-windows-amd64.delta",
-      "size": 2346088,
-      "signature": "foL8bw0+XsQt6om+6bMwlKiAnLO9ehVQc+86hlakku4QZKNdZQ7mTeymI8b9IkL6lvL29mZ9v1NDhVpgRhS2Ag=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.1/suizhi-0.14.0-to-0.15.1-windows-amd64.delta",
+      "size": 19984808,
+      "signature": "N+OPELp5+gF/9NoN9cgFWmXYEhfmy9+EfM5B8BpVlvA01sEDezl/KxP+SK7E8aM+GF2CwCSV/vi4sS2VYPXqAQ=="
     },
     {
       "from": "0.13.0",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.0/suizhi-0.13.0-to-0.15.0-windows-amd64.delta",
-      "size": 3102751,
-      "signature": "bulG/lQDm8r+whQyLreHXk8Zyk+Tlh36G97G+jJRrjMiR3sj9RwtW9stk5VgzHgl5ePgBxOZIP1FT0/4mfXbDg=="
-    },
-    {
-      "from": "0.12.22",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.0/suizhi-0.12.22-to-0.15.0-windows-amd64.delta",
-      "size": 3109469,
-      "signature": "VdxbtkpLh+jjh9+iBHXKR12hUa5ICsZ2zfwUEQbITk5FqVHMuN59GunBBHHgxrOO0d+bNm3keFEBVbzNZ0dmDQ=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.1/suizhi-0.13.0-to-0.15.1-windows-amd64.delta",
+      "size": 20769876,
+      "signature": "8atJx9oI54l4dZZD6rNY5g4V/Oowa950jhgFn1U9A7RS4WDOGvL6TWlo4sO5PCcfIGXOOv2rR760fmuQ3fAtDA=="
     }
   ],
   "previous": [
+    {
+      "version": "0.15.0",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.0/suizhi-0.15.0-windows-amd64.tar.gz",
+      "size": 67007054,
+      "signature": "oqxYVgZbtZHyBL+gHEUHalcparJkK3EtmNd2brJcbdXQUW3wl0a2wV4G2XFLvkDBG/IOysZufpv+hXBwu07qCA=="
+    },
     {
       "version": "0.14.0",
       "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.14.0/suizhi-0.14.0-windows-amd64.tar.gz",
       "size": 66920271,
       "signature": "naux7ojcih6FhkaYzmvQypF8h7DdEGaUkgktIwEMoYOey8oxSBn/bij4LaJOxIuiFn/cYNcIGwsOIIV0B9C0Aw=="
-    },
-    {
-      "version": "0.13.0",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.13.0/suizhi-0.13.0-windows-amd64.tar.gz",
-      "size": 66671028,
-      "signature": "tp/kVP+3G/5fEqLW2fwJSl1/8EsJLzp43e4zhBW1ZNFWBv4ulzvhbZtLAwtFeD3acFwlPKZBWsd4/IeGiRaXDQ=="
     }
   ]
 }
