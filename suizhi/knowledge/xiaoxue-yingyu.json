@@ -1,0 +1,1292 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "name": "小学英语知识点",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "语音",
+      "children": [
+        {
+          "title": "发音",
+          "children": [
+            {
+              "title": "字母的发音",
+              "children": [
+                {
+                  "title": "元音字母的发音"
+                },
+                {
+                  "title": "辅音字母的发音"
+                }
+              ]
+            },
+            {
+              "title": "字母组合的发音",
+              "children": [
+                {
+                  "title": "元音字母组合的发音"
+                },
+                {
+                  "title": "辅音字母组合的发音"
+                },
+                {
+                  "title": "其他字母组合的发音"
+                }
+              ]
+            },
+            {
+              "title": "重音"
+            },
+            {
+              "title": "语调"
+            },
+            {
+              "title": "音节"
+            },
+            {
+              "title": "停顿/连读/爆破"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "字母",
+      "children": [
+        {
+          "title": "字母的书写"
+        },
+        {
+          "title": "字母的分类"
+        },
+        {
+          "title": "字母的排序"
+        }
+      ]
+    },
+    {
+      "title": "词汇",
+      "children": [
+        {
+          "title": "词汇分类",
+          "children": [
+            {
+              "title": "类别分类"
+            },
+            {
+              "title": "词性分类"
+            }
+          ]
+        },
+        {
+          "title": "词汇辨析",
+          "children": [
+            {
+              "title": "名词辨析"
+            },
+            {
+              "title": "动词辨析"
+            },
+            {
+              "title": "代词辨析"
+            },
+            {
+              "title": "形容词辨析"
+            },
+            {
+              "title": "副词辨析"
+            },
+            {
+              "title": "介词辨析"
+            },
+            {
+              "title": "冠词辨析"
+            },
+            {
+              "title": "连词辨析"
+            }
+          ]
+        },
+        {
+          "title": "其他词汇知识",
+          "children": [
+            {
+              "title": "同义词"
+            },
+            {
+              "title": "对应词"
+            },
+            {
+              "title": "反义词"
+            },
+            {
+              "title": "词性转换"
+            },
+            {
+              "title": "全写和缩写"
+            }
+          ]
+        },
+        {
+          "title": "短语/固定搭配",
+          "children": [
+            {
+              "title": "名词词组"
+            },
+            {
+              "title": "动词短语"
+            },
+            {
+              "title": "介词固定搭配"
+            },
+            {
+              "title": "形容词短语"
+            },
+            {
+              "title": "其他固定搭配"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "语法",
+      "children": [
+        {
+          "title": "名词",
+          "children": [
+            {
+              "title": "名词的数",
+              "children": [
+                {
+                  "title": "不可数名词"
+                },
+                {
+                  "title": "可数名词及其单复数"
+                }
+              ]
+            },
+            {
+              "title": "名词所有格"
+            },
+            {
+              "title": "专有名词"
+            },
+            {
+              "title": "集合名词"
+            },
+            {
+              "title": "名词的用法"
+            }
+          ]
+        },
+        {
+          "title": "冠词",
+          "children": [
+            {
+              "title": "不定冠词(a,an)"
+            },
+            {
+              "title": "定冠词（the）"
+            },
+            {
+              "title": "零冠词"
+            }
+          ]
+        },
+        {
+          "title": "代词",
+          "children": [
+            {
+              "title": "人称代词"
+            },
+            {
+              "title": "物主代词",
+              "children": [
+                {
+                  "title": "形容词性物主代词"
+                },
+                {
+                  "title": "名词性物主代词"
+                }
+              ]
+            },
+            {
+              "title": "指示代词"
+            },
+            {
+              "title": "疑问代词"
+            },
+            {
+              "title": "不定代词"
+            },
+            {
+              "title": "反身代词"
+            },
+            {
+              "title": "相互代词"
+            }
+          ]
+        },
+        {
+          "title": "数词",
+          "children": [
+            {
+              "title": "基数词"
+            },
+            {
+              "title": "序数词"
+            },
+            {
+              "title": "数词的用法"
+            }
+          ]
+        },
+        {
+          "title": "形容词",
+          "children": [
+            {
+              "title": "形容词原级"
+            },
+            {
+              "title": "形容词的比较级和最高级",
+              "children": [
+                {
+                  "title": "形容词比较级"
+                },
+                {
+                  "title": "形容词最高级"
+                }
+              ]
+            },
+            {
+              "title": "形容词的用法"
+            }
+          ]
+        },
+        {
+          "title": "副词",
+          "children": [
+            {
+              "title": "副词原级"
+            },
+            {
+              "title": "副词的比较级和最高级",
+              "children": [
+                {
+                  "title": "副词比较级"
+                },
+                {
+                  "title": "副词最高级"
+                }
+              ]
+            },
+            {
+              "title": "副词分类",
+              "children": [
+                {
+                  "title": "疑问副词"
+                },
+                {
+                  "title": "程度副词"
+                },
+                {
+                  "title": "频度副词"
+                },
+                {
+                  "title": "时间副词"
+                },
+                {
+                  "title": "地点副词"
+                },
+                {
+                  "title": "方式副词"
+                }
+              ]
+            },
+            {
+              "title": "副词的用法"
+            }
+          ]
+        },
+        {
+          "title": "介词",
+          "children": [
+            {
+              "title": "时间介词"
+            },
+            {
+              "title": "地点方位介词"
+            },
+            {
+              "title": "方式介词"
+            },
+            {
+              "title": "原因介词"
+            },
+            {
+              "title": "目的介词"
+            },
+            {
+              "title": "伴随介词"
+            },
+            {
+              "title": "其他介词"
+            },
+            {
+              "title": "介词的用法",
+              "children": [
+                {
+                  "title": "介词后+doing"
+                },
+                {
+                  "title": "介词的其他用法"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "连词",
+          "children": [
+            {
+              "title": "表并列关系的连词"
+            },
+            {
+              "title": "表转折关系的连词"
+            },
+            {
+              "title": "表选择关系的连词"
+            },
+            {
+              "title": "表因果关系的连词"
+            },
+            {
+              "title": "从属连词"
+            }
+          ]
+        },
+        {
+          "title": "动词",
+          "children": [
+            {
+              "title": "实义动词"
+            },
+            {
+              "title": "系动词",
+              "children": [
+                {
+                  "title": "be动词"
+                },
+                {
+                  "title": "感官动词"
+                },
+                {
+                  "title": "变化动词"
+                },
+                {
+                  "title": "其他系动词"
+                }
+              ]
+            },
+            {
+              "title": "助动词",
+              "children": [
+                {
+                  "title": "be动词作助动词"
+                },
+                {
+                  "title": "do/does/did作助动词"
+                },
+                {
+                  "title": "shall/will作助动词"
+                },
+                {
+                  "title": "have/has/had作助动词"
+                },
+                {
+                  "title": "其他助动词"
+                }
+              ]
+            },
+            {
+              "title": "情态动词",
+              "children": [
+                {
+                  "title": "can/could表示能力/能够"
+                },
+                {
+                  "title": "can/could表示允许/请求"
+                },
+                {
+                  "title": "may表示允许/请求"
+                },
+                {
+                  "title": "may表示可能"
+                },
+                {
+                  "title": "must"
+                },
+                {
+                  "title": "should"
+                },
+                {
+                  "title": "need"
+                },
+                {
+                  "title": "might"
+                },
+                {
+                  "title": "shall"
+                },
+                {
+                  "title": "would"
+                },
+                {
+                  "title": "will"
+                },
+                {
+                  "title": "have/has//had to"
+                },
+                {
+                  "title": "had better"
+                },
+                {
+                  "title": "ought to"
+                },
+                {
+                  "title": "dare"
+                },
+                {
+                  "title": "其他情态动词"
+                }
+              ]
+            },
+            {
+              "title": "动词形式",
+              "children": [
+                {
+                  "title": "动词原形"
+                },
+                {
+                  "title": "动词的第三人称单数"
+                },
+                {
+                  "title": "动词的现在分词"
+                },
+                {
+                  "title": "动词的过去式"
+                },
+                {
+                  "title": "动名词"
+                },
+                {
+                  "title": "动词不定式"
+                },
+                {
+                  "title": "动词的过去分词"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "时态",
+          "children": [
+            {
+              "title": "一般现在时"
+            },
+            {
+              "title": "一般过去时"
+            },
+            {
+              "title": "一般将来时"
+            },
+            {
+              "title": "现在进行时"
+            },
+            {
+              "title": "现在完成时"
+            },
+            {
+              "title": "时态的辨析"
+            }
+          ]
+        },
+        {
+          "title": "被动语态"
+        },
+        {
+          "title": "陈述句肯定形式"
+        },
+        {
+          "title": "陈述句否定形式"
+        },
+        {
+          "title": "一般疑问句",
+          "children": [
+            {
+              "title": "be动词引导的一般疑问句及其回答"
+            },
+            {
+              "title": "助动词引导的一般疑问句及其回答"
+            },
+            {
+              "title": "情态动词引导的一般疑问句及其回答"
+            }
+          ]
+        },
+        {
+          "title": "特殊疑问句",
+          "children": [
+            {
+              "title": "what引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "what colour引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "what time引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "which/what season引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "what size引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "what day引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "when引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "where引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "which引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "who/whom引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "whose引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "why引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "how引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "how far引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "how heavy引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "how long引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "how many引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "how much引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "how often引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "how old引导的特殊疑问句及其回答"
+            },
+            {
+              "title": "how tall 引导的特殊疑问句及其问答"
+            },
+            {
+              "title": "how big引导的特殊疑问句及其问答"
+            },
+            {
+              "title": "其他特殊疑问句及其回答"
+            }
+          ]
+        },
+        {
+          "title": "选择疑问句"
+        },
+        {
+          "title": "反义疑问句"
+        },
+        {
+          "title": "祈使句",
+          "children": [
+            {
+              "title": "祈使句肯定形式"
+            },
+            {
+              "title": "祈使句否定形式"
+            }
+          ]
+        },
+        {
+          "title": "感叹句",
+          "children": [
+            {
+              "title": "what引导的感叹句"
+            },
+            {
+              "title": "how引导的感叹句"
+            }
+          ]
+        },
+        {
+          "title": "there be句型",
+          "children": [
+            {
+              "title": "there is+其他"
+            },
+            {
+              "title": "there are+其他"
+            },
+            {
+              "title": "there was+其他"
+            },
+            {
+              "title": "there were+其他"
+            },
+            {
+              "title": "there be 句型的一般疑问句及回答"
+            },
+            {
+              "title": "there be 句型的特殊疑问句及回答"
+            },
+            {
+              "title": "there be 句型的就近原则"
+            }
+          ]
+        },
+        {
+          "title": "倒装句"
+        },
+        {
+          "title": "省略句"
+        },
+        {
+          "title": "并列句"
+        },
+        {
+          "title": "条件句"
+        },
+        {
+          "title": "宾语从句"
+        },
+        {
+          "title": "定语从句"
+        },
+        {
+          "title": "状语从句"
+        },
+        {
+          "title": "疑问句"
+        },
+        {
+          "title": "句子的应用",
+          "children": [
+            {
+              "title": "主谓一致"
+            },
+            {
+              "title": "单复数句子转换"
+            },
+            {
+              "title": "肯定句与否定句转换"
+            },
+            {
+              "title": "陈述句与一般疑问句转换"
+            },
+            {
+              "title": "陈述句与反义疑问句转换"
+            },
+            {
+              "title": "陈述句与感叹句转换"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "情景交际用语",
+      "children": [
+        {
+          "title": "社会交往",
+          "children": [
+            {
+              "title": "问候"
+            },
+            {
+              "title": "介绍"
+            },
+            {
+              "title": "告别"
+            },
+            {
+              "title": "建议"
+            },
+            {
+              "title": "请求"
+            },
+            {
+              "title": "道歉"
+            },
+            {
+              "title": "赞扬"
+            },
+            {
+              "title": "邀请"
+            },
+            {
+              "title": "致谢"
+            },
+            {
+              "title": "拒绝"
+            },
+            {
+              "title": "命令"
+            },
+            {
+              "title": "提供帮助和应答"
+            },
+            {
+              "title": "祝愿祝贺"
+            },
+            {
+              "title": "描述"
+            }
+          ]
+        },
+        {
+          "title": "个人情况",
+          "children": [
+            {
+              "title": "姓名"
+            },
+            {
+              "title": "年龄"
+            },
+            {
+              "title": "身高体重"
+            },
+            {
+              "title": "个人能力"
+            },
+            {
+              "title": "职业"
+            },
+            {
+              "title": "兴趣爱好"
+            },
+            {
+              "title": "喜好"
+            },
+            {
+              "title": "愿望和计划"
+            },
+            {
+              "title": "外貌特征"
+            },
+            {
+              "title": "身体健康"
+            }
+          ]
+        },
+        {
+          "title": "场所场景",
+          "children": [
+            {
+              "title": "看病"
+            },
+            {
+              "title": "购物"
+            },
+            {
+              "title": "学校"
+            },
+            {
+              "title": "就餐"
+            },
+            {
+              "title": "问路"
+            },
+            {
+              "title": "打电话"
+            }
+          ]
+        },
+        {
+          "title": "日常生活",
+          "children": [
+            {
+              "title": "颜色"
+            },
+            {
+              "title": "数量"
+            },
+            {
+              "title": "形状"
+            },
+            {
+              "title": "饮食"
+            },
+            {
+              "title": "动物"
+            },
+            {
+              "title": "旅游"
+            },
+            {
+              "title": "交通工具"
+            },
+            {
+              "title": "标志"
+            },
+            {
+              "title": "服装"
+            },
+            {
+              "title": "购物"
+            },
+            {
+              "title": "价格"
+            },
+            {
+              "title": "季节与天气"
+            },
+            {
+              "title": "家庭与朋友"
+            },
+            {
+              "title": "节假日"
+            },
+            {
+              "title": "经常做的事"
+            },
+            {
+              "title": "过去发生的事"
+            },
+            {
+              "title": "物品位置"
+            },
+            {
+              "title": "方位或地方"
+            },
+            {
+              "title": "文体活动"
+            },
+            {
+              "title": "身体状况或情绪"
+            },
+            {
+              "title": "时间及日期",
+              "children": [
+                {
+                  "title": "时间"
+                },
+                {
+                  "title": "日期"
+                }
+              ]
+            },
+            {
+              "title": "英文常识"
+            }
+          ]
+        },
+        {
+          "title": "其他情景交际用语"
+        }
+      ]
+    },
+    {
+      "title": "语篇主题",
+      "children": [
+        {
+          "title": "人与自我",
+          "children": [
+            {
+              "title": "个人情况",
+              "children": [
+                {
+                  "title": "个人信息"
+                },
+                {
+                  "title": "家庭信息"
+                },
+                {
+                  "title": "个人经历"
+                },
+                {
+                  "title": "兴趣爱好"
+                },
+                {
+                  "title": "外貌与性格"
+                },
+                {
+                  "title": "个人能力"
+                },
+                {
+                  "title": "穿着打扮"
+                },
+                {
+                  "title": "想象与梦境"
+                }
+              ]
+            },
+            {
+              "title": "家庭与朋友",
+              "children": [
+                {
+                  "title": "家人和亲友"
+                },
+                {
+                  "title": "朋友"
+                },
+                {
+                  "title": "其他人"
+                }
+              ]
+            },
+            {
+              "title": "日常生活",
+              "children": [
+                {
+                  "title": "家庭生活"
+                },
+                {
+                  "title": "周末活动"
+                },
+                {
+                  "title": "学校生活"
+                },
+                {
+                  "title": "假日活动"
+                },
+                {
+                  "title": "生日活动"
+                },
+                {
+                  "title": "娱乐活动"
+                }
+              ]
+            },
+            {
+              "title": "居住环境",
+              "children": [
+                {
+                  "title": "房屋与住所"
+                },
+                {
+                  "title": "居室"
+                },
+                {
+                  "title": "家具和家庭用品"
+                }
+              ]
+            },
+            {
+              "title": "学校",
+              "children": [
+                {
+                  "title": "学校设施"
+                },
+                {
+                  "title": "学习科目"
+                },
+                {
+                  "title": "学校人员"
+                },
+                {
+                  "title": "学校活动",
+                  "children": [
+                    {
+                      "title": "社团/俱乐部"
+                    },
+                    {
+                      "title": "考试/竞赛"
+                    },
+                    {
+                      "title": "文体/聚会活动"
+                    },
+                    {
+                      "title": "游览活动"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "饮食",
+              "children": [
+                {
+                  "title": "食物与饮料"
+                },
+                {
+                  "title": "点餐"
+                },
+                {
+                  "title": "对食物的喜恶"
+                },
+                {
+                  "title": "其他饮食相关话题"
+                }
+              ]
+            },
+            {
+              "title": "身体与健康",
+              "children": [
+                {
+                  "title": "身体部位"
+                },
+                {
+                  "title": "健康生活"
+                },
+                {
+                  "title": "卫生习惯"
+                },
+                {
+                  "title": "疾病与医疗"
+                }
+              ]
+            },
+            {
+              "title": "情感与情绪",
+              "children": [
+                {
+                  "title": "情感"
+                },
+                {
+                  "title": "情绪"
+                }
+              ]
+            },
+            {
+              "title": "购物"
+            },
+            {
+              "title": "物品与方位"
+            },
+            {
+              "title": "计划与安排"
+            },
+            {
+              "title": "文具用品与玩具"
+            },
+            {
+              "title": "哲理感悟"
+            },
+            {
+              "title": "安全与救护"
+            }
+          ]
+        },
+        {
+          "title": "人与社会",
+          "children": [
+            {
+              "title": "社会热点"
+            },
+            {
+              "title": "守则与制度"
+            },
+            {
+              "title": "社会服务"
+            },
+            {
+              "title": "人际沟通"
+            },
+            {
+              "title": "职业与理想"
+            },
+            {
+              "title": "百科知识"
+            },
+            {
+              "title": "节日",
+              "children": [
+                {
+                  "title": "传统节日"
+                },
+                {
+                  "title": "外来节日"
+                },
+                {
+                  "title": "国际节日"
+                },
+                {
+                  "title": "民族节日"
+                },
+                {
+                  "title": "其他节日"
+                }
+              ]
+            },
+            {
+              "title": "旅游交通",
+              "children": [
+                {
+                  "title": "旅游"
+                },
+                {
+                  "title": "交通方式"
+                },
+                {
+                  "title": "交通规则"
+                },
+                {
+                  "title": "参观"
+                },
+                {
+                  "title": "问路"
+                }
+              ]
+            },
+            {
+              "title": "城市与景点建筑",
+              "children": [
+                {
+                  "title": "中国城市与景点建筑"
+                },
+                {
+                  "title": "外国城市与景点建筑"
+                },
+                {
+                  "title": "处所与方位"
+                }
+              ]
+            },
+            {
+              "title": "文学",
+              "children": [
+                {
+                  "title": "寓言故事"
+                },
+                {
+                  "title": "童话故事"
+                },
+                {
+                  "title": "人物故事"
+                },
+                {
+                  "title": "动物故事"
+                }
+              ]
+            },
+            {
+              "title": "艺术",
+              "children": [
+                {
+                  "title": "电影与戏剧"
+                },
+                {
+                  "title": "音乐与舞蹈"
+                },
+                {
+                  "title": "绘画与展览"
+                },
+                {
+                  "title": "其他艺术"
+                }
+              ]
+            },
+            {
+              "title": "体育",
+              "children": [
+                {
+                  "title": "体育赛事"
+                },
+                {
+                  "title": "体育活动"
+                },
+                {
+                  "title": "体育精神"
+                }
+              ]
+            },
+            {
+              "title": "时代变迁",
+              "children": [
+                {
+                  "title": "叙事忆旧"
+                },
+                {
+                  "title": "畅想未来"
+                },
+                {
+                  "title": "今昔对比"
+                }
+              ]
+            },
+            {
+              "title": "文化常识"
+            },
+            {
+              "title": "名人事迹"
+            },
+            {
+              "title": "通讯与媒体"
+            },
+            {
+              "title": "世界",
+              "children": [
+                {
+                  "title": "国家与民族"
+                },
+                {
+                  "title": "国籍与人民"
+                }
+              ]
+            },
+            {
+              "title": "科学技术"
+            },
+            {
+              "title": "发明创新"
+            }
+          ]
+        },
+        {
+          "title": "人与自然",
+          "children": [
+            {
+              "title": "季节与天气"
+            },
+            {
+              "title": "动物"
+            },
+            {
+              "title": "植物"
+            },
+            {
+              "title": "山川与河流"
+            },
+            {
+              "title": "环境",
+              "children": [
+                {
+                  "title": "环境保护"
+                }
+              ]
+            },
+            {
+              "title": "颜色"
+            },
+            {
+              "title": "天体宇宙"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
