@@ -1,0 +1,999 @@
+{
+  "schema": 1,
+  "stage": "高中",
+  "subject": "英语",
+  "curriculum": "人教版",
+  "name": "高中英语·人教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "必修第一册",
+      "children": [
+        {
+          "title": "Welcome unit",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Building up your vocabulary"
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 Teenage Life",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Travelling Around",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Sports and Fitness",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Natural Disasters",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Languages Around the World",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 1 TEENAGE LIFE"
+            },
+            {
+              "title": "UNIT 2 TRAVELLING AROUND"
+            },
+            {
+              "title": "UNIT 3 SPORTS AND FITNESS"
+            },
+            {
+              "title": "UNIT 4 NATURAL DISASTERS"
+            },
+            {
+              "title": "UNIT 5 LANGUAGES AROUND THE WORLD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第二册",
+      "children": [
+        {
+          "title": "Unit 1  Cultural Heritage",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Wildlife Protection",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3  The Internet",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4  History and Traditions",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5  Music",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 1 CULTURAL HERITAGE"
+            },
+            {
+              "title": "UNIT 2 WILDLIFE PROTECTION"
+            },
+            {
+              "title": "UNIT 3 THE INTERNET"
+            },
+            {
+              "title": "UNIT 4 HISTORY AND TRADITIONS"
+            },
+            {
+              "title": "UNIT 5 MUSIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Festivals and Celebrations",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Morals and Virtues",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Diverse Cultures",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Space Exploration",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 The Value of Money",
+          "children": [
+            {
+              "title": "Listening and Speaking"
+            },
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Discovering Useful Structures"
+            },
+            {
+              "title": "Listening and Talking"
+            },
+            {
+              "title": "Reading for Writing"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 1 FESTIVALS AND CELEBRATIONS"
+            },
+            {
+              "title": "UNIT 2 MORALS AND VIRTUES"
+            },
+            {
+              "title": "UNIT 3 DIVERSE CULTURES"
+            },
+            {
+              "title": "UNIT 4 SPACE EXPLORATION"
+            },
+            {
+              "title": "UNIT 5 THE VALUE OF MONEY"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 People of Achievement",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Looking into the Future",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Fascinating Parks",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Body Language",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Working the Land",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 1 PEOPLE OF ACHIEVEMENT"
+            },
+            {
+              "title": "UNIT 2 LOOKING INTO THE FUTURE"
+            },
+            {
+              "title": "UNIT 3 FASCINATING PARKS"
+            },
+            {
+              "title": "UNIT 4 BODY LANGUAGE"
+            },
+            {
+              "title": "UNIT 5 WORKING THE LAND"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Science and Scientists",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Bridging Cultures",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Food and Culture",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Journey Across a Vast Land",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 First Aid",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 1 SCIENCE AND SCIENTISTS"
+            },
+            {
+              "title": "UNIT 2 BRIDGING CULTURES"
+            },
+            {
+              "title": "UNIT 3 FOOD AND CULTURE"
+            },
+            {
+              "title": "UNIT 4 JOURNEY ACROSS A VAST LAND"
+            },
+            {
+              "title": "UNIT 5 FIRST AID"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Art",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Healthy Lifestyle",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Environmental Protection",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Adversity and Courage",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Poems",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 1 ART"
+            },
+            {
+              "title": "UNIT 2 HEALTHY LIFESTYLE"
+            },
+            {
+              "title": "UNIT 3 ENVIRONMENTAL PROTECTION"
+            },
+            {
+              "title": "UNIT 4 ADVERSITY AND COURAGE"
+            },
+            {
+              "title": "UNIT 5 POEMS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第四册",
+      "children": [
+        {
+          "title": "Unit 1 Science Fiction",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Iconic Attractions",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Sea Exploration",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Sharing",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Launching Your Career",
+          "children": [
+            {
+              "title": "Reading and Thinking"
+            },
+            {
+              "title": "Learning About Language"
+            },
+            {
+              "title": "Using Language"
+            },
+            {
+              "title": "Assessing Your Progress"
+            },
+            {
+              "title": "Video Time"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 1 SCIENCE FICTION"
+            },
+            {
+              "title": "UNIT 2 ICONIC ATTRACTIONS"
+            },
+            {
+              "title": "UNIT 3 SEA EXPLORATION"
+            },
+            {
+              "title": "UNIT 4 SHARING"
+            },
+            {
+              "title": "UNIT 5 LAUNCHING YOUR CAREER"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
