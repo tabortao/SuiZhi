@@ -1,0 +1,333 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "教科版（五四学制）（2012）",
+  "name": "初中英语·教科版（五四学制）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The First Day"
+        },
+        {
+          "title": "Unit 2  My Class"
+        },
+        {
+          "title": "Unit 3  Sports Day"
+        },
+        {
+          "title": "Unit 4  Review"
+        },
+        {
+          "title": "Unit 5  Families"
+        },
+        {
+          "title": "Unit 6  My Sister"
+        },
+        {
+          "title": "Unit 7  My House"
+        },
+        {
+          "title": "Unit 8  Review"
+        },
+        {
+          "title": "Unit 9  Susan's Day"
+        },
+        {
+          "title": "Unit 10  Shopping at Home"
+        },
+        {
+          "title": "Unit 11  How to Make Pancakes?"
+        },
+        {
+          "title": "Unit 12  Review"
+        },
+        {
+          "title": "综合复习与测试"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Our Hobbies"
+        },
+        {
+          "title": "Unit 2 Different Dreams"
+        },
+        {
+          "title": "Unit 3 Club Activities"
+        },
+        {
+          "title": "Unit 4 Review"
+        },
+        {
+          "title": "Unit 5 Vincent van Gogh"
+        },
+        {
+          "title": "Unit 6 You Are My Sunshine"
+        },
+        {
+          "title": "Unit 7 Suhe and Jingky"
+        },
+        {
+          "title": "Unit 8 Review"
+        },
+        {
+          "title": "Unit 9 The Fox without a Tail"
+        },
+        {
+          "title": "Unit 10 Animal Care"
+        },
+        {
+          "title": "Unit 11 What Happened to the Dinosaurs?"
+        },
+        {
+          "title": "Unit 12 Review"
+        }
+      ]
+    },
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The Storm"
+        },
+        {
+          "title": "Unit 2 Special Days"
+        },
+        {
+          "title": "Unit 3 Believe It or Not"
+        },
+        {
+          "title": "Unit 4 Review"
+        },
+        {
+          "title": "Unit 5 Dumplings around the World"
+        },
+        {
+          "title": "Unit 6 The Best Rice Dish"
+        },
+        {
+          "title": "Unit 7 The History of Tea"
+        },
+        {
+          "title": "Unit 8 Review"
+        },
+        {
+          "title": "Unit 9 Staying Healthy"
+        },
+        {
+          "title": "Unit 10 Exciting Sports"
+        },
+        {
+          "title": "Unit 11 Laughter Makes You Happy"
+        },
+        {
+          "title": "Unit 12 Review"
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Jenny's Winter Space Camp"
+        },
+        {
+          "title": "Unit 2 Traveling in China"
+        },
+        {
+          "title": "Unit 3 Finding the Way"
+        },
+        {
+          "title": "Unit 4 Review"
+        },
+        {
+          "title": "Unit 5 Say It without Words"
+        },
+        {
+          "title": "Unit 6 Culture Quiz"
+        },
+        {
+          "title": "Unit 7 What's in the Ads?"
+        },
+        {
+          "title": "Unit 8 Review"
+        },
+        {
+          "title": "Unit 9 Different Cultures"
+        },
+        {
+          "title": "Unit 10 Different Kinds of English"
+        },
+        {
+          "title": "Unit 11 Across Generations"
+        },
+        {
+          "title": "Unit 12 Review"
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1  The Big Move"
+        },
+        {
+          "title": "Unit 2  Online School"
+        },
+        {
+          "title": "Unit 3  The Forbidden City"
+        },
+        {
+          "title": "Unit 4  Review"
+        },
+        {
+          "title": "Unit 5  It Smells Good"
+        },
+        {
+          "title": "Unit 6  A Special Machine"
+        },
+        {
+          "title": "Unit 7  The World of Nature"
+        },
+        {
+          "title": "Unit 8  Review"
+        },
+        {
+          "title": "Unit 9  A Volunteer"
+        },
+        {
+          "title": "Unit 10  Earth Day"
+        },
+        {
+          "title": "Unit 11  Reduce, Reuse, Recycle"
+        },
+        {
+          "title": "Unit 12  Review"
+        },
+        {
+          "title": "综合复习与测试"
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Not Too Short"
+        },
+        {
+          "title": "Unit 2 Never Give Up"
+        },
+        {
+          "title": "Unit 3 Yang LiWei's Mission to Space"
+        },
+        {
+          "title": "Unit 4 Review"
+        },
+        {
+          "title": "Unit 5 Animals Helping People"
+        },
+        {
+          "title": "Unit 6 The Magic Trick"
+        },
+        {
+          "title": "Unit 7 An Amazing Plant"
+        },
+        {
+          "title": "Unit 8 Review"
+        },
+        {
+          "title": "Unit 9 Preparing for the Future"
+        },
+        {
+          "title": "Unit 10 The Future World"
+        },
+        {
+          "title": "Unit 11 Ender's Game"
+        },
+        {
+          "title": "Unit 12 Review"
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1  The Wise Man's Advice"
+        },
+        {
+          "title": "Unit 2  The Frog Prince"
+        },
+        {
+          "title": "Unit 3  Election Promises"
+        },
+        {
+          "title": "Unit 4  Growing Good Corn"
+        },
+        {
+          "title": "Unit 5  A Very Special Olympics"
+        },
+        {
+          "title": "Unit 6  A United Effort"
+        },
+        {
+          "title": "Unit 7  The Rewards of Kindness"
+        },
+        {
+          "title": "Unit 8  The International Red Cross"
+        },
+        {
+          "title": "Unit 9  Help Yourself by Helping Others"
+        },
+        {
+          "title": "综合复习与测试"
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Unit 1  The Picture of Peace"
+        },
+        {
+          "title": "Unit 2  Getting Along"
+        },
+        {
+          "title": "Unit 3  Building Bridge"
+        },
+        {
+          "title": "Unit 4  Wang Wei's Dream"
+        },
+        {
+          "title": "Unit 5  The Way to Success"
+        },
+        {
+          "title": "Unit 6  A Girl Named Wilma"
+        },
+        {
+          "title": "Unit 7  The Bad Attitude"
+        },
+        {
+          "title": "Unit 8  You Find What You Are Looking for"
+        },
+        {
+          "title": "Unit 9  Optimism and Pessimism"
+        },
+        {
+          "title": "综合复习与测试"
+        }
+      ]
+    }
+  ]
+}
