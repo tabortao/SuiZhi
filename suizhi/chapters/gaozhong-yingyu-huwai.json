@@ -1,0 +1,886 @@
+{
+  "schema": 1,
+  "stage": "高中",
+  "subject": "英语",
+  "curriculum": "沪外版",
+  "name": "高中英语·沪外版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 School Life",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Language and Culture",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and  Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Travel",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Customs and Traditions",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Nature",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Animals",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Food",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Sports",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Road to Success",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Art and Artists",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Healthy Lifestyle",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Life and Technology",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening and Viewing"
+                },
+                {
+                  "title": "Moving Forward"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Further Exploration"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Learning for Life",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening,Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Volunteering",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening,Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Adventuring",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening,Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Future Living",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening,Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Scientists",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Language and Mind",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Charity",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Disaster Survival",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Fighting Stress",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Cherishing Friendship",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Exploring the Unknown",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Protecting the Environment",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第四册",
+      "children": [
+        {
+          "title": "Unit 1 Achieving Effective Communication",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Learning about Trade and Economy",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Delving into History",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Approaching Classics",
+          "children": [
+            {
+              "title": "Reading A",
+              "children": [
+                {
+                  "title": "Digging in"
+                },
+                {
+                  "title": "Listening, Viewing and Speaking"
+                }
+              ]
+            },
+            {
+              "title": "Reading B",
+              "children": [
+                {
+                  "title": "Critical Thinking"
+                },
+                {
+                  "title": "Writing"
+                },
+                {
+                  "title": "Further Exploration"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
