@@ -1,0 +1,1355 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "清华版（2012）",
+  "name": "小学英语·清华版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Parts of my body",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Animals",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Colors",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Activities",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading Are you my mother"
+        }
+      ]
+    },
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My numbers",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 In the morning",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Means of transport",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Health food",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading The goat family"
+        }
+      ]
+    },
+    {
+      "title": "二年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The English letters",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Clothes",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Weather",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Opposites",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading The little dough man"
+        }
+      ]
+    },
+    {
+      "title": "二年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Shapes",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Feelings",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Jobs",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Seasons",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading Goldilocks in the bears' house"
+        }
+      ]
+    },
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The long vowel sounds",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 The short vowel sounds",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Let's do math!",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Good habits",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading The farmer and the radish"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My friends and me",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Interesting opposites",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Special days",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 What are you doing?",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading The three little pigs"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What are you going to do?",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Where are they?",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Feelings and reactions",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Advice on how to keep healthy",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading Give and take"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Home sweet home",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Going somewhere",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 When I grow up...",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Seasons and months of the year",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading Who is the strongest?"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Where is this?",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Let's go shopping!",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Little Ellen's diary",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 How much do you know?",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading The farmer and the lazy animals"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Welcome to my school!",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 What's your hobby?",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The environment and us",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Billy's adventures",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading Snow white and the seven dwarfs"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Come meet our friends",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Animals and science",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Interesting holidays",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 World famous fables",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading Cinderella"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Telephone conversations",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            },
+            {
+              "title": "Lesson 7"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Wonderful holidays",
+          "children": [
+            {
+              "title": "Lesson 8"
+            },
+            {
+              "title": "Lesson 9"
+            },
+            {
+              "title": "Lesson 10"
+            },
+            {
+              "title": "Lesson 11"
+            },
+            {
+              "title": "Lesson 12"
+            },
+            {
+              "title": "Lesson 13"
+            },
+            {
+              "title": "Lesson 14"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Great people",
+          "children": [
+            {
+              "title": "Lesson 15"
+            },
+            {
+              "title": "Lesson 16"
+            },
+            {
+              "title": "Lesson 17"
+            },
+            {
+              "title": "Lesson 18"
+            },
+            {
+              "title": "Lesson 19"
+            },
+            {
+              "title": "Lesson 20"
+            },
+            {
+              "title": "Lesson 21"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Interesting fables",
+          "children": [
+            {
+              "title": "Lesson 22"
+            },
+            {
+              "title": "Lesson 23"
+            },
+            {
+              "title": "Lesson 24"
+            },
+            {
+              "title": "Lesson 25"
+            },
+            {
+              "title": "Lesson 26"
+            },
+            {
+              "title": "Lesson 27"
+            },
+            {
+              "title": "Lesson 28"
+            }
+          ]
+        },
+        {
+          "title": "Fun reading Sleeping beauty"
+        }
+      ]
+    }
+  ]
+}
