@@ -1,0 +1,687 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "鲁科版（五四学制）（三起）（2012）",
+  "name": "小学英语·鲁科版（五四学制）（三起）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Greetings",
+          "children": [
+            {
+              "title": "Lesson 1 Hello!"
+            },
+            {
+              "title": "Lesson 2 How are you?"
+            },
+            {
+              "title": "Lesson 3 Nice to meet you."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Introduction",
+          "children": [
+            {
+              "title": "Lesson 1 This is Wang Hong."
+            },
+            {
+              "title": "Lesson 2 What's your name?"
+            },
+            {
+              "title": "Lesson 3 She's my friend."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Family",
+          "children": [
+            {
+              "title": "Lesson 1 This is my mother."
+            },
+            {
+              "title": "Lesson 2 He's my grandpa."
+            },
+            {
+              "title": "Lesson 3 She's a doctor."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Body",
+          "children": [
+            {
+              "title": "Lesson 1 This is my head."
+            },
+            {
+              "title": "Lesson 2 I have a face."
+            },
+            {
+              "title": "Lesson 3 I have two eyes."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Classroom",
+          "children": [
+            {
+              "title": "Lesson 1 This is my desk."
+            },
+            {
+              "title": "Lesson 2 I have a new pen."
+            },
+            {
+              "title": "Lesson 3 What's this?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Colours",
+          "children": [
+            {
+              "title": "Lesson 1 It's red."
+            },
+            {
+              "title": "Lesson 2 It's red and yellow."
+            },
+            {
+              "title": "Lesson 3 I like green."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Numbers",
+          "children": [
+            {
+              "title": "Lesson 1 How many colours?"
+            },
+            {
+              "title": "Lesson 2 How many books do you have?"
+            },
+            {
+              "title": "Lesson 3 How old are you?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Food And Drinks",
+          "children": [
+            {
+              "title": "Lesson 1 I like eggs."
+            },
+            {
+              "title": "Lesson 2 Do you like fish?"
+            },
+            {
+              "title": "Lesson 3 I'd like some apple juice."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Clothes",
+          "children": [
+            {
+              "title": "Lesson 1 I have a new sweater."
+            },
+            {
+              "title": "Lesson 2 Is this your cap?"
+            },
+            {
+              "title": "Lesson 3 Whose coat is this?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Animals",
+          "children": [
+            {
+              "title": "Lesson 1 These are pandas."
+            },
+            {
+              "title": "Lesson 2 What are these?"
+            },
+            {
+              "title": "Lesson 3 How many monkeys can you see?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Home",
+          "children": [
+            {
+              "title": "Lesson 1 We have a big living room."
+            },
+            {
+              "title": "Lesson 2 I read in my bedroom."
+            },
+            {
+              "title": "Lesson 3 Where's Danny?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 School",
+          "children": [
+            {
+              "title": "Lesson 1 Is this your classroom?"
+            },
+            {
+              "title": "Lesson 2 It's on the first floor."
+            },
+            {
+              "title": "Lesson 3 We read in the library."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Time",
+          "children": [
+            {
+              "title": "Lesson 1 It's seven o'clock."
+            },
+            {
+              "title": "Lesson 2 It's time for class."
+            },
+            {
+              "title": "Lesson 3 I get up at seven."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 School Life",
+          "children": [
+            {
+              "title": "Lesson 1 We have Chinese."
+            },
+            {
+              "title": "Lesson 2 What's your favourite subject?"
+            },
+            {
+              "title": "Lesson 3 We sing here."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Hobbies",
+          "children": [
+            {
+              "title": "Lesson 1 Do you like running?"
+            },
+            {
+              "title": "Lesson 2 She likes dancing."
+            },
+            {
+              "title": "Lesson 3 What's your hobby?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Days of the Week",
+          "children": [
+            {
+              "title": "Lesson 1 What day is today?"
+            },
+            {
+              "title": "Lesson 2 I can dance on Friday."
+            },
+            {
+              "title": "Lesson 3 What do you do on Saturday?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Seasons",
+          "children": [
+            {
+              "title": "Lesson 1 It's spring."
+            },
+            {
+              "title": "Lesson 2 It's warm in spring."
+            },
+            {
+              "title": "Lesson 3 What season do you like?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Weather",
+          "children": [
+            {
+              "title": "Lesson 1 It's sunny."
+            },
+            {
+              "title": "Lesson 2 It's snowing."
+            },
+            {
+              "title": "Lesson 3 It will snow."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Family",
+          "children": [
+            {
+              "title": "Lesson 1 My father has short hair."
+            },
+            {
+              "title": "Lesson 2 What does your mother do?"
+            },
+            {
+              "title": "Lesson 3 She works in a hospital."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Communications",
+          "children": [
+            {
+              "title": "Lesson 1 This is Jenny speaking."
+            },
+            {
+              "title": "Lesson 2 I'm writing an email."
+            },
+            {
+              "title": "Lesson 3 Guo Yang is running."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Countries",
+          "children": [
+            {
+              "title": "Lesson 1 I'm from Britain."
+            },
+            {
+              "title": "Lesson 2 Where's she from？"
+            },
+            {
+              "title": "Lesson 3 I live in Beijing."
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Housework",
+          "children": [
+            {
+              "title": "Lesson 1 Can you clean the windows?"
+            },
+            {
+              "title": "Lesson 2 What are you doing?"
+            },
+            {
+              "title": "Lesson 3 What's mum doing?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Restaurant",
+          "children": [
+            {
+              "title": "Lesson 1 I want to eat noodles."
+            },
+            {
+              "title": "Lesson 2 What would you like?"
+            },
+            {
+              "title": "Lesson 3 Would you like something to drink?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Weekend",
+          "children": [
+            {
+              "title": "Lesson 1 Sometimes I do housework."
+            },
+            {
+              "title": "Lesson 2 He often plays football."
+            },
+            {
+              "title": "Lesson 3 Does he often play the violin?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Shopping",
+          "children": [
+            {
+              "title": "Lesson 1 Can I help you?"
+            },
+            {
+              "title": "Lesson 2 Do you have schoolbags?"
+            },
+            {
+              "title": "Lesson 3 How much is this shirt?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Travel",
+          "children": [
+            {
+              "title": "Lesson 1 I'm going to Mount Taishan."
+            },
+            {
+              "title": "Lesson 2 How are you going there?"
+            },
+            {
+              "title": "Lesson 3 What are you going to do there?"
+            },
+            {
+              "title": "Lesson 4 Again, Please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Teachers' Day",
+          "children": [
+            {
+              "title": "Lesson 1 She's very kind."
+            },
+            {
+              "title": "Lesson 2 He was young then."
+            },
+            {
+              "title": "Lesson 3 They were active in class."
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Feelings",
+          "children": [
+            {
+              "title": "Lesson 1 He's excited."
+            },
+            {
+              "title": "Lesson 2 Was he happy?"
+            },
+            {
+              "title": "Lesson 3 Wang Hong is worried."
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Birthday",
+          "children": [
+            {
+              "title": "Lesson 1 When is your birthday?"
+            },
+            {
+              "title": "Lesson 2 Have some cake, please."
+            },
+            {
+              "title": "Lesson 3 She had a birthday party."
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 School in Canada",
+          "children": [
+            {
+              "title": "Lesson 1 Lucy is in a new school."
+            },
+            {
+              "title": "Lesson 2 There is an old building in my school."
+            },
+            {
+              "title": "Lesson 3 There are twenty pupils in my class."
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Sports",
+          "children": [
+            {
+              "title": "Lesson 1 What club would you like to join?"
+            },
+            {
+              "title": "Lesson 2 They are having a basketball match."
+            },
+            {
+              "title": "Lesson 3 We had a football match."
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Spring Festival",
+          "children": [
+            {
+              "title": "Lesson 1 We visit relatives and friends."
+            },
+            {
+              "title": "Lesson 2 Did you have a big dinner?"
+            },
+            {
+              "title": "Lesson 3 They will say \"Happy Spring Festival!\""
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Winter Holidays",
+          "children": [
+            {
+              "title": "Lesson 1 What did you do in the holidays?"
+            },
+            {
+              "title": "Lesson 2 I didn't ski."
+            },
+            {
+              "title": "Lesson 3 Everyone was happy that day."
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Good Behaviour",
+          "children": [
+            {
+              "title": "Lesson 1 Let's stop and wait."
+            },
+            {
+              "title": "Lesson 2 Don't shout, please."
+            },
+            {
+              "title": "Lesson 3 They are in the zoo."
+            },
+            {
+              "title": "Lesson 4 Again ,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Health",
+          "children": [
+            {
+              "title": "Lesson 1 What's wrong with you?"
+            },
+            {
+              "title": "Lesson 2 How are you feeling today?"
+            },
+            {
+              "title": "Lesson 3 How can we keep healthy?"
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Neighbourhood",
+          "children": [
+            {
+              "title": "Lesson 1 He lives next to me."
+            },
+            {
+              "title": "Lesson 2 Is there a gym around?"
+            },
+            {
+              "title": "Lesson 3 They are having lots of fun."
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Country Life",
+          "children": [
+            {
+              "title": "Lesson 1 There is a river near the village."
+            },
+            {
+              "title": "Lesson 2 How many ducks do you have?"
+            },
+            {
+              "title": "Lesson 3 He goes to school by school bus."
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Plan for the Summer",
+          "children": [
+            {
+              "title": "Lesson 1 What are you going to do this summer holiday?"
+            },
+            {
+              "title": "Lesson 2 You'd better take an umbrella."
+            },
+            {
+              "title": "Lesson 3 Get ready for a new school life!"
+            },
+            {
+              "title": "Lesson 4 Again, please!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
