@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "新启航英语",
+  "name": "小学英语·新启航英语",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello!"
+        },
+        {
+          "title": "Unit 2 Numbers"
+        },
+        {
+          "title": "Unit 3 Colours"
+        },
+        {
+          "title": "Unit 4 School things"
+        },
+        {
+          "title": "Unit 5 My classroom"
+        }
+      ]
+    },
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Feelings"
+        },
+        {
+          "title": "Unit 2 Family"
+        },
+        {
+          "title": "Unit 3 Pets"
+        },
+        {
+          "title": "Unit 4 At the farm"
+        },
+        {
+          "title": "Unit 5 My room"
+        }
+      ]
+    },
+    {
+      "title": "二年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Face"
+        },
+        {
+          "title": "Unit 2 Body parts"
+        },
+        {
+          "title": "Unit 3 Animals"
+        },
+        {
+          "title": "Unit 4 Food"
+        },
+        {
+          "title": "Unit 5 Festival"
+        }
+      ]
+    }
+  ]
+}
