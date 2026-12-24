@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "科普版（2012）",
+  "name": "小学英语·科普版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Lesson 1 I am a cat"
+        },
+        {
+          "title": "Lesson 2 Are you Mr Dog?"
+        },
+        {
+          "title": "Lesson 3 Nice to meet you"
+        },
+        {
+          "title": "Lesson 4 What's your name?"
+        },
+        {
+          "title": "Lesson 5  How old are you?"
+        },
+        {
+          "title": "Lesson 6 Revision"
+        },
+        {
+          "title": "Lesson 7 Is it a bird?"
+        },
+        {
+          "title": "Lesson 8 What's this?"
+        },
+        {
+          "title": "Lesson 9  What colour is the cap?"
+        },
+        {
+          "title": "Lesson 10  How are you?"
+        },
+        {
+          "title": "Lesson 11  How do you do?"
+        },
+        {
+          "title": "Lesson 12 Revision"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Lesson 1 I can help you"
+        },
+        {
+          "title": "Lesson 2 It's too short"
+        },
+        {
+          "title": "Lesson 3  Is that a pig?"
+        },
+        {
+          "title": "Lesson 4  Where is my doll?"
+        },
+        {
+          "title": "Lesson 5 Let's run a race"
+        },
+        {
+          "title": "Lesson 6  Revision"
+        },
+        {
+          "title": "Lesson 7 Can you make cakes?"
+        },
+        {
+          "title": "Lesson 8 Who is he?"
+        },
+        {
+          "title": "Lesson 9  I have a kite"
+        },
+        {
+          "title": "Lesson 10  It's cold"
+        },
+        {
+          "title": "Lesson 11 Have some coke"
+        },
+        {
+          "title": "Lesson 12  Revision"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Lesson 1 We can dance."
+        },
+        {
+          "title": "Lesson 2 What's on the desk?"
+        },
+        {
+          "title": "Lesson 3 Is this your bag?"
+        },
+        {
+          "title": "Lesson 4 Is he your brother?"
+        },
+        {
+          "title": "Lesson 5 What can you see?"
+        },
+        {
+          "title": "Lesson 6 Revision"
+        },
+        {
+          "title": "Lesson 7 Is she a doctor or a nurse?"
+        },
+        {
+          "title": "Lesson 8 What's the time?"
+        },
+        {
+          "title": "Lesson 9  How many horses can you see?"
+        },
+        {
+          "title": "Lesson 10 Where is my dog?"
+        },
+        {
+          "title": "Lesson 11 What's this in English?"
+        },
+        {
+          "title": "Lesson 12 Revision"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Lesson 1 Whose watch is it?"
+        },
+        {
+          "title": "Lesson 2 What colour are the trousers?"
+        },
+        {
+          "title": "Lesson 3 They are in Class Three"
+        },
+        {
+          "title": "Lesson 4 Where are you from?"
+        },
+        {
+          "title": "Lesson 5 What are these?"
+        },
+        {
+          "title": "Lesson 6 Revision"
+        },
+        {
+          "title": "Lesson 7 Let's go swimming, OK?"
+        },
+        {
+          "title": "Lesson 8 Do you have a ruler?"
+        },
+        {
+          "title": "Lesson 9 I like summer"
+        },
+        {
+          "title": "Lesson 10 Are you washing your face?"
+        },
+        {
+          "title": "Lesson 11 What are you doing?"
+        },
+        {
+          "title": "Lesson 12 Revision"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Lesson 1 What is she doing?"
+        },
+        {
+          "title": "Lesson 2 Don't be late next time!"
+        },
+        {
+          "title": "Lesson 3 A computer has a keyboard."
+        },
+        {
+          "title": "Lesson 4 Does Jim like swimming?"
+        },
+        {
+          "title": "Lesson 5 What does he like?"
+        },
+        {
+          "title": "Lesson 6 Revision"
+        },
+        {
+          "title": "Lesson 7 What would you like?"
+        },
+        {
+          "title": "Lesson 8 Would you like some potatoes?"
+        },
+        {
+          "title": "Lesson 9 How many cakes do you want?"
+        },
+        {
+          "title": "Lesson 10 There is a horse under the tree."
+        },
+        {
+          "title": "Lesson 11 There isn't any bread in the fridge."
+        },
+        {
+          "title": "Lesson 12  Revision"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Lesson1 May I speak to Mary?"
+        },
+        {
+          "title": "Lesson2 \tWe mustn't cross the street now."
+        },
+        {
+          "title": "Lesson3 How many pupils are there?"
+        },
+        {
+          "title": "Lesson4 Where do you live?"
+        },
+        {
+          "title": "Lesson5 What do you do?"
+        },
+        {
+          "title": "Lesson6 Revision"
+        },
+        {
+          "title": "Lesson7 It's seven thirty-five."
+        },
+        {
+          "title": "Lesson8 What day is it today?"
+        },
+        {
+          "title": "Lesson9 Do you always have lunch at twelve?"
+        },
+        {
+          "title": "Lesson10 Does she always come before six thirty?"
+        },
+        {
+          "title": "Lesson11 When do you usually get up?"
+        },
+        {
+          "title": "Lesson 12 Revision"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Lesson 1 Are you going to have a  birthday party?"
+        },
+        {
+          "title": "Lesson 2 What are you going to do tomorrow?"
+        },
+        {
+          "title": "Lesson 3 It will be sunny this Sunday"
+        },
+        {
+          "title": "Lesson 4  What kind of books will you buy?"
+        },
+        {
+          "title": "Lesson 5  Revision"
+        },
+        {
+          "title": "Lesson 6 It's on the fifth floor"
+        },
+        {
+          "title": "Lesson 7 What's the date today?"
+        },
+        {
+          "title": "Lesson 8  Merry Christmas!"
+        },
+        {
+          "title": "Lesson 9 Were you at school yesterday?"
+        },
+        {
+          "title": "Lesson 10 Revision"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Lesson 1  I'm not feeling well"
+        },
+        {
+          "title": "Lesson 2 Did you play basketball yesterday?"
+        },
+        {
+          "title": "Lesson 3 Did you go boating last Sunday?"
+        },
+        {
+          "title": "Lesson 4  What did you do last Saturday?"
+        },
+        {
+          "title": "Lesson 5 Revision"
+        },
+        {
+          "title": "Lesson 6  Is there a library near here?"
+        },
+        {
+          "title": "Lesson 7 Where do the tigers come from?"
+        },
+        {
+          "title": "Lesson 8 Who are you going to play?"
+        },
+        {
+          "title": "Lesson 9 I helped a deaf man to get home"
+        },
+        {
+          "title": "Lesson 10  Revision"
+        }
+      ]
+    }
+  ]
+}
