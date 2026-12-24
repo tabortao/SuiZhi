@@ -1,0 +1,708 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "教科版（广州）（2012）",
+  "name": "小学英语·教科版（广州）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级上册",
+      "children": [
+        {
+          "title": "UNIT 1 HELLO, I'M ANDY"
+        },
+        {
+          "title": "UNIT 2 I HAVE A NEW BAG"
+        },
+        {
+          "title": "UNIT 3 COUNT FROM ONE TO TEN"
+        },
+        {
+          "title": "REVISION (I)"
+        },
+        {
+          "title": "UNIT 4 I LIKE GREEN"
+        },
+        {
+          "title": "UNIT 5 HERE'S MY SCOOTER"
+        },
+        {
+          "title": "UNIT 6 I CAN JUMP"
+        },
+        {
+          "title": "REVISION (II)"
+        }
+      ]
+    },
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "UNIT 1 I LOVE MY FAMILY"
+        },
+        {
+          "title": "UNIT 2 COME TO MY HOUSE"
+        },
+        {
+          "title": "UNIT 3 THIS IS MY ROOM"
+        },
+        {
+          "title": "REVISION(Ⅰ)"
+        },
+        {
+          "title": "UNIT 4 WHAT DO YOU SEE?"
+        },
+        {
+          "title": "UNIT 5 I WANT A PET"
+        },
+        {
+          "title": "UNIT 6 I WANT ICE-CREAM!"
+        },
+        {
+          "title": "REVISION(Ⅱ)"
+        }
+      ]
+    },
+    {
+      "title": "二年级上册",
+      "children": [
+        {
+          "title": "UNIT 1 WHAT CAN YOU DO?"
+        },
+        {
+          "title": "UNIT 2 WHAT'S FOR DINNER?"
+        },
+        {
+          "title": "UNIT 3 IT'S A NICE T-SHIRT"
+        },
+        {
+          "title": "REVISION Ⅰ"
+        },
+        {
+          "title": "UNIT 4 WHAT TIME IS IT?"
+        },
+        {
+          "title": "UNIT 5 I'M SKATING"
+        },
+        {
+          "title": "UNIT 6 MUM'S WASHING UP"
+        },
+        {
+          "title": "REVISION Ⅱ"
+        }
+      ]
+    },
+    {
+      "title": "二年级下册",
+      "children": [
+        {
+          "title": "UNIT 1 I GO TO SCHOOL BY BUS"
+        },
+        {
+          "title": "UNIT 2 I WANT TO BE A TEACHER"
+        },
+        {
+          "title": "UNIT 3 PLEASE TAKE ME TO THE PARK"
+        },
+        {
+          "title": "REVISION (Ⅰ)"
+        },
+        {
+          "title": "UNIT 4 MY FAVOURITE DAY IS MONDAY"
+        },
+        {
+          "title": "UNIT 5 IT'S SUNNY TODAY"
+        },
+        {
+          "title": "UNIT 6 WHICH SEASON DO YOU LIKE?"
+        },
+        {
+          "title": "REVISION (Ⅱ)"
+        }
+      ]
+    },
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Module 1 Greetings",
+          "children": [
+            {
+              "title": "Unit 1 Hello!"
+            },
+            {
+              "title": "Unit 2 How are you?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Introductions",
+          "children": [
+            {
+              "title": "Unit 3 What's your name?"
+            },
+            {
+              "title": "Unit 4 This is my dad"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Body",
+          "children": [
+            {
+              "title": "Unit 5 Wash your face"
+            },
+            {
+              "title": "Unit 6 Touch your head"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Family",
+          "children": [
+            {
+              "title": "Unit 7 A picture of my family"
+            },
+            {
+              "title": "Unit 8 Who's that lady?"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Toys",
+          "children": [
+            {
+              "title": "Unit 9 Is it a cat?"
+            },
+            {
+              "title": "Unit 10 I have a ship"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 School things",
+          "children": [
+            {
+              "title": "Unit 11 Do you have a pencil?"
+            },
+            {
+              "title": "Unit 12 Put in on the desk"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 Let's look back"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Module 1 Colours",
+          "children": [
+            {
+              "title": "Unit 1 I like red"
+            },
+            {
+              "title": "Unit 2 Let's colour it"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Positions",
+          "children": [
+            {
+              "title": "Unit 3 Where's my car?"
+            },
+            {
+              "title": "Unit 4 Is it in your schoolbag?"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Personal information",
+          "children": [
+            {
+              "title": "Unit 5 Happy birthday!"
+            },
+            {
+              "title": "Unit 6 May I have your telephone number?"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Fruits",
+          "children": [
+            {
+              "title": "Unit 7 May I have some grapes?"
+            },
+            {
+              "title": "Unit 8 Apples are good for us"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Relatives",
+          "children": [
+            {
+              "title": "Unit 9 Who is this cute baby?"
+            },
+            {
+              "title": "Unit 10 How many people are there in your family?"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Pets",
+          "children": [
+            {
+              "title": "Unit 11 They're lovely"
+            },
+            {
+              "title": "Unit 12 Whose rabbits are these?"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 Let's look back"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Module 1 My bedroom",
+          "children": [
+            {
+              "title": "Unit 1 What's in your room？"
+            },
+            {
+              "title": "Unit 2 They're near the window"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My house",
+          "children": [
+            {
+              "title": "Unit 3 Welcome to my house"
+            },
+            {
+              "title": "Unit 4 I live in a big house"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 My school",
+          "children": [
+            {
+              "title": "Unit 5 Let me show you our new school"
+            },
+            {
+              "title": "Unit 6 How many classrooms are there in your school?"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 My class",
+          "children": [
+            {
+              "title": "Unit 7 How many stars does each group have?"
+            },
+            {
+              "title": "Unit 8 I like English best"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Clothes",
+          "children": [
+            {
+              "title": "Unit 9 Look at this T-shirt"
+            },
+            {
+              "title": "Unit 10 Can I help you?"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Occupations",
+          "children": [
+            {
+              "title": "Unit 11 I want to be a painter"
+            },
+            {
+              "title": "Unit 12 What's your father's job?"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 Let's look back"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Module 1 People",
+          "children": [
+            {
+              "title": "Unit 1 He looks like a cook"
+            },
+            {
+              "title": "Unit 2 She is very kind"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Daily routine",
+          "children": [
+            {
+              "title": "Unit 3 It's time to get up"
+            },
+            {
+              "title": "Unit 4 When do you have class?"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Days of the week",
+          "children": [
+            {
+              "title": "Unit 5 What day is it today?"
+            },
+            {
+              "title": "Unit 6 What do you usually do on Sunday?"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Activities",
+          "children": [
+            {
+              "title": "Unit 7 What do you do when you have free time?"
+            },
+            {
+              "title": "Unit 8 What are you doing?"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Sports",
+          "children": [
+            {
+              "title": "Unit 9 It looks fun"
+            },
+            {
+              "title": "Unit 10 I am very fast"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Celebrations",
+          "children": [
+            {
+              "title": "Unit 11 I was born in January"
+            },
+            {
+              "title": "Unit 12 Mother's Day is coming"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 Let's look back"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Module 1 Hobbies",
+          "children": [
+            {
+              "title": "Unit 1 What's your hobby?"
+            },
+            {
+              "title": "Unit 2 His hobby is drawing"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Abilities",
+          "children": [
+            {
+              "title": "Unit 3 I can swim very fast"
+            },
+            {
+              "title": "Unit 4 Can you do my homework？"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Daily life",
+          "children": [
+            {
+              "title": "Unit 5 Where is Ben?"
+            },
+            {
+              "title": "Unit 6 At the weekend"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Foods and drinks",
+          "children": [
+            {
+              "title": "Unit 7 Do you want coffee or tea？"
+            },
+            {
+              "title": "Unit 8 Let's have both"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Foods we need",
+          "children": [
+            {
+              "title": "Unit 9 It smells delicious"
+            },
+            {
+              "title": "Unit 10 Different tastes"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Weather",
+          "children": [
+            {
+              "title": "Unit 11 What's the weather like today?"
+            },
+            {
+              "title": "Unit 12 Four seasons in one day"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 Let's look back"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Module 1 Seasons",
+          "children": [
+            {
+              "title": "Unit 1 What's your favourite season?"
+            },
+            {
+              "title": "Unit 2 It's the middle of winter"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Plans",
+          "children": [
+            {
+              "title": "Unit 3 We are going to have an English test"
+            },
+            {
+              "title": "Unit 4 Have a good time in Hainan"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Invitations",
+          "children": [
+            {
+              "title": "Unit 5 Would you like to go with us?"
+            },
+            {
+              "title": "Unit 6 See you at the party"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Travel",
+          "children": [
+            {
+              "title": "Unit 7 We will go to by train"
+            },
+            {
+              "title": "Unit 8 Ben's first trip to Beijing"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Safety",
+          "children": [
+            {
+              "title": "Unit 9 Be careful!"
+            },
+            {
+              "title": "Unit 10 How to stay safe"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Directions",
+          "children": [
+            {
+              "title": "Unit 11 Can you tell me the way?"
+            },
+            {
+              "title": "Unit 12 I know a short cut"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 Let's look back"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Module 1 Country life",
+          "children": [
+            {
+              "title": "Unit 1 What are those farmers doing?"
+            },
+            {
+              "title": "Unit 2 A country life is a healthy life"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 City life",
+          "children": [
+            {
+              "title": "Unit 3 Where are you from?"
+            },
+            {
+              "title": "Unit 4 I like the city very much"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Health",
+          "children": [
+            {
+              "title": "Unit 5 What's the matter with you?"
+            },
+            {
+              "title": "Unit 6 The secret to good health"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Past experiences",
+          "children": [
+            {
+              "title": "Unit 7 What did you do yesterday?"
+            },
+            {
+              "title": "Unit 8 A trip to Hong Kong"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Changes",
+          "children": [
+            {
+              "title": "Unit 9 Was I a good girl back then?"
+            },
+            {
+              "title": "Unit 10 Then and now"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Festivals",
+          "children": [
+            {
+              "title": "Unit 11 I like the spring festival best"
+            },
+            {
+              "title": "Unit 12 Christmas（旧版）"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 Let's look back"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Module 1 Stories",
+          "children": [
+            {
+              "title": "Unit 1 Slow and steady wins the race"
+            },
+            {
+              "title": "Unit 2 Waiting for another hare"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Animals",
+          "children": [
+            {
+              "title": "Unit 3 What animal is it?"
+            },
+            {
+              "title": "Unit 4 We can save the animals"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Famous people",
+          "children": [
+            {
+              "title": "Unit 5 Dr Sun Yatsen"
+            },
+            {
+              "title": "Unit 6 Early years of Deng Jiaxian"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Good manners",
+          "children": [
+            {
+              "title": "Unit 7 It's the polite thing to do"
+            },
+            {
+              "title": "Unit 8 The magic words"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Travel abroad",
+          "children": [
+            {
+              "title": "Unit 9 Where will you go?"
+            },
+            {
+              "title": "Unit 10 I can't wait to see you"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Let's look back"
+        }
+      ]
+    }
+  ]
+}
