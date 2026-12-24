@@ -1,0 +1,598 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "北师大版（2013）",
+  "name": "初中英语·北师大版（2013）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Get Ready",
+          "children": [
+            {
+              "title": "Topic A  You"
+            },
+            {
+              "title": "Topic B  Your Friends"
+            },
+            {
+              "title": "Topic C  Your Family"
+            },
+            {
+              "title": "Topic D  Your Classroom"
+            },
+            {
+              "title": "Topic E  Your Room"
+            },
+            {
+              "title": "本单元复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 Family",
+          "children": [
+            {
+              "title": "Lesson 1  Photos of Us"
+            },
+            {
+              "title": "Lesson 2  What Do They Look Like?"
+            },
+            {
+              "title": "Lesson 3  Happy Birthday!"
+            },
+            {
+              "title": "Communication Workshop"
+            },
+            {
+              "title": "本单元复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 School Life",
+          "children": [
+            {
+              "title": "Lesson 4  School Things"
+            },
+            {
+              "title": "Lesson 5  Before Class"
+            },
+            {
+              "title": "Lesson 6  A School Day"
+            },
+            {
+              "title": "Communication Workshop"
+            },
+            {
+              "title": "本单元复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Home",
+          "children": [
+            {
+              "title": "Lesson 7  Time to Tidy"
+            },
+            {
+              "title": "Lesson 8  Whose Ball Is This?"
+            },
+            {
+              "title": "Lesson 9  Near My Home"
+            },
+            {
+              "title": "Communication Workshop"
+            },
+            {
+              "title": "本单元复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Interests and Skills",
+          "children": [
+            {
+              "title": "Lesson 10  My Interests"
+            },
+            {
+              "title": "Lesson 11  A Skills Survey"
+            },
+            {
+              "title": "Lesson 12  China's Got Talent"
+            },
+            {
+              "title": "Communication Workshop"
+            },
+            {
+              "title": "本单元复习与测试"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Daily Life",
+          "children": [
+            {
+              "title": "Lesson 1  After School"
+            },
+            {
+              "title": "Lesson 2  A Dangerous Job"
+            },
+            {
+              "title": "Lesson 3  Safety First"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 On the Weekend",
+          "children": [
+            {
+              "title": "Lesson 4  Helping at Home"
+            },
+            {
+              "title": "Lesson 5  Talking to Friends"
+            },
+            {
+              "title": "Lesson 6  Going Out"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Food and Drink",
+          "children": [
+            {
+              "title": "Lesson 7   Shopping for Food"
+            },
+            {
+              "title": "Lesson 8   At a Restaurant"
+            },
+            {
+              "title": "Lesson 9   Food for Sport"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Seasons and Weather",
+          "children": [
+            {
+              "title": "Lesson 10  Weather in Beijing"
+            },
+            {
+              "title": "Lesson 11  Weather Around the World"
+            },
+            {
+              "title": "Lesson 12  Summer Holiday"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Now and Then",
+          "children": [
+            {
+              "title": "Lesson 13  Changes in Our Town"
+            },
+            {
+              "title": "Lesson 14  My First Day"
+            },
+            {
+              "title": "Lesson 15  My Favourite Teacher"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 The Animal Kingdom",
+          "children": [
+            {
+              "title": "Lesson 16  My Favourite Animal"
+            },
+            {
+              "title": "Lesson 17  Interesting Animals"
+            },
+            {
+              "title": "Lesson 18  An Animal Story"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Television",
+          "children": [
+            {
+              "title": "Lesson 1  Last Week on TV"
+            },
+            {
+              "title": "Lesson 2  An Interview on TV"
+            },
+            {
+              "title": "Lesson 3  The Big Game"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Teams",
+          "children": [
+            {
+              "title": "Lesson 4  Class Projects"
+            },
+            {
+              "title": "Lesson 5  Teamwork"
+            },
+            {
+              "title": "Lesson 6  A Special Team"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Faster, Higher, Stronger",
+          "children": [
+            {
+              "title": "Lesson 7  Time to Exercise"
+            },
+            {
+              "title": "Lesson 8  Olympic Winners"
+            },
+            {
+              "title": "Lesson 9  Never Give Up!"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Healthy Living",
+          "children": [
+            {
+              "title": "Lesson 10  Going to the Doctor"
+            },
+            {
+              "title": "Lesson 11  Health Advice"
+            },
+            {
+              "title": "Lesson 12  Healthy Bones"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Helping",
+          "children": [
+            {
+              "title": "Lesson 13  Helping Your Community"
+            },
+            {
+              "title": "Lesson 14  Helping Each Other"
+            },
+            {
+              "title": "Lesson 15  A Young Hero"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 The Unexplained",
+          "children": [
+            {
+              "title": "Lesson 16  Natural Abilities"
+            },
+            {
+              "title": "Lesson 17 True Stories?"
+            },
+            {
+              "title": "Lesson 18  Dreams"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Technology and the Future",
+          "children": [
+            {
+              "title": "Lesson 1  Schools of the Future"
+            },
+            {
+              "title": "Lesson 2  Online Life"
+            },
+            {
+              "title": "Lesson 3  Tomorrow's Jobs"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Communication",
+          "children": [
+            {
+              "title": "Lesson 4  Animal Talk"
+            },
+            {
+              "title": "Lesson 5  Meeting People"
+            },
+            {
+              "title": "Lesson 6  The Texting Generation"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Festivals and Holidays",
+          "children": [
+            {
+              "title": "Lesson 7  Chinese New Year"
+            },
+            {
+              "title": "Lesson 8  A Picnic"
+            },
+            {
+              "title": "Lesson 9 Thanksgiving"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Dealing with Problems",
+          "children": [
+            {
+              "title": "Lesson 10  Problem Page"
+            },
+            {
+              "title": "Lesson 11  Online Time"
+            },
+            {
+              "title": "Lesson 12  Generation Gap"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Memories",
+          "children": [
+            {
+              "title": "Lesson 13  A Daughter's Letter"
+            },
+            {
+              "title": "Lesson 14  Grandpa's Memories"
+            },
+            {
+              "title": "Lesson 15  Life in the 1950s"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Detectives",
+          "children": [
+            {
+              "title": "Lesson 16  A Detective Story (I)"
+            },
+            {
+              "title": "Lesson 17  A Detective Story (II)"
+            },
+            {
+              "title": "Lesson 18  The Mystery Writer"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级全一册",
+      "children": [
+        {
+          "title": "Unit 1 Language",
+          "children": [
+            {
+              "title": "Lesson 1  Body Language"
+            },
+            {
+              "title": "Lesson 2  Different Kinds of Language"
+            },
+            {
+              "title": "Lesson 3  Language Learning Tips"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Books",
+          "children": [
+            {
+              "title": "Lesson 4  Classics"
+            },
+            {
+              "title": "Lesson 5  The Book Club"
+            },
+            {
+              "title": "Lesson 6  Tom Sawyer"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Creativity",
+          "children": [
+            {
+              "title": "Lesson 7  A Famous Inventor"
+            },
+            {
+              "title": "Lesson 8  Good or Bad?"
+            },
+            {
+              "title": "Lesson 9  Creative Minds"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Space",
+          "children": [
+            {
+              "title": "Lesson 10  Life in Space"
+            },
+            {
+              "title": "Lesson 11  The Amazing Shenzhou"
+            },
+            {
+              "title": "Lesson 12  The Spaceship"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Literature",
+          "children": [
+            {
+              "title": "Lesson 13  Anne of Green Gables"
+            },
+            {
+              "title": "Lesson 14  The Dark Room"
+            },
+            {
+              "title": "Lesson 15  A Famous Writer"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Role Models",
+          "children": [
+            {
+              "title": "Lesson 16  Yao Ming"
+            },
+            {
+              "title": "Lesson 17  People in Our Lives"
+            },
+            {
+              "title": "Lesson 18  Steve Jobs"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Journeys",
+          "children": [
+            {
+              "title": "Lesson 19  The Silk Road"
+            },
+            {
+              "title": "Lesson 20  Life Is a Journey"
+            },
+            {
+              "title": "Lesson 21  To the South Pole"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Discoveries",
+          "children": [
+            {
+              "title": "Lesson 22  Famous Discoveries"
+            },
+            {
+              "title": "Lesson 23  Discovery of the Year"
+            },
+            {
+              "title": "Lesson 24  An Experiment Report"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 Save the Planet",
+          "children": [
+            {
+              "title": "Lesson 25  Going Green"
+            },
+            {
+              "title": "Lesson 26  Our River"
+            },
+            {
+              "title": "Lesson 27  Tree Heroes"
+            },
+            {
+              "title": "Communication Workshop"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
