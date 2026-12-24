@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "科普版",
+  "name": "小学英语·科普版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello"
+        },
+        {
+          "title": "Unit 2 My name"
+        },
+        {
+          "title": "Unit 3 Visit to the farm"
+        },
+        {
+          "title": "Unit 4 My body"
+        },
+        {
+          "title": "Unit 5 Animals around us"
+        },
+        {
+          "title": "Unit 6 My schoolbag"
+        },
+        {
+          "title": "Unit 7 Colours"
+        },
+        {
+          "title": "Unit 8 My age"
+        },
+        {
+          "title": "Unit 9 My family"
+        },
+        {
+          "title": "Unit 10 My new friends"
+        },
+        {
+          "title": "Unit 11 Maths in everyday life"
+        },
+        {
+          "title": "Unit 12 Revision"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Animals in the zoo"
+        },
+        {
+          "title": "Unit 2 My room"
+        },
+        {
+          "title": "Unit 3 Gifts"
+        },
+        {
+          "title": "Unit 4 Toys"
+        },
+        {
+          "title": "Unit 5 My clothes"
+        },
+        {
+          "title": "Unit 6 Learning about the body"
+        },
+        {
+          "title": "Unit 7 My house"
+        },
+        {
+          "title": "Unit 8 Vegetables"
+        },
+        {
+          "title": "Unit 9 Jobs"
+        },
+        {
+          "title": "Unit 10 Work places"
+        },
+        {
+          "title": "Unit 11 Clothes and green living"
+        },
+        {
+          "title": "Unit 12 Revision"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Healthy eating and drinking"
+        },
+        {
+          "title": "Unit 2 I can"
+        },
+        {
+          "title": "Unit 3 Fruits"
+        },
+        {
+          "title": "Unit 4 Subjects"
+        },
+        {
+          "title": "Unit 5 Numbers around us"
+        },
+        {
+          "title": "Unit 6 My school"
+        },
+        {
+          "title": "Unit 7 Helping"
+        },
+        {
+          "title": "Unit 8 Playing sports"
+        },
+        {
+          "title": "Unit 9 Our teachers and classmates"
+        },
+        {
+          "title": "Unit 10 Following rules"
+        },
+        {
+          "title": "Unit 11 Sports"
+        },
+        {
+          "title": "Unit 12 Revision"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Foods"
+        },
+        {
+          "title": "Unit 2 Healthy foods and drinks"
+        },
+        {
+          "title": "Unit 3 Amazing animals"
+        },
+        {
+          "title": "Unit 4 Numbers and time"
+        },
+        {
+          "title": "Unit 5 A day's activities"
+        },
+        {
+          "title": "Unit 6 My weekdays at school"
+        },
+        {
+          "title": "Unit 7 Seasons"
+        },
+        {
+          "title": "Unit 8 Weather"
+        },
+        {
+          "title": "Unit 9 Clothes"
+        },
+        {
+          "title": "Unit 10 Helping at home"
+        },
+        {
+          "title": "Unit 11 Healthy eating"
+        },
+        {
+          "title": "Unit 12 Revision"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Festivals"
+        },
+        {
+          "title": "Unit 2 Activities and habits"
+        },
+        {
+          "title": "Unit 3 Helping hands at home"
+        },
+        {
+          "title": "Unit 4 Using money the right way"
+        },
+        {
+          "title": "Unit 5 Doing the right thing"
+        },
+        {
+          "title": "Unit 6 Healthy living"
+        },
+        {
+          "title": "Unit 7 Helpers"
+        },
+        {
+          "title": "Unit 8 Animals and plants"
+        },
+        {
+          "title": "Unit 9 Homes for people and animals"
+        },
+        {
+          "title": "Unit 10 Revision"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Learning from life"
+        },
+        {
+          "title": "Unit 2 Travelling"
+        },
+        {
+          "title": "Unit 3 How we feel"
+        },
+        {
+          "title": "Unit 4 Then and now"
+        },
+        {
+          "title": "Unit 5 Weekend plans"
+        },
+        {
+          "title": "Unit 6 Wonderful places in China"
+        },
+        {
+          "title": "Unit 7 Fun at school"
+        },
+        {
+          "title": "Unit 8 Healthy habits"
+        },
+        {
+          "title": "Unit 9 Learning about space"
+        },
+        {
+          "title": "Unit 10 Revision"
+        }
+      ]
+    }
+  ]
+}
