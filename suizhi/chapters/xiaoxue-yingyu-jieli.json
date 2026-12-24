@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "接力版",
+  "name": "小学英语·接力版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Good morning!"
+        },
+        {
+          "title": "Unit 2 I am a student."
+        },
+        {
+          "title": "Unit 3 This is a box."
+        },
+        {
+          "title": "Unit 4 Let's play!"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 5 What color is it?"
+        },
+        {
+          "title": "Unit 6 How old are you?"
+        },
+        {
+          "title": "Unit 7 Happy New Year!"
+        },
+        {
+          "title": "Unit 8 What's his job?"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Nice to meet you!"
+        },
+        {
+          "title": "Unit 2 Look at me!"
+        },
+        {
+          "title": "Unit 3 Where is it?"
+        },
+        {
+          "title": "Unit 4 Let's have a picnic!"
+        },
+        {
+          "title": "Unit 5 I can do it!"
+        },
+        {
+          "title": "Unit 6 I love animals."
+        },
+        {
+          "title": "Unit 7 How do you feel?"
+        },
+        {
+          "title": "Unit 8 What day is it today?"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 This is my body."
+        },
+        {
+          "title": "Unit 2 l find it."
+        },
+        {
+          "title": "Unit 3 What a nice day!"
+        },
+        {
+          "title": "Unit 4 What's the weather like?"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 5 l love my family."
+        },
+        {
+          "title": "Unit 6 Tell the differences."
+        },
+        {
+          "title": "Unit7 I know numbers."
+        },
+        {
+          "title": "Unit 8 Let's go to the nature park!"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Welcome to our school."
+        },
+        {
+          "title": "Unit 2 What time is it?"
+        },
+        {
+          "title": "Unit 3 I use numbers."
+        },
+        {
+          "title": "Unit 4 What are you doing?"
+        },
+        {
+          "title": "Unit 5 Be careful!"
+        },
+        {
+          "title": "Unit 6 Who has a watch?"
+        },
+        {
+          "title": "Unit 7 Would you like some milk?"
+        },
+        {
+          "title": "Unit 8 I'm in my home."
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Enjoy Fruits"
+        },
+        {
+          "title": "Unit 2 My Favorite Subject"
+        },
+        {
+          "title": "Unit 3 My Weekend"
+        },
+        {
+          "title": "Unit 4 Arrange Your Time"
+        },
+        {
+          "title": "Unit 5 Delicious Food"
+        },
+        {
+          "title": "Unit 6 Different Jobs"
+        },
+        {
+          "title": "Unit 7 Happy Spring Festival!"
+        },
+        {
+          "title": "Unit 8 Colorful Life"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 My Birthday"
+        },
+        {
+          "title": "Unit 2 Career Day"
+        },
+        {
+          "title": "Unit 3 Colorful School Life"
+        },
+        {
+          "title": "Unit 4 Be on Time"
+        },
+        {
+          "title": "Unit 5 Take Care"
+        },
+        {
+          "title": "Unit 6 My Favorite Animals"
+        },
+        {
+          "title": "Unit 7 Good Ideas"
+        },
+        {
+          "title": "Unit 8 The Travel in London"
+        }
+      ]
+    }
+  ]
+}
