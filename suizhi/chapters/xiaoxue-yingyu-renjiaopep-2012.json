@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "人教PEP版（2012）",
+  "name": "小学英语·人教PEP版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello！"
+        },
+        {
+          "title": "Unit 2 Colours"
+        },
+        {
+          "title": "Unit 3 Look at me！"
+        },
+        {
+          "title": "Recycle 1"
+        },
+        {
+          "title": "Unit 4 We love animals"
+        },
+        {
+          "title": "Unit 5 Let's eat！"
+        },
+        {
+          "title": "Unit 6 Happy birthday！"
+        },
+        {
+          "title": "Recycle 2"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Welcome back to school！"
+        },
+        {
+          "title": "Unit 2 My family"
+        },
+        {
+          "title": "Unit 3 At the zoo"
+        },
+        {
+          "title": "Recycle 1"
+        },
+        {
+          "title": "Unit 4 Where is my car?"
+        },
+        {
+          "title": "Unit 5 Do you like pears?"
+        },
+        {
+          "title": "Unit 6 How many?"
+        },
+        {
+          "title": "Recycle 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 My classroom"
+        },
+        {
+          "title": "Unit 2 My schoolbag"
+        },
+        {
+          "title": "Unit 3 My friends"
+        },
+        {
+          "title": "Recycle 1"
+        },
+        {
+          "title": "Unit 4 My home"
+        },
+        {
+          "title": "Unit 5 Dinner's ready"
+        },
+        {
+          "title": "Unit 6 Meet my family!"
+        },
+        {
+          "title": "Recycle 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My school"
+        },
+        {
+          "title": "Unit 2 What time is it?"
+        },
+        {
+          "title": "Unit 3 Weather"
+        },
+        {
+          "title": "Recycle 1"
+        },
+        {
+          "title": "Unit 4 At the farm"
+        },
+        {
+          "title": "Unit 5 My clothes"
+        },
+        {
+          "title": "Unit 6 Shopping"
+        },
+        {
+          "title": "Recycle 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What's he like？"
+        },
+        {
+          "title": "Unit 2 My week"
+        },
+        {
+          "title": "Unit 3 What would you like？"
+        },
+        {
+          "title": "Recycle 1"
+        },
+        {
+          "title": "Unit 4 What can you do？"
+        },
+        {
+          "title": "Unit 5 There is a big bed"
+        },
+        {
+          "title": "Unit 6 In a nature park"
+        },
+        {
+          "title": "Recycle 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My day"
+        },
+        {
+          "title": "Unit 2 My favourite season"
+        },
+        {
+          "title": "Unit 3 My school calendar"
+        },
+        {
+          "title": "Recycle 1"
+        },
+        {
+          "title": "Unit 4 When is the art show?"
+        },
+        {
+          "title": "Unit 5 Whose dog is it?"
+        },
+        {
+          "title": "Unit 6 Work quietly!"
+        },
+        {
+          "title": "Recycle 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 How can I get there？"
+        },
+        {
+          "title": "Unit 2 Ways to go to school"
+        },
+        {
+          "title": "Unit 3 My weekend plan"
+        },
+        {
+          "title": "Recycle 1"
+        },
+        {
+          "title": "Unit 4 I have a pen pal"
+        },
+        {
+          "title": "Unit 5 What does he do？"
+        },
+        {
+          "title": "Unit 6 How do you feel？"
+        },
+        {
+          "title": "Recycle 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 How tall are you?"
+        },
+        {
+          "title": "Unit 2 Last weekend"
+        },
+        {
+          "title": "Unit 3 Where did you go?"
+        },
+        {
+          "title": "Unit 4 Then and now"
+        },
+        {
+          "title": "Recycle Mike 's happy days"
+        }
+      ]
+    }
+  ]
+}
