@@ -1,0 +1,1270 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "北京版",
+  "name": "小学英语·北京版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级上册",
+      "children": [
+        {
+          "title": "Unit One Hello, School!",
+          "children": [
+            {
+              "title": "Lesson 1 Good Morning!"
+            },
+            {
+              "title": "Lesson 2 Danny's School Day"
+            },
+            {
+              "title": "Lesson 3 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two You and Me",
+          "children": [
+            {
+              "title": "Lesson 4 What's Your Name?"
+            },
+            {
+              "title": "Lesson 5 Let's Play Together!"
+            },
+            {
+              "title": "Lesson 6 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three My Schoolbag",
+          "children": [
+            {
+              "title": "Lesson 7 I'm Ready for Class!"
+            },
+            {
+              "title": "Lesson 8 It's My Pencil"
+            },
+            {
+              "title": "Lesson 9 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four This Is Me",
+          "children": [
+            {
+              "title": "Lesson 10 Touch Your Face"
+            },
+            {
+              "title": "Lesson 11 We Are All Different"
+            },
+            {
+              "title": "Lesson 12 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five I Love My Family",
+          "children": [
+            {
+              "title": "Lesson 13 We Are a Family"
+            },
+            {
+              "title": "Lesson 14 My Big Family"
+            },
+            {
+              "title": "Lesson 15 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Chinese New Year",
+          "children": [
+            {
+              "title": "Lesson 16 Happy Chinese New Year!"
+            },
+            {
+              "title": "Lesson 17 Happy Chinese New Year to Our Family!"
+            },
+            {
+              "title": "Lesson 18 Fun Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "Unit One Back to School",
+          "children": [
+            {
+              "title": "Lesson 1 Glad to See You Again"
+            },
+            {
+              "title": "Lesson 2 How Are You?"
+            },
+            {
+              "title": "Lesson 3 Fun Time: Greet people in different situations"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Let's Count",
+          "children": [
+            {
+              "title": "Lesson 4 One,Two,Three..."
+            },
+            {
+              "title": "Lesson 5 I Have Ten Legs"
+            },
+            {
+              "title": "Lesson 6 Fun Time: Count numbers in life"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three Fruit for You and Me",
+          "children": [
+            {
+              "title": "Lesson 7 We Like Fruit"
+            },
+            {
+              "title": "Lesson 8 Fruit for the Family"
+            },
+            {
+              "title": "Lesson 9 Fun Time: Make a fruit cup for your friends"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Beautiful Colours",
+          "children": [
+            {
+              "title": "Lesson 10 Colourful Flowers"
+            },
+            {
+              "title": "Lesson 11 What Colour ls It?"
+            },
+            {
+              "title": "Lesson 12 Fun Time: Play a game to tell different colours"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five Yummy Food",
+          "children": [
+            {
+              "title": "Lesson 13 What Food Do You Like？"
+            },
+            {
+              "title": "Lesson 14 I Am Hungry"
+            },
+            {
+              "title": "Lesson 15 Fun Time: Draw and chant about the food"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six What Can You Do?",
+          "children": [
+            {
+              "title": "Lesson 16 I Can Sing"
+            },
+            {
+              "title": "Lesson 17 I Can Help You"
+            },
+            {
+              "title": "Lesson 18 Fun Time: Play a game to talk about what you can do"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "二年级上册",
+      "children": [
+        {
+          "title": "Unit One It's Time to Get Up",
+          "children": [
+            {
+              "title": "Lesson 1 It's Seven O'clock"
+            },
+            {
+              "title": "Lesson 2 Please Go to Bed Early"
+            },
+            {
+              "title": "Lesson 3 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Ways to Go to School",
+          "children": [
+            {
+              "title": "Lesson 4 How Do You Go to School?"
+            },
+            {
+              "title": "Lesson 5 I Go to School on an Elephant Today"
+            },
+            {
+              "title": "Lesson 6 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three We Like Sports",
+          "children": [
+            {
+              "title": "Lesson 7 Sports Are Fun"
+            },
+            {
+              "title": "Lesson 8 A Super Player"
+            },
+            {
+              "title": "Lesson 9 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four My Week",
+          "children": [
+            {
+              "title": "Lesson 10 What Day Is It Today?"
+            },
+            {
+              "title": "Lesson 11 A Nice Week"
+            },
+            {
+              "title": "Lesson 12 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five My Weekend",
+          "children": [
+            {
+              "title": "Lesson 13 This Is My Happy Weekend"
+            },
+            {
+              "title": "Lesson 14 Sunday Is a Big Day"
+            },
+            {
+              "title": "Lesson 15 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Animals Are Fun",
+          "children": [
+            {
+              "title": "Lesson 16 The Animals in a Park"
+            },
+            {
+              "title": "Lesson 17 A Fun Race"
+            },
+            {
+              "title": "Lesson 18 Fun Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "二年级下册",
+      "children": [
+        {
+          "title": "Unit One Lovely Seasons",
+          "children": [
+            {
+              "title": "Lesson 1 The Four Seasons Come and Go"
+            },
+            {
+              "title": "Lesson 2 The Seasons We Like"
+            },
+            {
+              "title": "Lesson 3 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Weather",
+          "children": [
+            {
+              "title": "Lesson 4 How's the Weather?"
+            },
+            {
+              "title": "Lesson 5 An Amazing Day"
+            },
+            {
+              "title": "Lesson 6 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three Hello, Months!",
+          "children": [
+            {
+              "title": "Lesson 7 The Months of the Year"
+            },
+            {
+              "title": "Lesson 8 The Apple Tree"
+            },
+            {
+              "title": "Lesson 9 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Happy Birthday!",
+          "children": [
+            {
+              "title": "Lesson 10 When Is Your Birthday?"
+            },
+            {
+              "title": "Lesson 11 Mum's Birthday"
+            },
+            {
+              "title": "Lesson 12 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five The Five Magic Words",
+          "children": [
+            {
+              "title": "Lesson 13 Use Nice Words"
+            },
+            {
+              "title": "Lesson 14 Good Manners"
+            },
+            {
+              "title": "Lesson 15 Fun Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Ready to Help",
+          "children": [
+            {
+              "title": "Lesson 16 Who Can Help Me, Please?"
+            },
+            {
+              "title": "Lesson 17 The Helping Hands"
+            },
+            {
+              "title": "Lesson 18 Fun Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit One Hello, New Friends!",
+          "children": [
+            {
+              "title": "Lesson 1 Hello! I'm Baobao"
+            },
+            {
+              "title": "Lesson 2 This Is Mike"
+            },
+            {
+              "title": "Lesson 3 How Are You?"
+            },
+            {
+              "title": "Lesson 4 I Have New Friends"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Numbers Around Us",
+          "children": [
+            {
+              "title": "Lesson 5 I Have Six Classes Today"
+            },
+            {
+              "title": "Lesson 6 I'm Nine Years Old"
+            },
+            {
+              "title": "Lesson 7 There Are Twelve Basketballs"
+            },
+            {
+              "title": "Lesson 8 Let's Travel"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three Lovely Animals",
+          "children": [
+            {
+              "title": "Lesson 9 It's a Cute Duck"
+            },
+            {
+              "title": "Lesson 10 It Has Two Big Ears"
+            },
+            {
+              "title": "Lesson 11 Kiki Is Not My Pet"
+            },
+            {
+              "title": "Lesson 12 You Have Wings"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Revision Ⅰ",
+          "children": [
+            {
+              "title": "Revision A"
+            },
+            {
+              "title": "Revision B"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five I Can Do Many Things",
+          "children": [
+            {
+              "title": "Lesson 15 I Can Dance"
+            },
+            {
+              "title": "Lesson 16 I Can Play Ping-pong"
+            },
+            {
+              "title": "Lesson 17 I Can Sweep the Floor"
+            },
+            {
+              "title": "Lesson 18 I Can Do So Many Things"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Colours, Colours",
+          "children": [
+            {
+              "title": "Lesson 19 A Colourful World"
+            },
+            {
+              "title": "Lesson 20 Magic Colours"
+            },
+            {
+              "title": "Lesson 21 I Like Many Colours"
+            },
+            {
+              "title": "Lesson 22 Rainbows"
+            }
+          ]
+        },
+        {
+          "title": "Unit Seven Meet My Family",
+          "children": [
+            {
+              "title": "Lesson 23 Welcome to My Home"
+            },
+            {
+              "title": "Lesson 24 Family Photos"
+            },
+            {
+              "title": "Lesson 25 My Super Mum and Dad"
+            },
+            {
+              "title": "Lesson 26 I Love My Family"
+            }
+          ]
+        },
+        {
+          "title": "Unit Eight Revision Ⅱ",
+          "children": [
+            {
+              "title": "Revision A"
+            },
+            {
+              "title": "Revision B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit One Keep Things in Order",
+          "children": [
+            {
+              "title": "Lesson 1 Where Is Your Red Scarf?"
+            },
+            {
+              "title": "Lesson 2 My Book Is on My Desk"
+            },
+            {
+              "title": "Lesson 3 Let's Put Our Clothes in Order"
+            },
+            {
+              "title": "Lesson 4 I Should Tidy Up My Room"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Get to Know the Weather",
+          "children": [
+            {
+              "title": "Lesson 5 What's the Weather like Today?"
+            },
+            {
+              "title": "Lesson 6 It Is Sunny in Sanya Now"
+            },
+            {
+              "title": "Lesson 7 I Like Sunny Days"
+            },
+            {
+              "title": "Lesson 8 The Weather in China"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three Seasons in My Eyes",
+          "children": [
+            {
+              "title": "Lesson 9 There Are Four Seasons in a Year"
+            },
+            {
+              "title": "Lesson 10 What Do We Wear in the Four Seasons?"
+            },
+            {
+              "title": "Lesson 11 I Like the Four Seasons in  Beijing"
+            },
+            {
+              "title": "Lesson 12 I Love All Seasons"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Revision I",
+          "children": [
+            {
+              "title": "Lesson 13 Revision A"
+            },
+            {
+              "title": "Lesson 14 Revision B"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five This is My Day",
+          "children": [
+            {
+              "title": "Lesson 15 What Time Is It?"
+            },
+            {
+              "title": "Lesson 16 I Go to the Basketball Class at Three Thirty"
+            },
+            {
+              "title": "Lesson 17 It's Time for the Birthday Party"
+            },
+            {
+              "title": "Lesson 18 Get to Learn the Time"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Get to Know My Week",
+          "children": [
+            {
+              "title": "Lesson 19 I Go to the Library on Tuesday"
+            },
+            {
+              "title": "Lesson 20 My Busy Week"
+            },
+            {
+              "title": "Lesson 21 Wonderful Weekends"
+            },
+            {
+              "title": "Lesson 22 This Is My Week"
+            }
+          ]
+        },
+        {
+          "title": "Unit Seven My Favourite Food",
+          "children": [
+            {
+              "title": "Lesson 23 What Would You Like for Breakfast?"
+            },
+            {
+              "title": "Lesson 24 Have Some Bread, Please"
+            },
+            {
+              "title": "Lesson 25 My Favourite Food Is Jiaozi"
+            },
+            {
+              "title": "Lesson 26 You Are What You Eat"
+            }
+          ]
+        },
+        {
+          "title": "Unit Eight Revision II",
+          "children": [
+            {
+              "title": "Lesson 27 Revision A"
+            },
+            {
+              "title": "Lesson 28 Revision B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit One Share and Care",
+          "children": [
+            {
+              "title": "Lesson 1 How Do You Feel Today?"
+            },
+            {
+              "title": "Lesson 2 What's the Matter?"
+            },
+            {
+              "title": "Lesson 3 Let's Take a Walk"
+            },
+            {
+              "title": "Lesson 4 Yoyo and Joe"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Be Good Friends",
+          "children": [
+            {
+              "title": "Lesson 5 We Can Read It Together"
+            },
+            {
+              "title": "Lesson 6 Let Me Help You"
+            },
+            {
+              "title": "Lesson 7 You Should Have a Good Rest"
+            },
+            {
+              "title": "Lesson 8 A Cupcake"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three Be a Nice Person",
+          "children": [
+            {
+              "title": "Lesson 9 Can You Help Me, Please?"
+            },
+            {
+              "title": "Lesson 10 Excuse Me"
+            },
+            {
+              "title": "Lesson 11 I'm Sorry"
+            },
+            {
+              "title": "Lesson 12 Could I Have a Banana, Please?"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Revision I",
+          "children": [
+            {
+              "title": "Lesson 13 Revision A"
+            },
+            {
+              "title": "Lesson 14 Revision B"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five Enjoy Eating",
+          "children": [
+            {
+              "title": "Lesson 15 I'd Like Some Chicken"
+            },
+            {
+              "title": "Lesson 16 What Would You Like to Have?"
+            },
+            {
+              "title": "Lesson 17 Please Don't Play with the Chopsticks"
+            },
+            {
+              "title": "Lesson 18 How to Make Fruit Salad"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Get Close to Nature",
+          "children": [
+            {
+              "title": "Lesson 19 We Can't Live Without Nature"
+            },
+            {
+              "title": "Lesson 20 Feel Nature on the Farm"
+            },
+            {
+              "title": "Lesson 21 Snow Turns into Water"
+            },
+            {
+              "title": "Lesson 22 I Love This Trip"
+            }
+          ]
+        },
+        {
+          "title": "Unit Seven Be Together",
+          "children": [
+            {
+              "title": "Lesson 23 Happy New Year!"
+            },
+            {
+              "title": "Lesson 24 Happy Spring Festival!"
+            },
+            {
+              "title": "Lesson 25 Happy Lantern Festival!"
+            },
+            {
+              "title": "Lesson 26 The Story of Nian"
+            }
+          ]
+        },
+        {
+          "title": "Unit Eight Revision II",
+          "children": [
+            {
+              "title": "Lesson 27 Revision A"
+            },
+            {
+              "title": "Lesson 28 Revision B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit One My Hobbies",
+          "children": [
+            {
+              "title": "Lesson 1 What's Your Hobby?"
+            },
+            {
+              "title": "Lesson 2 I Want to Join the Dance Club"
+            },
+            {
+              "title": "Lesson 3 I Want to Be a Football Player"
+            },
+            {
+              "title": "Lesson 4 Hobbies of Animals"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Keep Safe",
+          "children": [
+            {
+              "title": "Lesson 5 Please Don't Run Down the Stairs!"
+            },
+            {
+              "title": "Lesson 6 It's Dangerous to Skate on Thin Ice"
+            },
+            {
+              "title": "Lesson 7 No Pushing in the Crowd"
+            },
+            {
+              "title": "Lesson 8 Stop at the Red Light!"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three Do Sports",
+          "children": [
+            {
+              "title": "Lesson 9 Which Game Does Yangyang Play?"
+            },
+            {
+              "title": "Lesson 10 Yangyang Wins the Game"
+            },
+            {
+              "title": "Lesson 11 My Right Leg Hurts!"
+            },
+            {
+              "title": "Lesson 12 Pelé—the Football King"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Revision I",
+          "children": [
+            {
+              "title": "Lesson 13 Revision A"
+            },
+            {
+              "title": "Lesson 14 Revision B"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five Celebrate Special Holidays",
+          "children": [
+            {
+              "title": "Lesson 15 What Do You Do on Labour Day?"
+            },
+            {
+              "title": "Lesson 16 Children's Day Is for Us"
+            },
+            {
+              "title": "Lesson 17 Happy Birthday, China!"
+            },
+            {
+              "title": "Lesson 18 More Special Festivals"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Enjoy a Happy Life",
+          "children": [
+            {
+              "title": "Lesson 19 A Happy Family Weekend"
+            },
+            {
+              "title": "Lesson 20 Fun Time in the Park"
+            },
+            {
+              "title": "Lesson 21 Weekend Clubs in the Community"
+            },
+            {
+              "title": "Lesson 22 Wonderful Worlds in Books"
+            }
+          ]
+        },
+        {
+          "title": "Unit Seven Welcome to Our Community",
+          "children": [
+            {
+              "title": "Lesson 23 Could You Tell Me the Way to a Shop?"
+            },
+            {
+              "title": "Lesson 24 Is There a Library near Here?"
+            },
+            {
+              "title": "Lesson 25 This Is the Way to Our School"
+            },
+            {
+              "title": "Lesson 26 Welcome to Our Smart Community"
+            }
+          ]
+        },
+        {
+          "title": "Unit Eight Revision II",
+          "children": [
+            {
+              "title": "Lesson 27 Revision A"
+            },
+            {
+              "title": "Lesson 28 Revision B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit One My Favourite Things",
+          "children": [
+            {
+              "title": "Lesson 1 Which One Do You Like Better?"
+            },
+            {
+              "title": "Lesson 2 My Favourite Subject Is Maths"
+            },
+            {
+              "title": "Lesson 3 My Hobby Is Drawing"
+            },
+            {
+              "title": "Lesson 4 I Like Chinese Kung Fu Best"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Traditional Festivals and Culture",
+          "children": [
+            {
+              "title": "Lesson 5 Mid-Autumn Festival for Getting Together"
+            },
+            {
+              "title": "Lesson 6 Double Ninth Festival for Elders"
+            },
+            {
+              "title": "Lesson 7 Tomb-sweeping Day for Memory"
+            },
+            {
+              "title": "Lesson 8 Solar Terms and Our Life"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three  Grow up in Labour",
+          "children": [
+            {
+              "title": "Lesson 9 I Can Take Care of Myself"
+            },
+            {
+              "title": "Lesson 10 I Can Help My Family"
+            },
+            {
+              "title": "Lesson 11 We Need Helpers for the Community"
+            },
+            {
+              "title": "Lesson 12 I Am a Good Helper"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Revision I",
+          "children": [
+            {
+              "title": "Lesson 13 Revision A"
+            },
+            {
+              "title": "Lesson 14 Revision B"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five Travel Around China",
+          "children": [
+            {
+              "title": "Lesson 15 We Will See the Pandas in Chengdu"
+            },
+            {
+              "title": "Lesson 16 Are We Going There by Plane?"
+            },
+            {
+              "title": "Lesson 17 We Will Have a One-day Trip Around Chengdu"
+            },
+            {
+              "title": "Lesson 18 What a Nice Travel Plan!"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Our World",
+          "children": [
+            {
+              "title": "Lesson 19 The World Is So Big!"
+            },
+            {
+              "title": "Lesson 20 The Capital City of France Is Paris"
+            },
+            {
+              "title": "Lesson 21 Welcome to London!"
+            },
+            {
+              "title": "Lesson 22 We Are the World"
+            }
+          ]
+        },
+        {
+          "title": "Unit Seven Sports Around the World",
+          "children": [
+            {
+              "title": "Lesson 23 China Is a Sports Country"
+            },
+            {
+              "title": "Lesson 24 The British Are Sports Lovers"
+            },
+            {
+              "title": "Lesson 25 Winter Sports in Canada"
+            },
+            {
+              "title": "Lesson 26 I'm a Sports Lover"
+            }
+          ]
+        },
+        {
+          "title": "Unit Eight Revision II",
+          "children": [
+            {
+              "title": "Lesson 27 Revision A"
+            },
+            {
+              "title": "Lesson 28 Revision B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit One Dealing with Problems",
+          "children": [
+            {
+              "title": "Lesson 1 Keep Your Things Tidy"
+            },
+            {
+              "title": "Lesson 2 I Won't Forget Again"
+            },
+            {
+              "title": "Lesson 3 Try These Learning Methods"
+            },
+            {
+              "title": "Lesson 4 Face Problems Bravely"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Amazing Plants",
+          "children": [
+            {
+              "title": "Lesson 5 Different Parts of Plants"
+            },
+            {
+              "title": "Lesson 6 Roles of Plant Parts"
+            },
+            {
+              "title": "Lesson 7 Travelling Seeds"
+            },
+            {
+              "title": "Lesson 8 The Growth of a Bean Seed"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three Plants and Us",
+          "children": [
+            {
+              "title": "Lesson 9 Food from Plants"
+            },
+            {
+              "title": "Lesson 10 Flowers in Our Life"
+            },
+            {
+              "title": "Lesson 11 Helpful Trees"
+            },
+            {
+              "title": "Lesson 12 Make Friends with Plants"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Revision Ⅰ",
+          "children": [
+            {
+              "title": "Lesson 13 Revision A"
+            },
+            {
+              "title": "Lesson 14 Revision B"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five Shopping in Different Ways",
+          "children": [
+            {
+              "title": "Lesson 15 Make a Shopping List"
+            },
+            {
+              "title": "Lesson 16 Shop in a Clothing Store"
+            },
+            {
+              "title": "Lesson 17 Shop at the Flea Market"
+            },
+            {
+              "title": "Lesson 18 Shop Online"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Our Dream Jobs",
+          "children": [
+            {
+              "title": "Lesson 19 Different Jobs"
+            },
+            {
+              "title": "Lesson 20 My Dream Job"
+            },
+            {
+              "title": "Lesson 21 Work for My Dream Job"
+            },
+            {
+              "title": "Lesson 22 My Hero—Yuan Longping"
+            }
+          ]
+        },
+        {
+          "title": "Unit Seven Welcome to Beijing",
+          "children": [
+            {
+              "title": "Lesson 23 Famous Places in Beijing"
+            },
+            {
+              "title": "Lesson 24 Interesting Things in Beijing"
+            },
+            {
+              "title": "Lesson 25 Beijing Central Axis"
+            },
+            {
+              "title": "Lesson 26 Beijing in My Eyes"
+            }
+          ]
+        },
+        {
+          "title": "Unit Eight Revision II",
+          "children": [
+            {
+              "title": "Lesson 27 Revision A"
+            },
+            {
+              "title": "Lesson 28 Revision B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit One A Wonderful Summer Holiday",
+          "children": [
+            {
+              "title": "Lesson 1 We All Enjoyed Our Summer Holiday"
+            },
+            {
+              "title": "Lesson 2 All of Us Had a Meaningful Summer Holiday"
+            },
+            {
+              "title": "Lesson 3 My Summer Holiday"
+            },
+            {
+              "title": "Lesson 4 The Children's Summer Stories"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Stay Safe and Healthy",
+          "children": [
+            {
+              "title": "Lesson 5 We Should Ride Bikes Safely"
+            },
+            {
+              "title": "Lesson 6 It's Better to Eat Right and Play Smart"
+            },
+            {
+              "title": "Lesson 7 Fire Safety"
+            },
+            {
+              "title": "Lesson 8 Learn More to Stay Safe and Healthy"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three Technology and Our Lives",
+          "children": [
+            {
+              "title": "Lesson 9 Technology Is Changing Our Communication"
+            },
+            {
+              "title": "Lesson 10 Technology Is Changing Our Learning"
+            },
+            {
+              "title": "Lesson 11 The Qinghai-Xizang Railway Connects Xizang to the World"
+            },
+            {
+              "title": "Lesson 12 China's BDS Makes People's Lives Better"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Revision I",
+          "children": [
+            {
+              "title": "Lesson 13 Revision A"
+            },
+            {
+              "title": "Lesson 14 Revision B"
+            }
+          ]
+        },
+        {
+          "title": "Unit Five Famous People",
+          "children": [
+            {
+              "title": "Lesson 15 They Are All Our Role Models"
+            },
+            {
+              "title": "Lesson 16 They Both Wrote Good Books for Children"
+            },
+            {
+              "title": "Lesson 17 The Father of Sugar Pills"
+            },
+            {
+              "title": "Lesson 18 Famous People in History"
+            }
+          ]
+        },
+        {
+          "title": "Unit Six Our Clothes",
+          "children": [
+            {
+              "title": "Lesson 19 Dress Nicely for the English Speech"
+            },
+            {
+              "title": "Lesson 20 Give Old Clothes a New Life"
+            },
+            {
+              "title": "Lesson 21 Amazing Smart Clothes"
+            },
+            {
+              "title": "Lesson 22 Special Clothing Keeps People Safe and Healthy"
+            }
+          ]
+        },
+        {
+          "title": "Unit Seven The Chinese Zodiac",
+          "children": [
+            {
+              "title": "Lesson 23 This Year Is My Zodiac Year"
+            },
+            {
+              "title": "Lesson 24 I'm a Big Fan of the Chinese Zodiac"
+            },
+            {
+              "title": "Lesson 25 Chinese Zodiac Stamps"
+            },
+            {
+              "title": "Lesson 26 A Story of Chinese Zodiac Animals"
+            }
+          ]
+        },
+        {
+          "title": "Unit Eight Revision II",
+          "children": [
+            {
+              "title": "Lesson 27 Revision A"
+            },
+            {
+              "title": "Lesson 28 Revision B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
