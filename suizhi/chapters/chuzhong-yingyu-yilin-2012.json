@@ -1,0 +1,647 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "译林版（2012）",
+  "name": "初中英语·译林版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "预备课程",
+      "children": [
+        {
+          "title": "Lesson 1 Nice to meet you!",
+          "children": [
+            {
+              "title": "A  Meeting new friends"
+            },
+            {
+              "title": "B  Photos of friends"
+            },
+            {
+              "title": "C  Greeting each other"
+            },
+            {
+              "title": "D  My classmates"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2 A happy family",
+          "children": [
+            {
+              "title": "A  A family photo"
+            },
+            {
+              "title": "B  My family members"
+            },
+            {
+              "title": "C  People and jobs"
+            },
+            {
+              "title": "D  My friend's family"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 3 A nice school",
+          "children": [
+            {
+              "title": "A  In the class"
+            },
+            {
+              "title": "B  My classroom"
+            },
+            {
+              "title": "C  Visiting a school"
+            },
+            {
+              "title": "D  My school"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 4 You look cool!",
+          "children": [
+            {
+              "title": "A  What colour is it?"
+            },
+            {
+              "title": "B  Whose ... is it?"
+            },
+            {
+              "title": "C  What's he/she like?"
+            },
+            {
+              "title": "D  They look cool!"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 5 Wonderful things",
+          "children": [
+            {
+              "title": "A  In the schoolbags"
+            },
+            {
+              "title": "B  What do they have?"
+            },
+            {
+              "title": "C  My favourite toy"
+            },
+            {
+              "title": "D  Things at home"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 6 Have nice food",
+          "children": [
+            {
+              "title": "A  Getting ready for a party"
+            },
+            {
+              "title": "B  A birthday party"
+            },
+            {
+              "title": "C  What do you have for...?"
+            },
+            {
+              "title": "D  We are healthy!"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 7 Enjoy our days",
+          "children": [
+            {
+              "title": "A  My school days"
+            },
+            {
+              "title": "B  Seasons of the year"
+            },
+            {
+              "title": "C  What time do you...?"
+            },
+            {
+              "title": "D  A busy week"
+            }
+          ]
+        },
+        {
+          "title": "Lesson 8 Let's have fun!",
+          "children": [
+            {
+              "title": "A  Saturday plans"
+            },
+            {
+              "title": "B  On the farm"
+            },
+            {
+              "title": "C  What can we do there?"
+            },
+            {
+              "title": "D  A day out"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know each other",
+          "children": [
+            {
+              "title": "Unit 1 This is me！"
+            },
+            {
+              "title": "Unit 2 Let's play sports！"
+            },
+            {
+              "title": "Unit 3 Welcome to our school！"
+            },
+            {
+              "title": "Unit 4 My day"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Colourful life",
+          "children": [
+            {
+              "title": "Unit 5 Let's celebrate！"
+            },
+            {
+              "title": "Unit 6 Food and lifestyle"
+            },
+            {
+              "title": "Unit 7 Shopping"
+            },
+            {
+              "title": "Unit 8 Fashion"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Module 1 Home and neighbourhood",
+          "children": [
+            {
+              "title": "Unit 1 Dream homes"
+            },
+            {
+              "title": "Unit 2 Neighbours"
+            },
+            {
+              "title": "Unit 3 Welcome to Sunshine Town！"
+            },
+            {
+              "title": "Unit 4 Finding your way"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Wonderful things",
+          "children": [
+            {
+              "title": "Unit 5 Amazing things"
+            },
+            {
+              "title": "Unit 6 Outdoor fun"
+            },
+            {
+              "title": "Unit 7 Abilities"
+            },
+            {
+              "title": "Unit 8 Pets"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Module 1  Teenage life",
+          "children": [
+            {
+              "title": "Unit 1 Friends"
+            },
+            {
+              "title": "Unit 2 School life"
+            },
+            {
+              "title": "Unit 3 A day out"
+            },
+            {
+              "title": "Unit 4 Do it yourself"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 2  Nature and the environment",
+          "children": [
+            {
+              "title": "Unit 5 Wild animals"
+            },
+            {
+              "title": "Unit 6 Birdwatching"
+            },
+            {
+              "title": "Unit 7 Seasons"
+            },
+            {
+              "title": "Unit 8 Natural disasters"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Module 1  Travel in time and space",
+          "children": [
+            {
+              "title": "Unit 1 Past and present"
+            },
+            {
+              "title": "Unit 2 Travelling"
+            },
+            {
+              "title": "Unit 3 Online tours"
+            },
+            {
+              "title": "Unit 4 A good read"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 2  Rights and responsibilities",
+          "children": [
+            {
+              "title": "Unit 5 Good manners"
+            },
+            {
+              "title": "Unit 6 Sunshine for all"
+            },
+            {
+              "title": "Unit 7 International charities"
+            },
+            {
+              "title": "Unit 8 A green world"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Module 1  Getting along with others",
+          "children": [
+            {
+              "title": "Unit 1 Know yourself",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "Unit 2 Colours",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "Unit 3 Teenage problems",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "Unit 4 Growing up",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 2  Entertainment",
+          "children": [
+            {
+              "title": "Unit 5 Art world",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "Unit 6 TV programmes",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "Unit 7 Films",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "Unit 8 Detective stories",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Module 1  Cultures around the world",
+          "children": [
+            {
+              "title": "Unit 1 Asia",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "Unit 2 Great people",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 The future",
+          "children": [
+            {
+              "title": "Unit 3 Robots",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "Unit 4 Life on Mars",
+              "children": [
+                {
+                  "title": "Comic strip & Welcome to the unit"
+                },
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                },
+                {
+                  "title": "lntegrated skills"
+                },
+                {
+                  "title": "Study skills"
+                },
+                {
+                  "title": "Task & Self-assessment"
+                }
+              ]
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
