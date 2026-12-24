@@ -1,0 +1,1005 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "沪教版（五四学制）",
+  "name": "初中英语·沪教版（五四学制）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Starter",
+          "children": [
+            {
+              "title": "1 Meet our new friends"
+            },
+            {
+              "title": "2 Open the schoolbag"
+            },
+            {
+              "title": "3 Plan my time"
+            },
+            {
+              "title": "4 Yes, I'm ready!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 School life",
+          "children": [
+            {
+              "title": "A School subjects (Viewing and listening)"
+            },
+            {
+              "title": "B School activities (Speaking)"
+            },
+            {
+              "title": "C A school day (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My school life (Writing & Discovery)"
+            },
+            {
+              "title": "E My dream school (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Family ties",
+          "children": [
+            {
+              "title": "A Family relations (Viewing and listening)"
+            },
+            {
+              "title": "B Family members (Speaking)"
+            },
+            {
+              "title": "C Family duties (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Family time (Writing & Discovery)"
+            },
+            {
+              "title": "E A family poster (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Food",
+          "children": [
+            {
+              "title": "A Food groups (Viewing and listening)"
+            },
+            {
+              "title": "B Healthy food choices (Speaking)"
+            },
+            {
+              "title": "C Food for love (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My healthy dish (Writing & Discovery)"
+            },
+            {
+              "title": "E A healthy school lunch menu (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Sports",
+          "children": [
+            {
+              "title": "A Sports activities (Viewing and listening)"
+            },
+            {
+              "title": "B Sports safety (Speaking)"
+            },
+            {
+              "title": "C Sports fun (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Sporting moments (Writing & Discovery)"
+            },
+            {
+              "title": "E Sports for us (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Animals and us",
+          "children": [
+            {
+              "title": "A Amazing animals (Viewing and listening)"
+            },
+            {
+              "title": "B Getting along with animals (Speaking)"
+            },
+            {
+              "title": "C A day on the farm (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My favourite animal (Writing & Discovery)"
+            },
+            {
+              "title": "E Our school club logo (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Travelling around China",
+          "children": [
+            {
+              "title": "A A place to go (Viewing and listening)"
+            },
+            {
+              "title": "B Ways of travelling (Speaking)"
+            },
+            {
+              "title": "C Young travellers (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My footprint (Writing & Discovery)"
+            },
+            {
+              "title": "E A travel plan (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Everyone is different",
+          "children": [
+            {
+              "title": "A Noticing differences (Viewing and listening)"
+            },
+            {
+              "title": "B Finding differences (Speaking)"
+            },
+            {
+              "title": "C Accepting differences (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Showing differences (Writing & Discovery)"
+            },
+            {
+              "title": "E Future me (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Rules around us",
+          "children": [
+            {
+              "title": "A Signs and rules (Viewing and listening)"
+            },
+            {
+              "title": "B Rules in different places (Speaking)"
+            },
+            {
+              "title": "C A rule story (Reading & Grammar in use)"
+            },
+            {
+              "title": "D A notice for an activity (Writing & Discovery)"
+            },
+            {
+              "title": "E A flyer of signs and rules for public places (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Festivals across cultures",
+          "children": [
+            {
+              "title": "A Festival foods (Viewing and listening)"
+            },
+            {
+              "title": "B Festival activities (Speaking)"
+            },
+            {
+              "title": "C Festival celebrations (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Festival experiences (Writing & Discovery)"
+            },
+            {
+              "title": "E A festival poster (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Weather and our lives",
+          "children": [
+            {
+              "title": "A Weather reports (Viewing and listening)"
+            },
+            {
+              "title": "B Seasonal activities (Speaking)"
+            },
+            {
+              "title": "C Extreme weather (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Weather and travel (Writing & Discovery)"
+            },
+            {
+              "title": "E Weather in life (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Green neighbourhood",
+          "children": [
+            {
+              "title": "A A green song (Viewing and listening)"
+            },
+            {
+              "title": "B Green ideas (Speaking)"
+            },
+            {
+              "title": "C A green city (Reading & Grammar in use)"
+            },
+            {
+              "title": "D \"One-step Greener\" experiences (Writing & Discovery)"
+            },
+            {
+              "title": "E An ideal green neighbourhood (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Famous people in history",
+          "children": [
+            {
+              "title": "A World changers (Viewing and listening)"
+            },
+            {
+              "title": "B Life savers (Speaking)"
+            },
+            {
+              "title": "C Great storytellers (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Great minds (Writing & Discovery)"
+            },
+            {
+              "title": "E Stamps of famous people (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Starter",
+          "children": [
+            {
+              "title": "1 English is fun"
+            },
+            {
+              "title": "2 English worldwide"
+            },
+            {
+              "title": "3 English matters"
+            },
+            {
+              "title": "4 English learning styles"
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 Trying new things",
+          "children": [
+            {
+              "title": "A Be curious (Viewing and listening)"
+            },
+            {
+              "title": "B Just do it (Speaking)"
+            },
+            {
+              "title": "C Never give up (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Be creative (Writing & Discovery)"
+            },
+            {
+              "title": "E Have a try (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Strong mind",
+          "children": [
+            {
+              "title": "A Accepting who you are (Viewing and listening)"
+            },
+            {
+              "title": "B Following your own heart (Speaking)"
+            },
+            {
+              "title": "C Facing difficulties in life (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Learning from past experiences (Writing & Discovery)"
+            },
+            {
+              "title": "E Moving forward to a stronger self (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Jobs",
+          "children": [
+            {
+              "title": "A Job duties (Viewing and listening)"
+            },
+            {
+              "title": "B Job qualifications (Speaking)"
+            },
+            {
+              "title": "C Job pride (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Wonderful jobs (Writing & Discovery)"
+            },
+            {
+              "title": "E Job descriptions (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Smart home",
+          "children": [
+            {
+              "title": "A Smart devices (Viewing and listening)"
+            },
+            {
+              "title": "B Smart living (Speaking)"
+            },
+            {
+              "title": "C Smart home technology (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Smart ideas (Writing & Discovery)"
+            },
+            {
+              "title": "E Smart future (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Films",
+          "children": [
+            {
+              "title": "A Film release (Viewing and listening)"
+            },
+            {
+              "title": "B Films teenagers like (Speaking)"
+            },
+            {
+              "title": "C Classic Chinese animations (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My views on films (Writing & Discovery)"
+            },
+            {
+              "title": "E Our own film (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Mountains and rivers",
+          "children": [
+            {
+              "title": "A Interesting facts (Viewing and listening)"
+            },
+            {
+              "title": "B Leisure time (Speaking)"
+            },
+            {
+              "title": "C Influence of rivers (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Amazing scenery (Writing & Discovery)"
+            },
+            {
+              "title": "E Nature promotion (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Music",
+          "children": [
+            {
+              "title": "A Music and musicians (Viewing and listening)"
+            },
+            {
+              "title": "B Music preferences (Speaking)"
+            },
+            {
+              "title": "C The power of music (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Music recommendation (Writing & Discovery)"
+            },
+            {
+              "title": "E Music taste (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Language and communication",
+          "children": [
+            {
+              "title": "A Ways of communication (Viewing and listening)"
+            },
+            {
+              "title": "B More than talking (Speaking)"
+            },
+            {
+              "title": "C Communication skills (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Communicating in groups (Writing & Discovery)"
+            },
+            {
+              "title": "E Presenting myself (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 A helping hand",
+          "children": [
+            {
+              "title": "A Everyday heroes (Viewing and listening)"
+            },
+            {
+              "title": "B A helping hand (Speaking)"
+            },
+            {
+              "title": "C Help in an emergency (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Being thankful (Writing & Discovery)"
+            },
+            {
+              "title": "E Being helpful (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Honesty",
+          "children": [
+            {
+              "title": "A A hard choice (Viewing and listening)"
+            },
+            {
+              "title": "B A way out (Speaking)"
+            },
+            {
+              "title": "C A lifetime lesson (Reading & Grammar in use)"
+            },
+            {
+              "title": "D A little promise (Writing & Discovery)"
+            },
+            {
+              "title": "E A further action (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Wild animals",
+          "children": [
+            {
+              "title": "A Meet wild animals (Viewing and listening)"
+            },
+            {
+              "title": "B Keep wildlife safe (Speaking)"
+            },
+            {
+              "title": "C Into the wild (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Voice of the wild animals (Writing & Discovery)"
+            },
+            {
+              "title": "E A better world (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Trees",
+          "children": [
+            {
+              "title": "A Amazing forests (Viewing and listening)"
+            },
+            {
+              "title": "B Friends of trees (Speaking)"
+            },
+            {
+              "title": "C Helping trees (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Trees and me (Writing & Discovery)"
+            },
+            {
+              "title": "E Trees around us (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Water",
+          "children": [
+            {
+              "title": "A Facts about water (Viewing and listening)"
+            },
+            {
+              "title": "B Water in everyday life (Speaking)"
+            },
+            {
+              "title": "C The land of little water (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Water protection (Writing & Discovery)"
+            },
+            {
+              "title": "E Our water use in a day (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Digital life",
+          "children": [
+            {
+              "title": "A Digital products (Viewing and listening)"
+            },
+            {
+              "title": "B Complaints about digital products (Speaking)"
+            },
+            {
+              "title": "C Digital technologies (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My view on digital life (Writing & Discovery)"
+            },
+            {
+              "title": "E A mini-survey on digital life (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Curious minds",
+          "children": [
+            {
+              "title": "A An inborn ability (Viewing and listening)"
+            },
+            {
+              "title": "B Keeping your curious mind (Speaking)"
+            },
+            {
+              "title": "C Benefits of curiosity (Reading & Grammar in use)"
+            },
+            {
+              "title": "D A healthy dose of curiosity (Writing & Discovery)"
+            },
+            {
+              "title": "E Stories of curious minds (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Then and now",
+          "children": [
+            {
+              "title": "A Cities then and now (Viewing and listening)"
+            },
+            {
+              "title": "B Old things from old days (Speaking)"
+            },
+            {
+              "title": "C A page of history (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Changes in our lives (Writing & Discovery)"
+            },
+            {
+              "title": "E Our changing communities (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Teamwork",
+          "children": [
+            {
+              "title": "A Great teams (Viewing and listening)"
+            },
+            {
+              "title": "B Challenges in teamwork (Speaking)"
+            },
+            {
+              "title": "C Team spirit (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My teamwork experience (Writing & Discovery)"
+            },
+            {
+              "title": "E Team-building activity (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Life in the future",
+          "children": [
+            {
+              "title": "A Future entertainment (Viewing and listening)"
+            },
+            {
+              "title": "B Future travel (Speaking)"
+            },
+            {
+              "title": "C Future living (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My view of the future (Writing & Discovery)"
+            },
+            {
+              "title": "E Creating a better future (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Art and artists",
+          "children": [
+            {
+              "title": "A Art in my view (Viewing and listening)"
+            },
+            {
+              "title": "B My choice of an art class (Speaking)"
+            },
+            {
+              "title": "C A famous artist (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My favourite work of art (Writing & Discovery)"
+            },
+            {
+              "title": "E Works of art around us (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Great inventions and discoveries",
+          "children": [
+            {
+              "title": "A Great ancient inventions (Viewing and listening)"
+            },
+            {
+              "title": "B Great modern inventions (Speaking)"
+            },
+            {
+              "title": "C Stories behind great discoveries (Reading & Grammar in use)"
+            },
+            {
+              "title": "D The most useful invention in my view (Writing & Discovery)"
+            },
+            {
+              "title": "E The development and influences of a great invention (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Money",
+          "children": [
+            {
+              "title": "A Daily use of money (Viewing and listening)"
+            },
+            {
+              "title": "B Managing pocket money (Speaking)"
+            },
+            {
+              "title": "C Money in the economy (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Spending and saving habits (Writing & Discovery)"
+            },
+            {
+              "title": "E A charity sale plan(Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Fashion",
+          "children": [
+            {
+              "title": "A Fashion in the past (Viewing and listening)"
+            },
+            {
+              "title": "B Personal style (Speaking)"
+            },
+            {
+              "title": "C Changing fashion (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My fashion attitude (Writing & Discovery)"
+            },
+            {
+              "title": "E Fashion design (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Natural disasters",
+          "children": [
+            {
+              "title": "A Learning about natural disasters (Viewing and listening)"
+            },
+            {
+              "title": "B Staying safe from natural disasters (Speaking)"
+            },
+            {
+              "title": "C Surviving natural disasters (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Reporting natural disasters (Writing & Discovery)"
+            },
+            {
+              "title": "E Being prepared for natural disasters (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Friendship",
+          "children": [
+            {
+              "title": "A Beginning of friendship (Viewing and listening)"
+            },
+            {
+              "title": "B Ups and downs in friendship (Speaking)"
+            },
+            {
+              "title": "C Power of friendship (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Memories with friends (Writing & Discovery)"
+            },
+            {
+              "title": "E \"Recipes\" for friendship (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Teenage life",
+          "children": [
+            {
+              "title": "A Changes in teenagers (Viewing and listening)"
+            },
+            {
+              "title": "B Voices of teenagers (Speaking)"
+            },
+            {
+              "title": "C Growing up (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Teenagers' stories(Writing & Discovery)"
+            },
+            {
+              "title": "E Teenagers' ideas(Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 People and their jobs",
+          "children": [
+            {
+              "title": "A Value of jobs (Viewing and listening)"
+            },
+            {
+              "title": "B Job requirements (Speaking)"
+            },
+            {
+              "title": "C Attitude towards jobs (Reading & Grammar in use)"
+            },
+            {
+              "title": "D My dream job (Writing & Discovery)"
+            },
+            {
+              "title": "E My action (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Travellers' tales",
+          "children": [
+            {
+              "title": "A Travel preparation (Viewing and listening)"
+            },
+            {
+              "title": "B Day trips and activities (Speaking)"
+            },
+            {
+              "title": "C Inspiring travel stories (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Travelling experiences (Writing & Discovery)"
+            },
+            {
+              "title": "E Travel destinations (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Folk customs",
+          "children": [
+            {
+              "title": "A Types of folk customs (Viewing and listening)"
+            },
+            {
+              "title": "B Seasonal folk customs (Speaking)"
+            },
+            {
+              "title": "C Importance of folk customs (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Folk customs around us(Writing & Discovery)"
+            },
+            {
+              "title": "E Sharing folk customs (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Buildings",
+          "children": [
+            {
+              "title": "A Famous buildings (Viewing and listening)"
+            },
+            {
+              "title": "B Buildings around us (Speaking)"
+            },
+            {
+              "title": "C Buildings as culture icons(Reading & Grammar in use)"
+            },
+            {
+              "title": "D Different places to live in (Writing & Discovery)"
+            },
+            {
+              "title": "E My ideal buildings(Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Pollution",
+          "children": [
+            {
+              "title": "A Knowing about pollution (Viewing and listening)"
+            },
+            {
+              "title": "B Caring about pollution (Speaking)"
+            },
+            {
+              "title": "C Acting green (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Thinking green(Writing & Discovery)"
+            },
+            {
+              "title": "E Thinking globally,acting locally(Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Law and order",
+          "children": [
+            {
+              "title": "A Stop! (Viewing and listening)"
+            },
+            {
+              "title": "B That's awful! (Speaking)"
+            },
+            {
+              "title": "C Help! (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Wrongdoing or not? (Writing & Discovery)"
+            },
+            {
+              "title": "E Law and order around us (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Great works of literature",
+          "children": [
+            {
+              "title": "A Great writers (Viewing and listening)"
+            },
+            {
+              "title": "B Book lovers (Speaking)"
+            },
+            {
+              "title": "C Joy of reading (Reading & Grammar in use)"
+            },
+            {
+              "title": "D Personal favourites(Writing & Discovery)"
+            },
+            {
+              "title": "E Books for the young(Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Space exploration",
+          "children": [
+            {
+              "title": "A How amazing! (Viewing and listening)"
+            },
+            {
+              "title": "B I'm curious! (Speaking)"
+            },
+            {
+              "title": "C What an achievement! (Reading & Grammar in use)"
+            },
+            {
+              "title": "D A welcome industry? (Writing & Discovery)"
+            },
+            {
+              "title": "E My spaceopedia(Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Looking ahead",
+          "children": [
+            {
+              "title": "A To graduates (Viewing and listening)"
+            },
+            {
+              "title": "B To the past (Speaking)"
+            },
+            {
+              "title": "C To youth (Reading & Grammar in use)"
+            },
+            {
+              "title": "D To my future self (Writing & Discovery)"
+            },
+            {
+              "title": "E To all of us (Project)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
