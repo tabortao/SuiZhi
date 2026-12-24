@@ -1,0 +1,883 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "冀教版（三起）（2012）",
+  "name": "小学英语·冀教版（三起）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 School and Numbers",
+          "children": [
+            {
+              "title": "Lesson 1 Hello!"
+            },
+            {
+              "title": "Lesson 2 Boy,Girl and Teacher"
+            },
+            {
+              "title": "Lesson 3 How Are You?"
+            },
+            {
+              "title": "Lesson 4 Numbers 1-5"
+            },
+            {
+              "title": "Lesson 5 How Many?"
+            },
+            {
+              "title": "Lesson6 Numbers 6-10"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Friends and Colours",
+          "children": [
+            {
+              "title": "Lesson 7 My Friend"
+            },
+            {
+              "title": "Lesson 8 Letters"
+            },
+            {
+              "title": "Lesson 9 Open and Close"
+            },
+            {
+              "title": "Lesson 10 Red, Yellow, Blue, Green"
+            },
+            {
+              "title": "Lesson 11 Orange, Brown, White, Black"
+            },
+            {
+              "title": "Lesson 12 More Letters"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Feelings and Body",
+          "children": [
+            {
+              "title": "Lesson 13 How Do You Feel?"
+            },
+            {
+              "title": "Lesson 14 My Body"
+            },
+            {
+              "title": "Lesson 15 Left and Right"
+            },
+            {
+              "title": "Lesson 16 Warm and Cool"
+            },
+            {
+              "title": "Lesson 17 Are You Okay?"
+            },
+            {
+              "title": "Lesson 18 Look at Me!"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Family",
+          "children": [
+            {
+              "title": "Lesson 19 Family"
+            },
+            {
+              "title": "Lesson 20 Li Ming's Family"
+            },
+            {
+              "title": "Lesson 21 Jenny's Family"
+            },
+            {
+              "title": "Lesson 22 How Old Are You?"
+            },
+            {
+              "title": "Lesson 23 Happy Birthday！"
+            },
+            {
+              "title": "Lesson 24 Lynn Sees a Doctor"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Animals on the Farm",
+          "children": [
+            {
+              "title": "Lesson 1 On the farm"
+            },
+            {
+              "title": "Lesson 2 Cats and Dogs"
+            },
+            {
+              "title": "Lesson 3 Fish and Birds"
+            },
+            {
+              "title": "Lesson 4 Horses and Rabbits"
+            },
+            {
+              "title": "Lesson 5 Where?"
+            },
+            {
+              "title": "Lesson 6 Can I Help you?"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Animals at the Zoo",
+          "children": [
+            {
+              "title": "Lesson 7 At the Zoo"
+            },
+            {
+              "title": "Lesson 8 Tigers and Bears"
+            },
+            {
+              "title": "Lesson 9 How Many?"
+            },
+            {
+              "title": "Lesson 10 Where Do They Live?"
+            },
+            {
+              "title": "Lesson 11 What Do They Eat?"
+            },
+            {
+              "title": "Lesson 12 The Clever Monkey"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Food and Meals",
+          "children": [
+            {
+              "title": "Lesson 13 I’m Hungry!"
+            },
+            {
+              "title": "Lesson 14 Would You Like Some Soup?"
+            },
+            {
+              "title": "Lesson 15 What’s Your Favourite Food?"
+            },
+            {
+              "title": "Lesson 16 Breakfast ,Lunch and Dinner"
+            },
+            {
+              "title": "Lesson 17 What’s for Breakfast?"
+            },
+            {
+              "title": "Lesson 18 The Magic Stone"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Food and Restaurants",
+          "children": [
+            {
+              "title": "Lesson 19 I Like Fruit!"
+            },
+            {
+              "title": "Lesson 20 Hamburgers and Hot Dogs."
+            },
+            {
+              "title": "Lesson 21 In the Restaurant."
+            },
+            {
+              "title": "Lesson 22 How Much Is It?"
+            },
+            {
+              "title": "Lesson 23 How Much Are They?"
+            },
+            {
+              "title": "Lesson 24 A little Monkey."
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The Clothes We Wear",
+          "children": [
+            {
+              "title": "Lesson 1 Skirt and Trousers"
+            },
+            {
+              "title": "Lesson 2 New and Old"
+            },
+            {
+              "title": "Lesson 3 Coat and Scarf"
+            },
+            {
+              "title": "Lesson 4 Shoes and Socks"
+            },
+            {
+              "title": "Lesson 5 Days of the Week"
+            },
+            {
+              "title": "Lesson 6 Betty's Clothes"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 At Home",
+          "children": [
+            {
+              "title": "Lesson7 Homework"
+            },
+            {
+              "title": "Lesson8 TV and Phone"
+            },
+            {
+              "title": "Lesson9 In the Bedroom"
+            },
+            {
+              "title": "Lesson10 Brush and Wash"
+            },
+            {
+              "title": "Lesson11 Toys"
+            },
+            {
+              "title": "Lesson12 John and Jack"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Let's Go!",
+          "children": [
+            {
+              "title": "Lesson13 At School"
+            },
+            {
+              "title": "Lesson14 Near and Far"
+            },
+            {
+              "title": "Lesson15 In the City"
+            },
+            {
+              "title": "Lesson16 Cars and Buses"
+            },
+            {
+              "title": "Lesson17 I'm Lost!"
+            },
+            {
+              "title": "Lesson18 Lost in the City"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Shopping in the City",
+          "children": [
+            {
+              "title": "Lesson19 Let's Go Shopping!"
+            },
+            {
+              "title": "Lesson20 At the Shop"
+            },
+            {
+              "title": "Lesson21 Cinema and Park"
+            },
+            {
+              "title": "Lesson22 At the Supermarket"
+            },
+            {
+              "title": "Lesson23 Shopping Online"
+            },
+            {
+              "title": "Lesson24 Etta's Teddy Bear"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Hello Again!",
+          "children": [
+            {
+              "title": "Lesson1 How Are You?"
+            },
+            {
+              "title": "Lesson2 Is This Your Pencil?"
+            },
+            {
+              "title": "Lesson3 Where Are They?"
+            },
+            {
+              "title": "Lesson4 How Many Books Are There?"
+            },
+            {
+              "title": "Lesson5 Where Is Danny?"
+            },
+            {
+              "title": "Lesson6 Little Zeke"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Days and Months",
+          "children": [
+            {
+              "title": "Lesson 7 Months of the Year"
+            },
+            {
+              "title": "Lesson8 First,Second,Third"
+            },
+            {
+              "title": "Lesson9 When Is It?"
+            },
+            {
+              "title": "Lesson10 Rain and Sun"
+            },
+            {
+              "title": "Lesson11 How's the Weather Today?"
+            },
+            {
+              "title": "Lesson12 Mr.Moon's Birthday"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 All about Me",
+          "children": [
+            {
+              "title": "Lesson13 How Old Are You?"
+            },
+            {
+              "title": "Lesson14 Are You Short or Tall?"
+            },
+            {
+              "title": "Lesson15 Where Do You Live?"
+            },
+            {
+              "title": "Lesson16 How Do You Go to School?"
+            },
+            {
+              "title": "Lesson17 What Do You Like to Do?"
+            },
+            {
+              "title": "Lesson18 Maddy the Monster"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My Favourites",
+          "children": [
+            {
+              "title": "Lesson 19 My Favourite Colours"
+            },
+            {
+              "title": "Lesson 20 My Favourite Clothes"
+            },
+            {
+              "title": "Lesson 21 My Favourite Food"
+            },
+            {
+              "title": "Lesson 22 My Favourite Subject"
+            },
+            {
+              "title": "Lesson23 My Favourite School Work"
+            },
+            {
+              "title": "Lesson24 The Diffos"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit1 My Family",
+          "children": [
+            {
+              "title": "Lesson 1 Li Ming's Big Family"
+            },
+            {
+              "title": "Lesson 2 What Do They Look Like?"
+            },
+            {
+              "title": "Lesson 3 What Do They Do?"
+            },
+            {
+              "title": "Lesson 4 What Do They Like to Do?"
+            },
+            {
+              "title": "Lesson 5 Having Fun Together"
+            },
+            {
+              "title": "Lesson 6 Maddy's Family"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit2 My Country and English-speaking Countries",
+          "children": [
+            {
+              "title": "Lesson 7 China"
+            },
+            {
+              "title": "Lesson 8 Canada"
+            },
+            {
+              "title": "Lesson 9 The U.S."
+            },
+            {
+              "title": "Lesson 10 The U.K."
+            },
+            {
+              "title": "Lesson 11 Australia"
+            },
+            {
+              "title": "Lesson 12 Maddy's Family Photos"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit3 A Travel Plan",
+          "children": [
+            {
+              "title": "Lesson 13 Beijing Is Great!"
+            },
+            {
+              "title": "Lesson 14 May I Go to Beijing?"
+            },
+            {
+              "title": "Lesson 15 May I Invite Danny and Jenny?"
+            },
+            {
+              "title": "Lesson 16 How Can We Go to Beijing?"
+            },
+            {
+              "title": "Lesson 17 The Travel Plan"
+            },
+            {
+              "title": "Lesson 18 Billy Bee"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit4 Jenny and Danny Come to China",
+          "children": [
+            {
+              "title": "Lesson 19 Meet Li Ming's Family"
+            },
+            {
+              "title": "Lesson 20 The Spring Festival Is Coming!"
+            },
+            {
+              "title": "Lesson 21 What Year Is It?"
+            },
+            {
+              "title": "Lesson 22 Special Holidays in China"
+            },
+            {
+              "title": "Lesson 23 What Do We Need for the Trip?"
+            },
+            {
+              "title": "Lesson 24 Year Animals"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Going to Beijing",
+          "children": [
+            {
+              "title": "Lesson 1  I Am Excited!"
+            },
+            {
+              "title": "Lesson 2  What Are You Doing?"
+            },
+            {
+              "title": "Lesson 3  Who Is Singing?"
+            },
+            {
+              "title": "Lesson 4 Who Is Hungry？"
+            },
+            {
+              "title": "Lesson 5 What Are They Doing？"
+            },
+            {
+              "title": "Lesson 6 Danny Is Lost！"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 In Beijing",
+          "children": [
+            {
+              "title": "Lesson 7  Arriving in Beijing"
+            },
+            {
+              "title": "Lesson 8  Tian'anmen Square"
+            },
+            {
+              "title": "Lesson 9  The Palace Museum"
+            },
+            {
+              "title": "Lesson 10 The Great Wall"
+            },
+            {
+              "title": "Lesson 11 Shopping in Beijing"
+            },
+            {
+              "title": "Lesson 12 A Visit to the Great Wall"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Writing Home",
+          "children": [
+            {
+              "title": "Lesson 13 Let's Buy Postcards！"
+            },
+            {
+              "title": "Lesson 14 Jenny Writes a Postcard"
+            },
+            {
+              "title": "Lesson 15 Sending the Postcards"
+            },
+            {
+              "title": "Lesson 16 An Email Is Fast"
+            },
+            {
+              "title": "Lesson 17 Danny's Email"
+            },
+            {
+              "title": "Lesson 18 Little Zeke Sends an Email"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Did You Have a Nice Trip?",
+          "children": [
+            {
+              "title": "Lesson 19 Li Ming Comes Home"
+            },
+            {
+              "title": "Lesson 20 Jenny Goes Home"
+            },
+            {
+              "title": "Lesson 21 Look at the Photos！"
+            },
+            {
+              "title": "Lesson 22 Gifts for Everyone"
+            },
+            {
+              "title": "Lesson 23 An Email form Li Ming"
+            },
+            {
+              "title": "Lesson 24 A Gift for Little Zeke"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit1 Li Ming Goes to Canada",
+          "children": [
+            {
+              "title": "Lesson1 At the Airport"
+            },
+            {
+              "title": "Lesson2 Jenny's House"
+            },
+            {
+              "title": "Lesson3 Making Breakfast"
+            },
+            {
+              "title": "Lesson4 Making Dinner"
+            },
+            {
+              "title": "Lesson5 In the Living Room"
+            },
+            {
+              "title": "Lesson6 Baby Becky at Home"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit2 School in Canada",
+          "children": [
+            {
+              "title": "Lesson7 On the School Bus"
+            },
+            {
+              "title": "Lesson8 Li Ming Meets Jenny's Class"
+            },
+            {
+              "title": "Lesson9 Mr. Wood Teaches a Science Lesson"
+            },
+            {
+              "title": "Lesson10 How Many Are There?"
+            },
+            {
+              "title": "Lesson11 Always Do Your Homework!"
+            },
+            {
+              "title": "Lesson12 Be Safe on the Way"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit3 Winter in Canada",
+          "children": [
+            {
+              "title": "Lesson13 Seasons"
+            },
+            {
+              "title": "Lesson14 Snow! It's Winter!"
+            },
+            {
+              "title": "Lesson15 Winter Fun"
+            },
+            {
+              "title": "Lesson16 A Skating Lesson"
+            },
+            {
+              "title": "Lesson17 I Like All Seasons!"
+            },
+            {
+              "title": "Lesson18 The Snowman"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit4 Christmas",
+          "children": [
+            {
+              "title": "Lesson19 Christmas Is Coming!"
+            },
+            {
+              "title": "Lesson20 Christmas Tree"
+            },
+            {
+              "title": "Lesson21 Christmas Cards"
+            },
+            {
+              "title": "Lesson22 Christmas Gifts"
+            },
+            {
+              "title": "Lesson23 It's Christmas Morning!"
+            },
+            {
+              "title": "Lesson24 Maddy's Christmas"
+            },
+            {
+              "title": "Review: Again, please!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Sports",
+          "children": [
+            {
+              "title": "Lesson 1 Ping-pong and Basketball"
+            },
+            {
+              "title": "Lesson 2 At the Sports Shop"
+            },
+            {
+              "title": "Lesson 3 Let's Play!"
+            },
+            {
+              "title": "Lesson 4 Did You Have Fun?"
+            },
+            {
+              "title": "Lesson 5 A Basketball Game"
+            },
+            {
+              "title": "Lesson 6 A Famous Football Player"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit2 Good Health to You!",
+          "children": [
+            {
+              "title": "Lesson 7 Always Have Breakfast!"
+            },
+            {
+              "title": "Lesson 8 Always Brush Your Teeth!"
+            },
+            {
+              "title": "Lesson 9 Eat More Vegetables and Fruit!"
+            },
+            {
+              "title": "Lesson 10 Exercise"
+            },
+            {
+              "title": "Lesson 11 Work Hard!"
+            },
+            {
+              "title": "Lesson 12 Helen Keller"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit3 What Will You Do This Summer?",
+          "children": [
+            {
+              "title": "Lesson 13 Summer Is Coming!"
+            },
+            {
+              "title": "Lesson 14 Tomorrow We Will Play"
+            },
+            {
+              "title": "Lesson 15 Jenny's Summer Holiday"
+            },
+            {
+              "title": "Lesson 16 Li Ming's Summer Holiday"
+            },
+            {
+              "title": "Lesson 17 Danny's Summer Holiday"
+            },
+            {
+              "title": "Lesson 18 Three Kites in the Sky"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        },
+        {
+          "title": "Unit4 Li Ming Comes Home",
+          "children": [
+            {
+              "title": "Lesson 19 Buying Gifts"
+            },
+            {
+              "title": "Lesson 20 Looking at Photos"
+            },
+            {
+              "title": "Lesson 21 A Party for Li Ming"
+            },
+            {
+              "title": "Lesson 22 Surprise!"
+            },
+            {
+              "title": "Lesson 23 Good-bye!"
+            },
+            {
+              "title": "Lesson 24 Danny's Surprise Cake"
+            },
+            {
+              "title": "Review:Again,please!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
