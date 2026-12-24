@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "粤人版（2012）",
+  "name": "小学英语·粤人版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello!"
+        },
+        {
+          "title": "Unit 2 My classroom"
+        },
+        {
+          "title": "Unit 3 Animals"
+        },
+        {
+          "title": "Unit 4 My family"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Happy birthday!"
+        },
+        {
+          "title": "Unit 6 Let's sing!"
+        },
+        {
+          "title": "Unit 7 Food and drink"
+        },
+        {
+          "title": "Unit 8 Sport"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Big or Small"
+        },
+        {
+          "title": "Unit 2 Colors"
+        },
+        {
+          "title": "Unit 3 My Room"
+        },
+        {
+          "title": "Unit 4 Fruit"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Clothes"
+        },
+        {
+          "title": "Unit 6 Outdoor Fun"
+        },
+        {
+          "title": "Unit 7 Time"
+        },
+        {
+          "title": "Unit 8 Counting"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 School Subjects"
+        },
+        {
+          "title": "Unit 2 School Activities"
+        },
+        {
+          "title": "Unit 3 My Week"
+        },
+        {
+          "title": "Unit 4 My Day"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 My Body"
+        },
+        {
+          "title": "Unit 6 Toys"
+        },
+        {
+          "title": "Unit 7 Working or Playing?"
+        },
+        {
+          "title": "Unit8 Helping at Home"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My School"
+        },
+        {
+          "title": "Unit 2 Our New Home"
+        },
+        {
+          "title": "Unit 3 Bank or Beach?"
+        },
+        {
+          "title": "Unit 4 Free Time"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Our Clothes"
+        },
+        {
+          "title": "Unit 6 Jobs"
+        },
+        {
+          "title": "Unit 7 Hobbies"
+        },
+        {
+          "title": "Unit 8 Weekend Fun"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Seasons and Weather"
+        },
+        {
+          "title": "Unit 2 Months"
+        },
+        {
+          "title": "Unit 3 Dates"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 School Things"
+        },
+        {
+          "title": "Unit 5 School Lunch"
+        },
+        {
+          "title": "Unit 6 Shopping for a School Party"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Making Plans"
+        },
+        {
+          "title": "Unit 2 Vacation Plans"
+        },
+        {
+          "title": "Unit 3 On Vacation"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Going Outing"
+        },
+        {
+          "title": "Unit 5 My Favorite Activities"
+        },
+        {
+          "title": "Unit 6 Good Habits"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Feeling Sick"
+        },
+        {
+          "title": "Unit 2 Looking for a Hospital"
+        },
+        {
+          "title": "Unit 3 Staying Healthy"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Keeping Clean"
+        },
+        {
+          "title": "Unit 5 A Circus in the Park"
+        },
+        {
+          "title": "Unit 6 Planting Trees"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 A Parade Day"
+        },
+        {
+          "title": "Unit 2 A Magic Day"
+        },
+        {
+          "title": "Unit 3 A Lucky Day"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Feeling Excited"
+        },
+        {
+          "title": "Unit 5 Being Helpful"
+        },
+        {
+          "title": "Unit 6 Feeling fun"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    }
+  ]
+}
