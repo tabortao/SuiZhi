@@ -1,0 +1,741 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "牛津上海版（试用本）（2007）",
+  "name": "小学英语·牛津上海版（试用本）（2007）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know you",
+          "children": [
+            {
+              "title": "Unit 1 Greetings"
+            },
+            {
+              "title": "Unit 2 My classmates"
+            },
+            {
+              "title": "Unit 3 My face"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Me, my family and friends",
+          "children": [
+            {
+              "title": "Unit 1 My abilities"
+            },
+            {
+              "title": "Unit 2 My family"
+            },
+            {
+              "title": "Unit 3 My friends"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Places and activities",
+          "children": [
+            {
+              "title": "Unit 1 In the classroom"
+            },
+            {
+              "title": "Unit 2 In the fruit shop"
+            },
+            {
+              "title": "Unit 3 In the restaurant"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 The natural world",
+          "children": [
+            {
+              "title": "Unit 1 On the farm"
+            },
+            {
+              "title": "Unit 2 In the zoo"
+            },
+            {
+              "title": "Unit 3 In the park"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 Me"
+        },
+        {
+          "title": "Project 2 My family and my friend"
+        },
+        {
+          "title": "Project 3 Food"
+        },
+        {
+          "title": "Project 4 Animals I like"
+        }
+      ]
+    },
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "Module 1 Using my five senses",
+          "children": [
+            {
+              "title": "Unit 1 Look and see"
+            },
+            {
+              "title": "Unit 2 Listen and hear"
+            },
+            {
+              "title": "Unit 3 Taste and smell"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My favourite things",
+          "children": [
+            {
+              "title": "Unit 1 Toys I like"
+            },
+            {
+              "title": "Unit 2 Food I like"
+            },
+            {
+              "title": "Unit 3 Drinks I like"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Things around us",
+          "children": [
+            {
+              "title": "Unit 1 Seasons"
+            },
+            {
+              "title": "Unit 2 Weather"
+            },
+            {
+              "title": "Unit 3 Clothes"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Things we do",
+          "children": [
+            {
+              "title": "Unit 1 Activities"
+            },
+            {
+              "title": "Unit 2 New Year's Day"
+            },
+            {
+              "title": "Unit 3 Story time"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 In the park"
+        },
+        {
+          "title": "Project 2 Things I like"
+        },
+        {
+          "title": "Project 3 Weather and seasons"
+        },
+        {
+          "title": "Project 4 On New Year's Day"
+        }
+      ]
+    },
+    {
+      "title": "二年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know you",
+          "children": [
+            {
+              "title": "Unit 1 Hello"
+            },
+            {
+              "title": "Unit 2 I'm Danny"
+            },
+            {
+              "title": "Unit 3 A new classmate"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Me, my family and friends",
+          "children": [
+            {
+              "title": "Unit 1 I can swim"
+            },
+            {
+              "title": "Unit 2 That's my family"
+            },
+            {
+              "title": "Unit 3 My hair is short"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Places and activities",
+          "children": [
+            {
+              "title": "Unit 1 In the children's garden"
+            },
+            {
+              "title": "Unit 2 In my room"
+            },
+            {
+              "title": "Unit 3 In the kitchen"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 The natural world",
+          "children": [
+            {
+              "title": "Unit 1 In the sky"
+            },
+            {
+              "title": "Unit 2 In the forest"
+            },
+            {
+              "title": "Unit 3 In the street"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 Getting to know you"
+        },
+        {
+          "title": "Project 2 About my friend"
+        },
+        {
+          "title": "Project 3 Things I can see"
+        },
+        {
+          "title": "Project 4 The animal I like"
+        }
+      ]
+    },
+    {
+      "title": "二年级下册",
+      "children": [
+        {
+          "title": "Module 1 Using my five senses",
+          "children": [
+            {
+              "title": "Unit 1 What can you see?"
+            },
+            {
+              "title": "Unit 2 Touch and feel"
+            },
+            {
+              "title": "Unit 3 What can you hear?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My favourite things",
+          "children": [
+            {
+              "title": "Unit 1 Things I like doing"
+            },
+            {
+              "title": "Unit 2 My favourite food"
+            },
+            {
+              "title": "Unit 3 Animals I like"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Things around us",
+          "children": [
+            {
+              "title": "Unit 1 The four seasons"
+            },
+            {
+              "title": "Unit 2 Rules"
+            },
+            {
+              "title": "Unit 3 My clothes"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 More things to learn",
+          "children": [
+            {
+              "title": "Unit 1 Activities"
+            },
+            {
+              "title": "Unit 2 Mother's Day"
+            },
+            {
+              "title": "Unit 3 Story time"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 What can you hear?"
+        },
+        {
+          "title": "Project 2 Things I like"
+        },
+        {
+          "title": "Project 3 Seasons"
+        },
+        {
+          "title": "Project 4 Mother's Day"
+        }
+      ]
+    },
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know you",
+          "children": [
+            {
+              "title": "Unit 1 How are you?"
+            },
+            {
+              "title": "Unit 2 What's your name?"
+            },
+            {
+              "title": "Unit 3 How old are you?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Me, my family and friends",
+          "children": [
+            {
+              "title": "Unit 1 My friends"
+            },
+            {
+              "title": "Unit 2 My family"
+            },
+            {
+              "title": "Unit 3 About me"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Places and activities",
+          "children": [
+            {
+              "title": "Unit 1 My school"
+            },
+            {
+              "title": "Unit 2 Shopping"
+            },
+            {
+              "title": "Unit 3 In the park"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 The natural world",
+          "children": [
+            {
+              "title": "Unit 1 Insects"
+            },
+            {
+              "title": "Unit 2 On the farm"
+            },
+            {
+              "title": "Unit 3 Plants"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 About me"
+        },
+        {
+          "title": "Project 2 About my family"
+        },
+        {
+          "title": "Project 3 My school"
+        },
+        {
+          "title": "Project 4 Insects"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Module 1 Using my five senses",
+          "children": [
+            {
+              "title": "Unit 1 Seeing and hearing"
+            },
+            {
+              "title": "Unit 2 Touching and feeling"
+            },
+            {
+              "title": "Unit 3 Tasting and smelling"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My favourite things",
+          "children": [
+            {
+              "title": "Unit 1 Animals"
+            },
+            {
+              "title": "Unit 2 Toys"
+            },
+            {
+              "title": "Unit 3 Clothes"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Things around us",
+          "children": [
+            {
+              "title": "Unit 1 Shapes"
+            },
+            {
+              "title": "Unit 2 Colours"
+            },
+            {
+              "title": "Unit 3 Seasons"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 More things to learn",
+          "children": [
+            {
+              "title": "Unit 1 My body"
+            },
+            {
+              "title": "Unit 2 Children's Day"
+            },
+            {
+              "title": "Unit 3 Story time"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 My five senses"
+        },
+        {
+          "title": "Project 2 My favourite things"
+        },
+        {
+          "title": "Project 3 The four seasons"
+        },
+        {
+          "title": "Project 4 My Children's Day"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know you",
+          "children": [
+            {
+              "title": "Unit 1 Meeting new people"
+            },
+            {
+              "title": "Unit 2 Abilities"
+            },
+            {
+              "title": "Unit 3 How do you feel?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Me, my family and friends",
+          "children": [
+            {
+              "title": "Unit 1 Jill's family"
+            },
+            {
+              "title": "Unit 2 Jobs"
+            },
+            {
+              "title": "Unit 3 I have a friend"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Places and activities",
+          "children": [
+            {
+              "title": "Unit 1 In our school"
+            },
+            {
+              "title": "Unit 2 Around my home"
+            },
+            {
+              "title": "Unit 3 In the shop"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 The natural world",
+          "children": [
+            {
+              "title": "Unit 1 A visit to a farm"
+            },
+            {
+              "title": "Unit 2 At Century Park"
+            },
+            {
+              "title": "Unit 3 Weather"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 My new friends"
+        },
+        {
+          "title": "Project 2 My family"
+        },
+        {
+          "title": "Project 3 My everyday life"
+        },
+        {
+          "title": "Project 4 The natural world"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Module 1 Using my five senses",
+          "children": [
+            {
+              "title": "Unit 1 What can you smell and taste?"
+            },
+            {
+              "title": "Unit 2 How does it feel?"
+            },
+            {
+              "title": "Unit 3 Look at the shadow！"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My favourite things",
+          "children": [
+            {
+              "title": "Unit 1 Sports"
+            },
+            {
+              "title": "Unit 2 Cute animals"
+            },
+            {
+              "title": "Unit 3 Home life"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Things around us",
+          "children": [
+            {
+              "title": "Unit 1 Sounds"
+            },
+            {
+              "title": "Unit 2 Time"
+            },
+            {
+              "title": "Unit 3 Days of the week"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 More things to learn",
+          "children": [
+            {
+              "title": "Unit 1 A Music class"
+            },
+            {
+              "title": "Unit 2 Festivals in China"
+            },
+            {
+              "title": "Unit 3 Story time"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 An outing"
+        },
+        {
+          "title": "Project 2 Sports clubs"
+        },
+        {
+          "title": "Project 3 My home life"
+        },
+        {
+          "title": "Project 4 Festivals in China"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know each other",
+          "children": [
+            {
+              "title": "Unit 1 My birthday"
+            },
+            {
+              "title": "Unit 2 My way to school"
+            },
+            {
+              "title": "Unit 3 My future"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Me, my family and friends",
+          "children": [
+            {
+              "title": "Unit 1 Grandparents"
+            },
+            {
+              "title": "Unit 2 Friends"
+            },
+            {
+              "title": "Unit 3 Moving home"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Places and activities",
+          "children": [
+            {
+              "title": "Unit 1 Around the city"
+            },
+            {
+              "title": "Unit 2 Buying new clothes"
+            },
+            {
+              "title": "Unit 3 Seeing the doctor"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 The natural world",
+          "children": [
+            {
+              "title": "Unit 1 Water"
+            },
+            {
+              "title": "Unit 2 Wind"
+            },
+            {
+              "title": "Unit 3 Fire"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 A birthday party"
+        },
+        {
+          "title": "Project 2 My new home"
+        },
+        {
+          "title": "Project 3 How do I get there?"
+        },
+        {
+          "title": "Project 4 Visiting a fire station"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Module 1 Using my five senses",
+          "children": [
+            {
+              "title": "Unit 1 What a mess!"
+            },
+            {
+              "title": "Unit 2 Watch it grow!"
+            },
+            {
+              "title": "Unit 3 How noisy!"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My favourite things",
+          "children": [
+            {
+              "title": "Unit 1 Food and drinks"
+            },
+            {
+              "title": "Unit 2 Films"
+            },
+            {
+              "title": "Unit 3 School subjects"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Things around us",
+          "children": [
+            {
+              "title": "Unit 1 Signs"
+            },
+            {
+              "title": "Unit 2 Weather"
+            },
+            {
+              "title": "Unit 3 Changes"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 More things to learn",
+          "children": [
+            {
+              "title": "Unit 1 Museums"
+            },
+            {
+              "title": "Unit 2 Western holidays"
+            },
+            {
+              "title": "Unit 3 Story time"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 A science project"
+        },
+        {
+          "title": "Project 2 A group talent show"
+        },
+        {
+          "title": "Project 3 Our school"
+        },
+        {
+          "title": "Project 4 Visiting a museum"
+        }
+      ]
+    }
+  ]
+}
