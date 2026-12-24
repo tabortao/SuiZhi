@@ -1,0 +1,1037 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "冀教版",
+  "name": "初中英语·冀教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 New school, new beginning!",
+          "children": [
+            {
+              "title": "Lesson 1 Hello!"
+            },
+            {
+              "title": "Lesson 2 Let me show you around!"
+            },
+            {
+              "title": "Lesson 3 Look at the photo!"
+            },
+            {
+              "title": "Lesson 4 My school days"
+            },
+            {
+              "title": "Lesson 5 I like my school!"
+            },
+            {
+              "title": "Two great teachers"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Learning English is fun!",
+          "children": [
+            {
+              "title": "Lesson 1 How do you like English?"
+            },
+            {
+              "title": "Lesson 2 Amazing English"
+            },
+            {
+              "title": "Lesson 3 Food words are interesting!"
+            },
+            {
+              "title": "Lesson 4 Colours and feelings"
+            },
+            {
+              "title": "Lesson 5 Tips for learning English"
+            },
+            {
+              "title": "British or American English?"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 All about me",
+          "children": [
+            {
+              "title": "Lesson 1 Me and my body"
+            },
+            {
+              "title": "Lesson 2 How do you feel?"
+            },
+            {
+              "title": "Lesson 3 We all look different!"
+            },
+            {
+              "title": "Lesson 4 What do you like to do?"
+            },
+            {
+              "title": "Lesson 5 About-me card"
+            },
+            {
+              "title": "An interview"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My family",
+          "children": [
+            {
+              "title": "Lesson 1 My family photo"
+            },
+            {
+              "title": "Lesson 2 A family picnic"
+            },
+            {
+              "title": "Lesson 3 Grandma's birthday party"
+            },
+            {
+              "title": "Lesson 4 A birthday card"
+            },
+            {
+              "title": "Lesson 5 I love my family!"
+            },
+            {
+              "title": "Chinese and English names"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Animal friends",
+          "children": [
+            {
+              "title": "Lesson 1 I'd like to have a pet!"
+            },
+            {
+              "title": "Lesson 2 The rhino and the egret"
+            },
+            {
+              "title": "Lesson 3 At the zoo"
+            },
+            {
+              "title": "Lesson 4 My favourite animal"
+            },
+            {
+              "title": "Lesson 5 Save the tigers!"
+            },
+            {
+              "title": "Interesting animals"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Let's go!",
+          "children": [
+            {
+              "title": "Lesson 1 On the way to the bookstore"
+            },
+            {
+              "title": "Lesson 2 At the museum"
+            },
+            {
+              "title": "Lesson 3 Our shopping list"
+            },
+            {
+              "title": "Lesson 4 What would you like?"
+            },
+            {
+              "title": "Lesson 5 My favourite place"
+            },
+            {
+              "title": "Museums around the world"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Days and months",
+          "children": [
+            {
+              "title": "Lesson 1 Talking with Zack"
+            },
+            {
+              "title": "Lesson 2 Winter in Harbin"
+            },
+            {
+              "title": "Lesson 3 Special days"
+            },
+            {
+              "title": "Lesson 4 Happy holidays!"
+            },
+            {
+              "title": "Lesson 5 The colourful seasons"
+            },
+            {
+              "title": "We have many holidays!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Knowing the world",
+          "children": [
+            {
+              "title": "Lesson 1 Where are you from?"
+            },
+            {
+              "title": "Lesson 2 My home country"
+            },
+            {
+              "title": "Lesson 3 Different landscapes"
+            },
+            {
+              "title": "Lesson 4 Same time, different weather"
+            },
+            {
+              "title": "Lesson 5 A profile of Thailand"
+            },
+            {
+              "title": "The earth—our only home"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 A trip to the Silk Road",
+          "children": [
+            {
+              "title": "Lesson 1 A trip to China"
+            },
+            {
+              "title": "Lesson 2 Our trip plan"
+            },
+            {
+              "title": "Lesson 3 A visit to Xi'an"
+            },
+            {
+              "title": "Lesson 4 Other stops along the Silk Road"
+            },
+            {
+              "title": "Lesson 5 A trip plan"
+            },
+            {
+              "title": "Marco Polo and the Silk Road"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 School life",
+          "children": [
+            {
+              "title": "Lesson 1 How is school going?"
+            },
+            {
+              "title": "Lesson 2 A report about Sports Day"
+            },
+            {
+              "title": "Lesson 3 Making a difference"
+            },
+            {
+              "title": "Lesson 4 Running for monitor"
+            },
+            {
+              "title": "Lesson 5 A thank-you letter"
+            },
+            {
+              "title": "Different countries, similar school life"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 After-school activities",
+          "children": [
+            {
+              "title": "Lesson 1 Let's play chess!"
+            },
+            {
+              "title": "Lesson 2 A visit to a farm"
+            },
+            {
+              "title": "Lesson 3 Colourful activities"
+            },
+            {
+              "title": "Lesson 4 Join us!"
+            },
+            {
+              "title": "Lesson 5 A plan for mountain climbing"
+            },
+            {
+              "title": "The little prince"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My friends",
+          "children": [
+            {
+              "title": "Lesson 1 What is a friend?"
+            },
+            {
+              "title": "Lesson 2 A story of friendship"
+            },
+            {
+              "title": "Lesson 3 We are with you!"
+            },
+            {
+              "title": "Lesson 4 Giving advice"
+            },
+            {
+              "title": "Lesson 5 Icebreakers"
+            },
+            {
+              "title": "High mountains and flowing water"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Our neighbourhood",
+          "children": [
+            {
+              "title": "Lesson 1 My neighbourhood"
+            },
+            {
+              "title": "Lesson 2 A friendly neighbourhood"
+            },
+            {
+              "title": "Lesson 3 My hometown"
+            },
+            {
+              "title": "Lesson 4 Changes in the neighbourhood"
+            },
+            {
+              "title": "Lesson 5 A good neighbourhood"
+            },
+            {
+              "title": "The six-foot lane"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Being creative",
+          "children": [
+            {
+              "title": "Lesson 1 Let's DIY!"
+            },
+            {
+              "title": "Lesson 2 Paper cutting"
+            },
+            {
+              "title": "Lesson 3 What is in the box?"
+            },
+            {
+              "title": "Lesson 4 Chinese kites"
+            },
+            {
+              "title": "Lesson 5 How to make a poster"
+            },
+            {
+              "title": "Luban - the legendary master carpenter"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Ways to be healthy",
+          "children": [
+            {
+              "title": "Lesson 1 You are what you eat!"
+            },
+            {
+              "title": "Lesson 2 Exercising more"
+            },
+            {
+              "title": "Lesson 3 Good sleep for good health"
+            },
+            {
+              "title": "Lesson 4 Tim's healthy lifestyle"
+            },
+            {
+              "title": "Lesson 5 A lifestyle survey"
+            },
+            {
+              "title": "Tai chi"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 I love nature!",
+          "children": [
+            {
+              "title": "Lesson 1 Why are plants important?"
+            },
+            {
+              "title": "Lesson 2 Gardening with Mary"
+            },
+            {
+              "title": "Lesson 3 The elephants' journey home"
+            },
+            {
+              "title": "Lesson 4 It's time to protect them!"
+            },
+            {
+              "title": "Lesson 5 A national park"
+            },
+            {
+              "title": "Time on the earth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Me and my class",
+          "children": [
+            {
+              "title": "Lesson 1 New friends, new subjects"
+            },
+            {
+              "title": "Lesson 2 What will I be?"
+            },
+            {
+              "title": "Lesson 3 Best friends"
+            },
+            {
+              "title": "Lesson 4 My first week"
+            },
+            {
+              "title": "Lesson 5 Rich or poor? It doesn't matter!"
+            },
+            {
+              "title": "Many faces, one picture"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Festivals and holidays",
+          "children": [
+            {
+              "title": "Lesson 1 Chinese festivals and holidays"
+            },
+            {
+              "title": "Lesson 2 Festivals in autumn"
+            },
+            {
+              "title": "Lesson 3 The Spring Festival"
+            },
+            {
+              "title": "Lesson 4 The Dragon Boat Festival"
+            },
+            {
+              "title": "Lesson 5 Special New Year celebrations"
+            },
+            {
+              "title": "Special festivals around the world"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Better you, better me!",
+          "children": [
+            {
+              "title": "Lesson 1 What makes you unique?"
+            },
+            {
+              "title": "Lesson 2 Practice makes perfect!"
+            },
+            {
+              "title": "Lesson 3 Believe in yourself!"
+            },
+            {
+              "title": "Lesson 4 Be happy with yourself!"
+            },
+            {
+              "title": "Lesson 5 I made it!"
+            },
+            {
+              "title": "Time is life — the story of Lu Xun"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Being a good learner",
+          "children": [
+            {
+              "title": "Lesson 1 How to learn physics"
+            },
+            {
+              "title": "Lesson 2 Karen's hair stood up!"
+            },
+            {
+              "title": "Lesson 3 My learning experiences"
+            },
+            {
+              "title": "Lesson 4 My way, the best way"
+            },
+            {
+              "title": "Lesson 5 What type of learner am I?"
+            },
+            {
+              "title": "I love learning Chinese!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Work education",
+          "children": [
+            {
+              "title": "Lesson 1 Learning to cook"
+            },
+            {
+              "title": "Lesson 2 The importance of physical work"
+            },
+            {
+              "title": "Lesson 3 Learning by doing"
+            },
+            {
+              "title": "Lesson 4 I take pride in my work!"
+            },
+            {
+              "title": "Lesson 5 A physical work program"
+            },
+            {
+              "title": "What's work education?"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Natural wonders of the world",
+          "children": [
+            {
+              "title": "Lesson 1 Amazing nature"
+            },
+            {
+              "title": "Lesson 2 A home to wild animals"
+            },
+            {
+              "title": "Lesson 3 Great rivers"
+            },
+            {
+              "title": "Lesson 4 A trip to the Amazon Rainforest"
+            },
+            {
+              "title": "Lesson 5 Landforms of China"
+            },
+            {
+              "title": "Natural wonders"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Let's volunteer!",
+          "children": [
+            {
+              "title": "Lesson 1 I'd like to volunteer!"
+            },
+            {
+              "title": "Lesson 2 Join us!"
+            },
+            {
+              "title": "Lesson 3 Let's go volunteer!"
+            },
+            {
+              "title": "Lesson 4 Li Lin's volunteering story"
+            },
+            {
+              "title": "Lesson 5 You're welcome to help out!"
+            },
+            {
+              "title": "Volunteers make the Games!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Protecting the environment",
+          "children": [
+            {
+              "title": "Lesson 1 Let's clean it up!"
+            },
+            {
+              "title": "Lesson 2 Look at the plastic!"
+            },
+            {
+              "title": "Lesson 3 The green miracle"
+            },
+            {
+              "title": "Lesson 4 Global warming"
+            },
+            {
+              "title": "Lesson 5 It is everyone's duty!"
+            },
+            {
+              "title": "World Environment Day"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Spring is coming!",
+          "children": [
+            {
+              "title": "Lesson 1 Planting trees"
+            },
+            {
+              "title": "Lesson 2 It's getting warmer!"
+            },
+            {
+              "title": "Lesson 3 The Spring City"
+            },
+            {
+              "title": "Lesson 4 Stories about spring"
+            },
+            {
+              "title": "Lesson 5 Jeremy's observation diary"
+            },
+            {
+              "title": "The 24 solar terms"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Safety",
+          "children": [
+            {
+              "title": "Lesson 1 Be careful!"
+            },
+            {
+              "title": "Lesson 2 Safety education"
+            },
+            {
+              "title": "Lesson 3 My helmet saved my life!"
+            },
+            {
+              "title": "Lesson 4 An accident on the street"
+            },
+            {
+              "title": "Lesson 5 Home safety"
+            },
+            {
+              "title": "Being cybersafe"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Amazing sports",
+          "children": [
+            {
+              "title": "Lesson 1 What's your favourite sport?"
+            },
+            {
+              "title": "Lesson 2 National sport"
+            },
+            {
+              "title": "Lesson 3 Dream team"
+            },
+            {
+              "title": "Lesson 4 Never giving up"
+            },
+            {
+              "title": "Lesson 5 Classroom Olympics"
+            },
+            {
+              "title": "The Olympic Games"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Rules make for a better life!",
+          "children": [
+            {
+              "title": "Lesson 1 Signs in public places"
+            },
+            {
+              "title": "Lesson 2 Traffic laws help!"
+            },
+            {
+              "title": "Lesson 3 Spoken and unspoken rules"
+            },
+            {
+              "title": "Lesson 4 Personal boundaries"
+            },
+            {
+              "title": "Lesson 5 Public rules"
+            },
+            {
+              "title": "Funny international laws"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Great inventions",
+          "children": [
+            {
+              "title": "Lesson 1 Inventions are great!"
+            },
+            {
+              "title": "Lesson 2 Ways of travelling"
+            },
+            {
+              "title": "Lesson 3 Computers and the internet"
+            },
+            {
+              "title": "Lesson 4 Thank you, Mr Pasteur!"
+            },
+            {
+              "title": "Lesson 5 Refrigerator timeline"
+            },
+            {
+              "title": "Great inventions of ancient China"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 I love literature!",
+          "children": [
+            {
+              "title": "Lesson 1 Exploring literature"
+            },
+            {
+              "title": "Lesson 2 The woodcutter fable"
+            },
+            {
+              "title": "Lesson 3 The Giant"
+            },
+            {
+              "title": "Lesson 4 Writing a poem"
+            },
+            {
+              "title": "Lesson 5 One thousand dollars"
+            },
+            {
+              "title": "Return the jade intact to Zhao"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 The value of money",
+          "children": [
+            {
+              "title": "Lesson 1 Money in history"
+            },
+            {
+              "title": "Lesson 2 What do you do with money?"
+            },
+            {
+              "title": "Lesson 3 Money talks"
+            },
+            {
+              "title": "Lesson 4 Needs or wants?"
+            },
+            {
+              "title": "Lesson 5 Managing your money"
+            },
+            {
+              "title": "Money: A fair medium of exchange"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Natural disasters",
+          "children": [
+            {
+              "title": "Lesson 1 Disaster safety tips"
+            },
+            {
+              "title": "Lesson 2 Staying safe in an earthquake"
+            },
+            {
+              "title": "Lesson 3 Secondary disasters"
+            },
+            {
+              "title": "Lesson 4 Natural disasters are dangerous!"
+            },
+            {
+              "title": "Lesson 5 Let's do an escape drill!"
+            },
+            {
+              "title": "Measures to prevent floods"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Staying healthy",
+          "children": [
+            {
+              "title": "Lesson 1 How are you feeling?"
+            },
+            {
+              "title": "Lesson 2 A healthy way of eating"
+            },
+            {
+              "title": "Lesson 3 Staying positive"
+            },
+            {
+              "title": "Lesson 4 Be happy, be healthy!"
+            },
+            {
+              "title": "Lesson 5 No smoking, please!"
+            },
+            {
+              "title": "Sharing common health concepts"
+            },
+            {
+              "title": "What is your recovery rate?"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Communication",
+          "children": [
+            {
+              "title": "Lesson 1 Communication matters!"
+            },
+            {
+              "title": "Lesson 2 Making school a better place"
+            },
+            {
+              "title": "Lesson 3 Tips for good communication"
+            },
+            {
+              "title": "Lesson 4 Working in groups"
+            },
+            {
+              "title": "Lesson 5 The best team"
+            },
+            {
+              "title": "The core of communication"
+            },
+            {
+              "title": "It is important to say thank you!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Arts enrich our life",
+          "children": [
+            {
+              "title": "Lesson 1 A talk about art"
+            },
+            {
+              "title": "Lesson 2 The art of calligraphy"
+            },
+            {
+              "title": "Lesson 3 Moving pictures"
+            },
+            {
+              "title": "Lesson 4 Huang Gongwang — a famous painter"
+            },
+            {
+              "title": "Lesson 5 The Fisherman and the Goldfish"
+            },
+            {
+              "title": "Artists around the world"
+            },
+            {
+              "title": "Imagination"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Great people",
+          "children": [
+            {
+              "title": "Lesson 1 Great people in China"
+            },
+            {
+              "title": "Lesson 2 A universe of thought"
+            },
+            {
+              "title": "Lesson 3 Touching the world"
+            },
+            {
+              "title": "Lesson 4 China's most famous \"farmer\""
+            },
+            {
+              "title": "Lesson 5 Heroes in my heart"
+            },
+            {
+              "title": "To China, with love"
+            },
+            {
+              "title": "Heroes of our country"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Culture shapes us!",
+          "children": [
+            {
+              "title": "Lesson 1 A visit to Chinatown"
+            },
+            {
+              "title": "Lesson 2 Popular sayings"
+            },
+            {
+              "title": "Lesson 3 Culture and manners"
+            },
+            {
+              "title": "Lesson 4 Good manners"
+            },
+            {
+              "title": "Lesson 5 Colourful Chinese culture"
+            },
+            {
+              "title": "What is culture?"
+            },
+            {
+              "title": "English manners"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Looking into science",
+          "children": [
+            {
+              "title": "Lesson 1 Let's do an experiment!"
+            },
+            {
+              "title": "Lesson 2 The history of the book"
+            },
+            {
+              "title": "Lesson 3 DNA is fantastic!"
+            },
+            {
+              "title": "Lesson 4 Technology around us"
+            },
+            {
+              "title": "Lesson 5 Keep the candle burning!"
+            },
+            {
+              "title": "Science affects us"
+            },
+            {
+              "title": "About science"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Getting along with others",
+          "children": [
+            {
+              "title": "Lesson 1 Peace at last"
+            },
+            {
+              "title": "Lesson 2 The power of a smile"
+            },
+            {
+              "title": "Lesson 3 Building a good relationship"
+            },
+            {
+              "title": "Lesson 4 What could be wrong?"
+            },
+            {
+              "title": "Lesson 5 Should I speak frankly?"
+            },
+            {
+              "title": "Lian Po and Lin Xiangru"
+            },
+            {
+              "title": "Mirror, mirror-what do I see"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Save the earth!",
+          "children": [
+            {
+              "title": "Lesson 1 Let's sort rubbish!"
+            },
+            {
+              "title": "Lesson 2 Connected to nature"
+            },
+            {
+              "title": "Lesson 3 Why is water important?"
+            },
+            {
+              "title": "Lesson 4 Protect our environment!"
+            },
+            {
+              "title": "Lesson 5 Useful garbage"
+            },
+            {
+              "title": "The unity of man and nature"
+            },
+            {
+              "title": "A fable for tomorrow"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Journey into space",
+          "children": [
+            {
+              "title": "Lesson 1 A lecture from the space station"
+            },
+            {
+              "title": "Lesson 2 China's Sky Eye in space"
+            },
+            {
+              "title": "Lesson 3 The solar system"
+            },
+            {
+              "title": "Lesson 4 Exploring Mars with Zhurong"
+            },
+            {
+              "title": "Lesson 5 Lunar landing program"
+            },
+            {
+              "title": "Wan Hu: the legendary first astronaut"
+            },
+            {
+              "title": "Space crew share memorable moments"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Get ready for the future!",
+          "children": [
+            {
+              "title": "Lesson 1 What do you want to be?"
+            },
+            {
+              "title": "Lesson 2 Career Day at school"
+            },
+            {
+              "title": "Lesson 3 Ms Liu's speech"
+            },
+            {
+              "title": "Lesson 4 Best wishes"
+            },
+            {
+              "title": "Lesson 5 Keep your choices open"
+            },
+            {
+              "title": "The spirit of space exploration"
+            },
+            {
+              "title": "Goodbye and hello"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
