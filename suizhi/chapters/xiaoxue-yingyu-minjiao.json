@@ -1,0 +1,473 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "闽教版",
+  "name": "小学英语·闽教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Meeting Friends",
+          "children": [
+            {
+              "title": "Lesson1 Nice to meet you."
+            },
+            {
+              "title": "Lesson2 What's your name, please?"
+            },
+            {
+              "title": "Lesson3 How are you?"
+            },
+            {
+              "title": "Lesson4 Have a good day!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Fun Numbers",
+          "children": [
+            {
+              "title": "Lesson1 Let's play!"
+            },
+            {
+              "title": "Lesson2 How many ducks?"
+            },
+            {
+              "title": "Lesson3 How old are you?"
+            },
+            {
+              "title": "Lesson4 What's your phone number?"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 3 Colors Around Us",
+          "children": [
+            {
+              "title": "Lesson1 It's green."
+            },
+            {
+              "title": "Lesson2 What color is it?"
+            },
+            {
+              "title": "Lesson3 Show me red, please."
+            },
+            {
+              "title": "Lesson4 They are colorful flowers."
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Loving My Family",
+          "children": [
+            {
+              "title": "Lesson1 This is my father."
+            },
+            {
+              "title": "Lesson2 Who is he?"
+            },
+            {
+              "title": "Lesson3 Who are they?"
+            },
+            {
+              "title": "Lesson4 I love my family."
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        },
+        {
+          "title": "Story Time"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Our Animal Friends",
+          "children": [
+            {
+              "title": "Lesson 1 This is a bear."
+            },
+            {
+              "title": "Lesson 2 These are pandas."
+            },
+            {
+              "title": "Lesson 3 I have an animal friend."
+            },
+            {
+              "title": "Lesson 4 Look! It's a cat."
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My Clothes",
+          "children": [
+            {
+              "title": "Lesson 1 What size do you wear?"
+            },
+            {
+              "title": "Lesson 2 Whose shirt is this?"
+            },
+            {
+              "title": "Lesson 3 Where is my sweater?"
+            },
+            {
+              "title": "Lesson 4 Put on your sports shoes."
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Time",
+          "children": [
+            {
+              "title": "Lesson 1 It's eleven o'clock in Beijing."
+            },
+            {
+              "title": "Lesson 2 What's the time in New York?"
+            },
+            {
+              "title": "Lesson 3 It's five twenty."
+            },
+            {
+              "title": "Lesson 4 It's time to do my homework."
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Healthy Eating",
+          "children": [
+            {
+              "title": "Lesson 1 What do you like for breakfast?"
+            },
+            {
+              "title": "Lesson 2 Do you want some apple juice?"
+            },
+            {
+              "title": "Lesson 3 What's your favorite drink?"
+            },
+            {
+              "title": "Lesson 4 What's for dinner?"
+            }
+          ]
+        },
+        {
+          "title": "Story Time"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Our School",
+          "children": [
+            {
+              "title": "Lesson 1 We can play sports there."
+            },
+            {
+              "title": "Lesson 2 Which class are you in?"
+            },
+            {
+              "title": "Lesson 3 Look at the blackboard."
+            },
+            {
+              "title": "Lesson 4 I love my school."
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Daily Life",
+          "children": [
+            {
+              "title": "Lesson 1 I get up at 7:30 a.m."
+            },
+            {
+              "title": "Lesson 2 She has breakfast at 7:40 a.m."
+            },
+            {
+              "title": "Lesson 3 I can sweep the floor."
+            },
+            {
+              "title": "Lesson 4 I often run on the sports ground."
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 3 Our Hobbies",
+          "children": [
+            {
+              "title": "Lesson 1 What's your hobby?"
+            },
+            {
+              "title": "Lesson 2 We have new hobbies in China."
+            },
+            {
+              "title": "Lesson 3 What do you like doing?"
+            },
+            {
+              "title": "Lesson 4 I have many hobbies."
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Chinese Festivals",
+          "children": [
+            {
+              "title": "Lesson 1 The Spring Festival is coming."
+            },
+            {
+              "title": "Lesson 2 We have a big family dinner together."
+            },
+            {
+              "title": "Lesson 3 We guess lantern riddles."
+            },
+            {
+              "title": "Lesson 4 We have many festivals in China."
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        },
+        {
+          "title": "Story Time"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Weekly Activities",
+          "children": [
+            {
+              "title": "Lesson 1 There are seven days in a week."
+            },
+            {
+              "title": "Lesson 2 I often play football on Monday."
+            },
+            {
+              "title": "Lesson 3 Friday is our cleaning day."
+            },
+            {
+              "title": "Lesson 4 What do you want to do on Saturday?"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My Favorite Subject",
+          "children": [
+            {
+              "title": "Lesson 1 What classes do we have on Monday?"
+            },
+            {
+              "title": "Lesson 2 My favorite subject is music."
+            },
+            {
+              "title": "Lesson 3 Our school life is interesting."
+            },
+            {
+              "title": "Lesson 4 IT class is very useful."
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Our Feelings",
+          "children": [
+            {
+              "title": "Lesson 1 I'm tired but excited."
+            },
+            {
+              "title": "Lesson 2 You can do better next time."
+            },
+            {
+              "title": "Lesson 3 You have many ways to be happy."
+            },
+            {
+              "title": "Lesson 4 I'm not a poor duckling."
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Getting Around",
+          "children": [
+            {
+              "title": "Lesson 1 How do you go to school?"
+            },
+            {
+              "title": "Lesson 2 How does your mother go to work?"
+            },
+            {
+              "title": "Lesson 3 Traveling by train is cheap."
+            },
+            {
+              "title": "Lesson 4 I'll fly to London."
+            }
+          ]
+        },
+        {
+          "title": "Story Time"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Weather in Different Seasons",
+          "children": [
+            {
+              "title": "Lesson 1 There are four seasons in a year."
+            },
+            {
+              "title": "Lesson 2 How is the weather in Moscow?"
+            },
+            {
+              "title": "Lesson 3 Seasons are colorful."
+            },
+            {
+              "title": "Lesson 4 The weather in London changes a lot."
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Months of the Year",
+          "children": [
+            {
+              "title": "Lesson 1 I'm going to Mount Wuyi in October."
+            },
+            {
+              "title": "Lesson 2 What's your favorite month?"
+            },
+            {
+              "title": "Lesson 3 We fly to warm places for our winter."
+            },
+            {
+              "title": "Lesson 4 New Year's Day is in January."
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Plans and Dates",
+          "children": [
+            {
+              "title": "Lesson 1 What's the date today?"
+            },
+            {
+              "title": "Lesson 2 Tomorrow is Mother's Day."
+            },
+            {
+              "title": "Lesson 3 Let's help the lost pets."
+            },
+            {
+              "title": "Lesson 4 We'll go to Hangzhou for holiday."
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Our Dream Jobs",
+          "children": [
+            {
+              "title": "Lesson 1 What does he do?"
+            },
+            {
+              "title": "Lesson 2 What do you want to be?"
+            },
+            {
+              "title": "Lesson 3 She works in a school."
+            },
+            {
+              "title": "Lesson 4 I want to be a storyteller."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Wonderful Sports Events",
+          "children": [
+            {
+              "title": "Lesson 1 Will you join the football team?"
+            },
+            {
+              "title": "Lesson 2 What do you know about the Olympic Games?"
+            },
+            {
+              "title": "Lesson 3 China hosted the 24th Winter Olympic Games."
+            },
+            {
+              "title": "Lesson 4 National Fitness Day is on August 8."
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Healthy Life",
+          "children": [
+            {
+              "title": "Lesson 1 I have rice, fish and vegetables for lunch."
+            },
+            {
+              "title": "Lesson 2 What's the matter with you?"
+            },
+            {
+              "title": "Lesson 3 Doing exercise is good for our health."
+            },
+            {
+              "title": "Lesson 4 How can we keep healthy?"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Good Manners",
+          "children": [
+            {
+              "title": "Lesson 1 Make yourself at home."
+            },
+            {
+              "title": "Lesson 2 We should have good manners at school."
+            },
+            {
+              "title": "Lesson 3 We have good manners in public."
+            },
+            {
+              "title": "Lesson 4 Let's enjoy food with good table manners!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Great People",
+          "children": [
+            {
+              "title": "Lesson 1 Let's talk about the great people of China."
+            },
+            {
+              "title": "Lesson 2 Let's read a book about great people."
+            },
+            {
+              "title": "Lesson 3 Let's learn about some great women."
+            },
+            {
+              "title": "Lesson 4 Everyone can be great."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
