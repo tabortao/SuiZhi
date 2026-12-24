@@ -1,0 +1,384 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "辽师大版（三起）（2012）",
+  "name": "小学英语·辽师大版（三起）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello!"
+        },
+        {
+          "title": "Unit 2 Good morning!"
+        },
+        {
+          "title": "Unit 3 How are you?"
+        },
+        {
+          "title": "Unit 4 I have a new ruler"
+        },
+        {
+          "title": "Unit 5 Let's play a game!"
+        },
+        {
+          "title": "Unit 6 Follow me!"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 7 Look at me!"
+        },
+        {
+          "title": "Unit 8 He's my dad"
+        },
+        {
+          "title": "Unit 9 I'm in Class Two"
+        },
+        {
+          "title": "Unit 10 I'm Number Five"
+        },
+        {
+          "title": "Unit 11 How old are you?"
+        },
+        {
+          "title": "Unit 12 How many books?"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 This is my cat"
+        },
+        {
+          "title": "Unit 2 What's this?"
+        },
+        {
+          "title": "Unit 3 What's in the box?"
+        },
+        {
+          "title": "Unit 4 What do you see?"
+        },
+        {
+          "title": "Unit 5 What color is it?"
+        },
+        {
+          "title": "Unit 6 Do you have a kite?"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 7 What color is your cat?"
+        },
+        {
+          "title": "Unit 8 What color do you like?"
+        },
+        {
+          "title": "Unit 9 I like apples"
+        },
+        {
+          "title": "Unit 10 Do you like grapes?"
+        },
+        {
+          "title": "Unit 11 Can I have some cookies?"
+        },
+        {
+          "title": "Unit 12 Do you want some tea?"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 This is my teacher"
+        },
+        {
+          "title": "Unit 2 Is this your book?"
+        },
+        {
+          "title": "Unit 3 Her pen is red"
+        },
+        {
+          "title": "Unit 4 Whose football is it?"
+        },
+        {
+          "title": "Unit 5 It's my skirt"
+        },
+        {
+          "title": "Unit 6 It's on your head"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 7 Where are my shoes?"
+        },
+        {
+          "title": "Unit 8 Where is Billy?"
+        },
+        {
+          "title": "Unit 9 I'm late"
+        },
+        {
+          "title": "Unit 10 It's time for dinner"
+        },
+        {
+          "title": "Unit 11 It's time to play ping-pong"
+        },
+        {
+          "title": "Unit 12 The football game"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Welcome to our home!"
+        },
+        {
+          "title": "Unit 2 Look at my family photo"
+        },
+        {
+          "title": "Unit 3 He's our PE teacher"
+        },
+        {
+          "title": "Unit 4 I have a new friend"
+        },
+        {
+          "title": "Unit 5 My father is great"
+        },
+        {
+          "title": "Unit 6 They are artists"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 7 What are they?"
+        },
+        {
+          "title": "Unit 8 They are sweet potatoes"
+        },
+        {
+          "title": "Unit 9 I can fly"
+        },
+        {
+          "title": "Unit 10 Can you sing and dance?"
+        },
+        {
+          "title": "Unit 11 He can play the guitar"
+        },
+        {
+          "title": "Unit 12 Good habits"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Do you like computer class?"
+        },
+        {
+          "title": "Unit 2 What subject do you like?"
+        },
+        {
+          "title": "Unit 3 What day is today?"
+        },
+        {
+          "title": "Unit 4 What's your favorite day?"
+        },
+        {
+          "title": "Unit 5 Pass me a hamburger,please"
+        },
+        {
+          "title": "Unit 6 Can I have some chicken?"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 7 What would you like?"
+        },
+        {
+          "title": "Unit 8 Would you like some tea?"
+        },
+        {
+          "title": "Unit 9 What's the weather like today?"
+        },
+        {
+          "title": "Unit 10 Is it sunny today?"
+        },
+        {
+          "title": "Unit 11 Put on your sweater"
+        },
+        {
+          "title": "Unit 12 I like spring"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My new school"
+        },
+        {
+          "title": "Unit 2 Visiting a school"
+        },
+        {
+          "title": "Unit 3 My community"
+        },
+        {
+          "title": "Unit 4 In the fields"
+        },
+        {
+          "title": "Unit 5 My day"
+        },
+        {
+          "title": "Unit 6 On duty"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 7 After school"
+        },
+        {
+          "title": "Unit 8 On weekends"
+        },
+        {
+          "title": "Unit 9 A busy family"
+        },
+        {
+          "title": "Unit 10 Cleaning my room"
+        },
+        {
+          "title": "Unit 11 Calling home"
+        },
+        {
+          "title": "Unit 12 Having fun"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Whose umbrella is it?"
+        },
+        {
+          "title": "Unit 2 They are Li Ming's"
+        },
+        {
+          "title": "Unit 3 She is my e-pal"
+        },
+        {
+          "title": "Unit 4 Judy's brother has a special hobby"
+        },
+        {
+          "title": "Unit 5 My mother is busy"
+        },
+        {
+          "title": "Unit 6 She likes singing"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 7 What are you going to do?"
+        },
+        {
+          "title": "Unit 8 My mom is going to plant vegetables"
+        },
+        {
+          "title": "Unit 9 How can I get to the art museum?"
+        },
+        {
+          "title": "Unit 10 Let me check the map online"
+        },
+        {
+          "title": "Unit 11 My birthday is in April"
+        },
+        {
+          "title": "Unit 12 What's your favorite month?"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Back to school"
+        },
+        {
+          "title": "Unit 2 Seeing the doctor"
+        },
+        {
+          "title": "Unit 3 My animal sign"
+        },
+        {
+          "title": "Unit 4 A different weekend"
+        },
+        {
+          "title": "Unit 5 A birthday party"
+        },
+        {
+          "title": "Unit 6 Sports games"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 7 My best friend"
+        },
+        {
+          "title": "Unit 8 Our community"
+        },
+        {
+          "title": "Unit 9 My daily life"
+        },
+        {
+          "title": "Unit 10 A family sports day"
+        },
+        {
+          "title": "Unit 11 The class play"
+        },
+        {
+          "title": "Unit 12 My vacation plan"
+        }
+      ]
+    }
+  ]
+}
