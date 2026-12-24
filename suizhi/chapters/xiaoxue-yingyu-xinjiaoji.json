@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "新交际英语",
+  "name": "小学英语·新交际英语",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello!"
+        },
+        {
+          "title": "Unit 2 Numbers"
+        },
+        {
+          "title": "Unit 3 Family"
+        },
+        {
+          "title": "Unit 4 My classroom"
+        },
+        {
+          "title": "Unit 5 School things"
+        },
+        {
+          "title": "Unit 6 Colours"
+        },
+        {
+          "title": "Wrap up"
+        }
+      ]
+    },
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Pets"
+        },
+        {
+          "title": "Unit 2 Animals"
+        },
+        {
+          "title": "Unit 3 Face"
+        },
+        {
+          "title": "Unit 4 Body"
+        },
+        {
+          "title": "Unit 5 My home"
+        },
+        {
+          "title": "Unit 6 Time"
+        },
+        {
+          "title": "Wrap up"
+        }
+      ]
+    },
+    {
+      "title": "二年级上册",
+      "children": [
+        {
+          "title": "The ABC song"
+        },
+        {
+          "title": "Unit 1 Feelings"
+        },
+        {
+          "title": "Unit 2 Yummy, yummy food!"
+        },
+        {
+          "title": "Unit 3 Weather"
+        },
+        {
+          "title": "Unit 4 Seasons"
+        },
+        {
+          "title": "Unit 5 Clothes"
+        },
+        {
+          "title": "Unit 6 Happy holiday!"
+        },
+        {
+          "title": "Wrap up"
+        }
+      ]
+    },
+    {
+      "title": "二年级下册",
+      "children": [
+        {
+          "title": "The ABC song"
+        },
+        {
+          "title": "Unit 1 Go around"
+        },
+        {
+          "title": "Unit 2 Jobs"
+        },
+        {
+          "title": "Unit 3 On the farm"
+        },
+        {
+          "title": "Unit 4 In class"
+        },
+        {
+          "title": "Unit 5 Fun time"
+        },
+        {
+          "title": "Unit 6 My happy week"
+        },
+        {
+          "title": "Wrap up"
+        }
+      ]
+    }
+  ]
+}
