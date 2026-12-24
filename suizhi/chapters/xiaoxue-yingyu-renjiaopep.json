@@ -1,0 +1,649 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "人教PEP版",
+  "name": "小学英语·人教PEP版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Making friends",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Different families",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Our animal friends",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Plants around us",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 The colourful world",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Useful numbers",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Meeting new people",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My words and actions",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Tools and senses for learning",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Healthy food",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Old things",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Numbers in life",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Helping at home",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My friends",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Places we live in",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Helping in the community",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 The weather and us",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Changing for the seasons",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Revision Let's help!"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Class rules",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Family rules",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Time for school",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Going shopping",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Farms and us",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 From farm to table",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Revision A great weekend plan"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Different friends",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My feelings",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Work and play",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Healthy habits",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Food we eat",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Nature and us",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Revision New Year's party"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Following the rules",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Our community",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Life in different seasons",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My hometown",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Travelling around",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Making a travel plan",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Revision Travelling in China"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Amazing places",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Getting together",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Healthy life",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Managing money well",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Exploring space",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Energy, nature and us",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Revision Learning in museums"
+        }
+      ]
+    }
+  ]
+}
