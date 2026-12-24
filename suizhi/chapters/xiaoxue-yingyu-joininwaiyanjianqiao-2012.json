@@ -1,0 +1,282 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "Join in 外研剑桥英语（2012）",
+  "name": "小学英语·Join in 外研剑桥英语（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Starter unit Let's begin"
+        },
+        {
+          "title": "Unit 1  Hello!"
+        },
+        {
+          "title": "Unit 2  Numbers"
+        },
+        {
+          "title": "Unit 3  Colours"
+        },
+        {
+          "title": "Revision  1"
+        },
+        {
+          "title": "Unit 4 School things"
+        },
+        {
+          "title": "Unit 5  Happy birthday!"
+        },
+        {
+          "title": "Unit 6 My classroom"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Starter Unit Good to see you again"
+        },
+        {
+          "title": "Unit 1  Pets"
+        },
+        {
+          "title": "Unit 2  The days of the week"
+        },
+        {
+          "title": "Unit 3  Clothes"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 4  Feelings"
+        },
+        {
+          "title": "Unit 5 Food"
+        },
+        {
+          "title": "Unit 6  Body"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Starter unit Welcome back"
+        },
+        {
+          "title": "Unit 1  When is your birthday?"
+        },
+        {
+          "title": "Unit 2  In the classroom"
+        },
+        {
+          "title": "Unit 3  Numbers"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 4  School"
+        },
+        {
+          "title": "Unit 5  Free time"
+        },
+        {
+          "title": "Unit 6  Games"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Starter Unit Let’s join in!"
+        },
+        {
+          "title": "Unit 1  Time"
+        },
+        {
+          "title": "Unit 2  Friends"
+        },
+        {
+          "title": "Unit 3 Animals"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 4  My room"
+        },
+        {
+          "title": "Unit 5 School life"
+        },
+        {
+          "title": "Unit 6 Holidays"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Starter unit I'm going higher"
+        },
+        {
+          "title": "Unit 1  My family"
+        },
+        {
+          "title": "Unit 2  Mascots"
+        },
+        {
+          "title": "Unit 3  Time"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 4  What do you collect"
+        },
+        {
+          "title": "Unit 5  A party"
+        },
+        {
+          "title": "Unit 6 Dreams"
+        },
+        {
+          "title": "Revision 2"
+        },
+        {
+          "title": "Supplementary activities"
+        },
+        {
+          "title": "There one-act plays"
+        },
+        {
+          "title": "Word list"
+        },
+        {
+          "title": "Vocabulary"
+        },
+        {
+          "title": "Proper  names"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Starter Unit Join in again!"
+        },
+        {
+          "title": "Unit 1 Phone calls"
+        },
+        {
+          "title": "Unit 2  Life in the Arctic"
+        },
+        {
+          "title": "Unit 3  Television"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 4 In town"
+        },
+        {
+          "title": "Unit 5  On the beach"
+        },
+        {
+          "title": "Unit 6  Adventures"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Starter unit A plan for the new school year"
+        },
+        {
+          "title": "Unit 1  School is great fun！"
+        },
+        {
+          "title": "Unit 2  Big cities"
+        },
+        {
+          "title": "Unit 3  Festivals"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 4  Accidents"
+        },
+        {
+          "title": "Unit 5  Animals in danger"
+        },
+        {
+          "title": "Unit 6  Children of our world"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Starter Unit Join us"
+        },
+        {
+          "title": "Unit 1  My cousins and I"
+        },
+        {
+          "title": "Unit 2  Food and health"
+        },
+        {
+          "title": "Unit 3  Mary's diary"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 4  My heroes"
+        },
+        {
+          "title": "Unit 5  I  love reading"
+        },
+        {
+          "title": "Unit 6  The world of my dreams"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    }
+  ]
+}
