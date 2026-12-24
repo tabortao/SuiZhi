@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "辽师大版（三起）",
+  "name": "小学英语·辽师大版（三起）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 My school"
+        },
+        {
+          "title": "Unit 2 My family"
+        },
+        {
+          "title": "Unit 3 My teachers"
+        },
+        {
+          "title": "Unit 4 My favourite sport"
+        },
+        {
+          "title": "Unit 5 A happy day"
+        },
+        {
+          "title": "Unit 6 Our rules"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 It's a sunny day"
+        },
+        {
+          "title": "Unit 2 Spring is here"
+        },
+        {
+          "title": "Unit 3 This is beautiful"
+        },
+        {
+          "title": "Unit 4 Good habits"
+        },
+        {
+          "title": "Unit 5 I love it"
+        },
+        {
+          "title": "Unit 6 Let me help you"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Back to school"
+        },
+        {
+          "title": "Unit 2 Caring for things around us"
+        },
+        {
+          "title": "Unit 3 Stay fit and healthy"
+        },
+        {
+          "title": "Unit 4 We are a team"
+        },
+        {
+          "title": "Unit 5 Safety first"
+        },
+        {
+          "title": "Unit 6 Be thankful"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My favourite festival"
+        },
+        {
+          "title": "Unit 2 Family time"
+        },
+        {
+          "title": "Unit 3 Healthy diet, healthy life"
+        },
+        {
+          "title": "Unit 4 Everybody works"
+        },
+        {
+          "title": "Unit 5 The sun rises every day"
+        },
+        {
+          "title": "Unit 6 Everybody needs a home"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 It's changing for the better"
+        },
+        {
+          "title": "Unit 2 Don't worry"
+        },
+        {
+          "title": "Unit 3 Thank you for making my day better"
+        },
+        {
+          "title": "Unit 4 You are my hero"
+        },
+        {
+          "title": "Unit 5 Who built the Great Wall of China?"
+        },
+        {
+          "title": "Unit 6 I love my hometown"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Play safely"
+        },
+        {
+          "title": "Unit 2 I know I can"
+        },
+        {
+          "title": "Unit 3 My dream farm"
+        },
+        {
+          "title": "Unit 4 Let's go green"
+        },
+        {
+          "title": "Unit 5 I want to see the world"
+        },
+        {
+          "title": "Unit 6 Festivals around the world"
+        }
+      ]
+    }
+  ]
+}
