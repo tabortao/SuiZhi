@@ -1,0 +1,587 @@
+{
+  "schema": 1,
+  "stage": "高中",
+  "subject": "英语",
+  "curriculum": "沪教版",
+  "name": "高中英语·沪教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Our world",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Places",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Choices",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My space",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 No Limits",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Roads to education",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Progress?",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Achievements",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 The media",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 The things around us",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The way we are",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Traveller's tales",
+          "children": [
+            {
+              "title": "A Reading and interaction"
+            },
+            {
+              "title": "B Grammar and activity"
+            },
+            {
+              "title": "C Listening and speaking"
+            },
+            {
+              "title": "D Writing"
+            },
+            {
+              "title": "E Cultural focus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Feeling good",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Culture focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Making a difference",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Culture focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Paying the price",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Culture focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 The senses",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Culture focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Decisions",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Digital humans",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Creativity",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Inspiration",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Across the globe",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            },
+            {
+              "title": "Exploring literature 1"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Things that matter",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Mind and body",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            },
+            {
+              "title": "Exploring literature 2"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Words",
+          "children": [
+            {
+              "title": "Reading and interaction"
+            },
+            {
+              "title": "Grammar activity"
+            },
+            {
+              "title": "Listening and speaking"
+            },
+            {
+              "title": "Writing"
+            },
+            {
+              "title": "Cultural focus"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
