@@ -1,0 +1,1339 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "仁爱科普版（2012）",
+  "name": "初中英语·仁爱科普版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Making New Friends",
+          "children": [
+            {
+              "title": "1. Welcome to China!",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. Where are you from?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. How old are you?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 1"
+        },
+        {
+          "title": "Unit 2 Looking Different",
+          "children": [
+            {
+              "title": "1. I have a small nose.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. What does  she look like?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. Whose cap is it?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 1—2"
+        },
+        {
+          "title": "Unit 3 Getting Together",
+          "children": [
+            {
+              "title": "1. Does he speak Chinese?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. What does your mother do?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. What would you like to drink?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 3"
+        },
+        {
+          "title": "Unit 4 Having Fun",
+          "children": [
+            {
+              "title": "1. What can I do for you?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. Would you like to cook with us?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. What time is it now?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 3—4"
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 5 Our School Life",
+          "children": [
+            {
+              "title": "1. I usually come to school by subway.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. A few students are running around the playground.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. My school life is very interesting.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 5"
+        },
+        {
+          "title": "Unit 6 Our Local Area",
+          "children": [
+            {
+              "title": "1. There is a study next to my bedroom.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. My home is in an apartment building.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. How can I get to the library?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 5—6"
+        },
+        {
+          "title": "Unit 7 The Birthday Party",
+          "children": [
+            {
+              "title": "1. When is your birthday?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. Can you sing an English song?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. Everyone had a good time.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 7"
+        },
+        {
+          "title": "Unit 8 The Seasons and the Weather",
+          "children": [
+            {
+              "title": "1. What's the weather like in summer?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. The summer holidays are coming.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. Let's celebrate!",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 7—8"
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Playing Sports",
+          "children": [
+            {
+              "title": "1. I'm going to play basketball.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. I'll kick you the ball again.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. The school sports meet is coming.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 1"
+        },
+        {
+          "title": "Unit 2 Keeping Healthy",
+          "children": [
+            {
+              "title": "1. You should brush your teeth twice a day.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. I must ask him to give up smoking.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. Must we exercise to prevent the flu?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 1—2"
+        },
+        {
+          "title": "Unit 3 Our Hobbies",
+          "children": [
+            {
+              "title": "1. What's your hobby?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. What sweet music！",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. What were you doing at this time yesterday?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 3"
+        },
+        {
+          "title": "Unit 4 Our World",
+          "children": [
+            {
+              "title": "1. What's the strongest animal on the farm?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. How can we protect ourselves from the earthquake?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. The Internet makes the world smaller.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 3—4"
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 5 Feeling Excited",
+          "children": [
+            {
+              "title": "1. You look excited.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. I'm feeling better now.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. Many things can affect our feelings.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 5"
+        },
+        {
+          "title": "Unit 6 Enjoying Cycling",
+          "children": [
+            {
+              "title": "1. We're going on a three-day visit to Mount Tai.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. How about exploring Tian’anmen Square?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. Bicycle riding is good exercise.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 5—6"
+        },
+        {
+          "title": "Unit 7 Food Festival",
+          "children": [
+            {
+              "title": "1. We're preparing for a food festival.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. I'm not sure whether I can cook it well.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. I cooked the most successfully.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 7"
+        },
+        {
+          "title": "Unit 8 Our Clothes",
+          "children": [
+            {
+              "title": "1. We will have a class fashion show.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. We can design our own uniforms.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. He said the fashion show was wonderful.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 7—8"
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The Changing World",
+          "children": [
+            {
+              "title": "1. Our country has developed rapidly.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. The population in developing countries is growing faster.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. The world has changed for the better.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 1"
+        },
+        {
+          "title": "Unit 2 Saving the Earth",
+          "children": [
+            {
+              "title": "1. Pollution has caused too many problems.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. All these problems are very serious.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. What can we do at home to protect the environment?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 1—2"
+        },
+        {
+          "title": "Unit 3 English Around the World",
+          "children": [
+            {
+              "title": "1. English is widely spoken throughout the world.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. Some things usually have different meanings in different cultures.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. Could you give us some advice on how to learn English well?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 3"
+        },
+        {
+          "title": "Unit 4 Amazing Science",
+          "children": [
+            {
+              "title": "1. When was it invented?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. I'm excited about the things that will be discovered in the future.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. China is the third nation that sent a person into space.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 3—4"
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Unit 5 China and the World",
+          "children": [
+            {
+              "title": "1. China attracts millions of tourists from all over the world.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. He is really the pride of China.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. Now it is a symbol of England.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Unit 5"
+        },
+        {
+          "title": "Unit 6 Entertainment and Friendship",
+          "children": [
+            {
+              "title": "1. I would rather watch sports shows than those ones.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "2. Who is your favorite character in literature?",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            },
+            {
+              "title": "3. I will remember our friendship forever.",
+              "children": [
+                {
+                  "title": "Section A"
+                },
+                {
+                  "title": "Section B"
+                },
+                {
+                  "title": "Section C"
+                },
+                {
+                  "title": "Section D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Review of Units 5—6"
+        }
+      ]
+    }
+  ]
+}
