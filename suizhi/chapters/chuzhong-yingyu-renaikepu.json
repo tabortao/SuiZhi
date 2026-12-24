@@ -1,0 +1,1866 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "仁爱科普版",
+  "name": "初中英语·仁爱科普版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Let's Be Friends!",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping Up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Meet My Family!",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping Up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Our Colorful School Life",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping Up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Fun in the Sun!",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping Up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Love Mother Nature!",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping Up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Celebrating the Big Days",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping Up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 7 Being a Smart Shopper",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Our Blue Planet",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 From Here to There",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 10 Lending a Helping Hand",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 11 Rules Matter!",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 12 Better Together",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 My Dream Job",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 The World of Art",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Sound Body, Sound Mind",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Changing and Growing",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Amazing Places",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Earth and Beyond",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 7 Be a Better Learner!",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Every Coin Counts!",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 Forces of Nature",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 10 World in the Cloud",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 11 Fantastic Chinese Culture",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 12 The Wonderland of Literature",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The Changing World",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Greener Planet, Better Home",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Great Ideas",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 A World of Words",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Path to a Better World",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 From Nobody to Somebody",
+          "children": [
+            {
+              "title": "Preparing for the Topic",
+              "children": [
+                {
+                  "title": "Listening & Speaking"
+                },
+                {
+                  "title": "Function"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Exploring the Topic",
+              "children": [
+                {
+                  "title": "Thinking Skills"
+                },
+                {
+                  "title": "Reading Strategies"
+                },
+                {
+                  "title": "Theme Reading"
+                },
+                {
+                  "title": "Grammar in use"
+                }
+              ]
+            },
+            {
+              "title": "Developing the Topic",
+              "children": [
+                {
+                  "title": "Oral Communication"
+                },
+                {
+                  "title": "Reading for Writing"
+                }
+              ]
+            },
+            {
+              "title": "Wrapping up the Topic",
+              "children": [
+                {
+                  "title": "Project"
+                },
+                {
+                  "title": "Review"
+                },
+                {
+                  "title": "Self-assessment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
