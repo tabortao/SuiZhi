@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "沪教版",
+  "name": "小学英语·沪教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 How do we feel?"
+        },
+        {
+          "title": "Unit 2 What's interesting about families?"
+        },
+        {
+          "title": "Unit 3  What do we look like?"
+        },
+        {
+          "title": "Unit 4 How do we have fun?"
+        },
+        {
+          "title": "Unit 5 What do we eat?"
+        },
+        {
+          "title": "Unit 6 What do we like about small animals?"
+        },
+        {
+          "title": "Unit 7 What do we know about weather?"
+        },
+        {
+          "title": "Unit 8 Why do we like birthdays?"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 How do we spend our free time?"
+        },
+        {
+          "title": "Unit 2 How do we make friends?"
+        },
+        {
+          "title": "Unit 3 What do we wear?"
+        },
+        {
+          "title": "Unit 4 What sounds can we hear?"
+        },
+        {
+          "title": "Unit 5 Where can we see colours?"
+        },
+        {
+          "title": "Unit 6 What are our homes like?"
+        },
+        {
+          "title": "Unit 7 What do we do at school?"
+        },
+        {
+          "title": "Unit 8 What do you do on Children's Day?"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Where do people live?"
+        },
+        {
+          "title": "Unit 2 Where do animals live?"
+        },
+        {
+          "title": "Unit 3 How do we use numbers?"
+        },
+        {
+          "title": "Unit 4 What do we buy?"
+        },
+        {
+          "title": "Unit 5 How are the seasons different?"
+        },
+        {
+          "title": "Unit 6 What's amazing about plants?"
+        },
+        {
+          "title": "Unit 7 How do we keep safe on the road?"
+        },
+        {
+          "title": "Unit 8 What do our grandparents do?"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 What is your daily schedule?"
+        },
+        {
+          "title": "Unit 2 What do we like about school?"
+        },
+        {
+          "title": "Unit 3 What's great about jobs?"
+        },
+        {
+          "title": "Unit 4 How can we make music?"
+        },
+        {
+          "title": "Unit 5 How do we make art?"
+        },
+        {
+          "title": "Unit 6 How do we measure time?"
+        },
+        {
+          "title": "Unit 7 How do things change?"
+        },
+        {
+          "title": "Unit 8 How do people get along with each other?"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What do we do at the weekend?"
+        },
+        {
+          "title": "Unit 2 How do we stay healthy?"
+        },
+        {
+          "title": "Unit 3 What do you know about different countries?"
+        },
+        {
+          "title": "Unit 4 What's interesting about holidays?"
+        },
+        {
+          "title": "Unit 5 What are living things?"
+        },
+        {
+          "title": "Unit 6 Why should we take care of the Earth?"
+        },
+        {
+          "title": "Unit 7 How do we celebrate festivals?"
+        },
+        {
+          "title": "Unit 8 How does music make us feel?"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Why do people move to new places?"
+        },
+        {
+          "title": "Unit 2 Why do we make art?"
+        },
+        {
+          "title": "Unit 3 How should we protect ourselves?"
+        },
+        {
+          "title": "Unit 4 What makes things move?"
+        },
+        {
+          "title": "Unit 5 How do inventions change our lives?"
+        },
+        {
+          "title": "Unit 6 What is a city?"
+        }
+      ]
+    }
+  ]
+}
