@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "沪教牛津版（深圳用）",
+  "name": "小学英语·沪教牛津版（深圳用）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What is your family like?"
+        },
+        {
+          "title": "Unit 2 How are you today?"
+        },
+        {
+          "title": "Unit 3 What do you take to school?"
+        },
+        {
+          "title": "Unit 4 What can you do?"
+        },
+        {
+          "title": "Unit 5 What is your favourite animal?"
+        },
+        {
+          "title": "Unit 6 What colours can you see?"
+        }
+      ]
+    },
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "Unit 1 What food do you like?"
+        },
+        {
+          "title": "Unit 2 What do we do in the classroom?"
+        },
+        {
+          "title": "Unit 3 How do we play?"
+        },
+        {
+          "title": "Unit 4 Which season do you like?"
+        },
+        {
+          "title": "Unit 5 What do you know about fruit?"
+        },
+        {
+          "title": "Unit 6 How do animals grow?"
+        }
+      ]
+    },
+    {
+      "title": "二年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What can you do with your five senses?"
+        },
+        {
+          "title": "Unit 2 What do you like about your family?"
+        },
+        {
+          "title": "Unit 3 What is your favourite toy?"
+        },
+        {
+          "title": "Unit 4 What is around your home?"
+        },
+        {
+          "title": "Unit 5 What do you like about farms?"
+        },
+        {
+          "title": "Unit 6 How do people celebrate the Mid-Autumn Festival?"
+        }
+      ]
+    },
+    {
+      "title": "二年级下册",
+      "children": [
+        {
+          "title": "Unit 1 What is fun about food?"
+        },
+        {
+          "title": "Unit 2 How can we keep clean?"
+        },
+        {
+          "title": "Unit 3 What do you do in school clubs?"
+        },
+        {
+          "title": "Unit 4 How are people and animals different?"
+        },
+        {
+          "title": "Unit 5 Who is your hero?"
+        },
+        {
+          "title": "Unit 6 Why should we be honest?"
+        }
+      ]
+    }
+  ]
+}
