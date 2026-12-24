@@ -1,0 +1,643 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "牛津上海版（三起）（2012）",
+  "name": "小学英语·牛津上海版（三起）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know you",
+          "children": [
+            {
+              "title": "Unit 1 Hello!"
+            },
+            {
+              "title": "Unit 2 How are you?"
+            },
+            {
+              "title": "Unit 3 Are you Kitty?"
+            },
+            {
+              "title": "Revision 1"
+            },
+            {
+              "title": "Project 1"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My family, my friends and me",
+          "children": [
+            {
+              "title": "Unit 4 My friends"
+            },
+            {
+              "title": "Unit 5 My family"
+            },
+            {
+              "title": "Unit 6 Me"
+            },
+            {
+              "title": "Revision 2"
+            },
+            {
+              "title": "Project 2"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Places and activities",
+          "children": [
+            {
+              "title": "Unit 7 In the classroom"
+            },
+            {
+              "title": "Unit 8 At the fruit shop"
+            },
+            {
+              "title": "Unit 9 In my room"
+            },
+            {
+              "title": "Revision 3"
+            },
+            {
+              "title": "Project 3"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 The world around us",
+          "children": [
+            {
+              "title": "Unit 10 Numbers"
+            },
+            {
+              "title": "Unit 11 Small animals"
+            },
+            {
+              "title": "Unit 12 The four seasons"
+            },
+            {
+              "title": "Revision 4"
+            },
+            {
+              "title": "Project 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Module 1 Using my five senses.",
+          "children": [
+            {
+              "title": "Unit1 Colours"
+            },
+            {
+              "title": "Unit2 Tastes"
+            },
+            {
+              "title": "Unit3 Sounds"
+            },
+            {
+              "title": "Revision 1"
+            },
+            {
+              "title": "Project 1"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My favourite things.",
+          "children": [
+            {
+              "title": "Unit4 Animals in the zoo"
+            },
+            {
+              "title": "Unit5 Toys"
+            },
+            {
+              "title": "Unit6 Food and drinks"
+            },
+            {
+              "title": "Revision 2"
+            },
+            {
+              "title": "Project 2"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 My colourful life.",
+          "children": [
+            {
+              "title": "Unit7 Hobbies"
+            },
+            {
+              "title": "Unit8 Happy birthday!"
+            },
+            {
+              "title": "Unit9 A day on the farm."
+            },
+            {
+              "title": "Revision 3"
+            },
+            {
+              "title": "Project 3"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Things we enjoy.",
+          "children": [
+            {
+              "title": "Unit10 Funny cartoons"
+            },
+            {
+              "title": "Unit11 Mother's Day"
+            },
+            {
+              "title": "Unit12 Three little pigs"
+            },
+            {
+              "title": "Revision 4"
+            },
+            {
+              "title": "Project 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know you",
+          "children": [
+            {
+              "title": "Unit 1 Meeting new people"
+            },
+            {
+              "title": "Unit 2 Can you swim?"
+            },
+            {
+              "title": "Unit 3 Are you happy?"
+            },
+            {
+              "title": "Revision 1"
+            },
+            {
+              "title": "Project 1"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My family, my friends and me",
+          "children": [
+            {
+              "title": "Unit 4 Do you have any cousins?"
+            },
+            {
+              "title": "Unit 5 My friends"
+            },
+            {
+              "title": "Unit 6 My parents"
+            },
+            {
+              "title": "Revision 2"
+            },
+            {
+              "title": "Project 2"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Places and activities",
+          "children": [
+            {
+              "title": "Unit 7 At school"
+            },
+            {
+              "title": "Unit 8 At the shop"
+            },
+            {
+              "title": "Unit 9 At home"
+            },
+            {
+              "title": "Revision 3"
+            },
+            {
+              "title": "Project 3"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 The world around us",
+          "children": [
+            {
+              "title": "Unit 10 Around my home"
+            },
+            {
+              "title": "Unit 11 Shapes"
+            },
+            {
+              "title": "Unit 12 Weather"
+            },
+            {
+              "title": "Revision 4"
+            },
+            {
+              "title": "Project 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Module 1 Using my five senses",
+          "children": [
+            {
+              "title": "Unit 1 Touch and feel"
+            },
+            {
+              "title": "Unit 2 Smell and taste"
+            },
+            {
+              "title": "Unit 3 Look and see"
+            },
+            {
+              "title": "Revision 1"
+            },
+            {
+              "title": "Project 1"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My favourite things",
+          "children": [
+            {
+              "title": "Unit 4 Subjects"
+            },
+            {
+              "title": "Unit 5 Sport"
+            },
+            {
+              "title": "Unit 6 Music"
+            },
+            {
+              "title": "Revision 2"
+            },
+            {
+              "title": "Project 2"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 My colourful life",
+          "children": [
+            {
+              "title": "Unit7 My day"
+            },
+            {
+              "title": "Unit8 Days of the week"
+            },
+            {
+              "title": "Unit9 A friend in Australia"
+            },
+            {
+              "title": "Revision 3"
+            },
+            {
+              "title": "Project 3"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Things we enjoy",
+          "children": [
+            {
+              "title": "Unit10 My garden"
+            },
+            {
+              "title": "Unit11 Children's Day"
+            },
+            {
+              "title": "Unit12 The ugly duckling"
+            },
+            {
+              "title": "Revision 4"
+            },
+            {
+              "title": "Project 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know each other",
+          "children": [
+            {
+              "title": "Unit 1 My future"
+            },
+            {
+              "title": "Unit 2 Going to school"
+            },
+            {
+              "title": "Unit 3 My birthday"
+            },
+            {
+              "title": "Revision 1"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Relationships",
+          "children": [
+            {
+              "title": "Unit 4 Grandparents"
+            },
+            {
+              "title": "Unit 5 Friends"
+            },
+            {
+              "title": "Unit 6 Family life"
+            },
+            {
+              "title": "Revision 2"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Out and about",
+          "children": [
+            {
+              "title": "Unit 7 At the beach"
+            },
+            {
+              "title": "Unit 8 An outing"
+            },
+            {
+              "title": "Unit 9 Around the city"
+            },
+            {
+              "title": "Revision 3"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 The natural world",
+          "children": [
+            {
+              "title": "Unit 10 Wind"
+            },
+            {
+              "title": "Unit 11 Water"
+            },
+            {
+              "title": "Unit 12 Fire"
+            },
+            {
+              "title": "Revision 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Module 1 Changes and differences",
+          "children": [
+            {
+              "title": "Unit 1 Tidy up!"
+            },
+            {
+              "title": "Unit 2 Our new home"
+            },
+            {
+              "title": "Unit 3 In the future"
+            },
+            {
+              "title": "Revision 1"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Work and play",
+          "children": [
+            {
+              "title": "Unit 4 Reading is fun"
+            },
+            {
+              "title": "Unit 5 At the weekend"
+            },
+            {
+              "title": "Unit 6 Holidays"
+            },
+            {
+              "title": "Revision 2"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Things we do",
+          "children": [
+            {
+              "title": "Unit 7 Open day"
+            },
+            {
+              "title": "Unit 8 Buying clothes"
+            },
+            {
+              "title": "Unit 9 Seeing the doctor"
+            },
+            {
+              "title": "Revision 3"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Things we enjoy",
+          "children": [
+            {
+              "title": "Unit 10 Great inventions"
+            },
+            {
+              "title": "Unit 11 Chinese festivals"
+            },
+            {
+              "title": "Unit 12 The giant's garden"
+            },
+            {
+              "title": "Revision 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Module 1 Getting to know each other",
+          "children": [
+            {
+              "title": "Unit 1 Growing up"
+            },
+            {
+              "title": "Unit 2 My summer holiday"
+            },
+            {
+              "title": "Unit 3 Healthy or unhealthy?"
+            },
+            {
+              "title": "Revision 1"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Relationships",
+          "children": [
+            {
+              "title": "Unit 4 Our neighbours"
+            },
+            {
+              "title": "Unit 5 Animals in danger"
+            },
+            {
+              "title": "Unit 6 E-friends"
+            },
+            {
+              "title": "Revision 2"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Out and about",
+          "children": [
+            {
+              "title": "Unit 7 Seeing a film"
+            },
+            {
+              "title": "Unit 8 Visiting museums"
+            },
+            {
+              "title": "Unit 9 Great cities of the world"
+            },
+            {
+              "title": "Revision 3"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 The natural world",
+          "children": [
+            {
+              "title": "Unit 10 Air"
+            },
+            {
+              "title": "Unit 11 Trees"
+            },
+            {
+              "title": "Unit 12 The Earth"
+            },
+            {
+              "title": "Revision 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Module 1 Changes and differences",
+          "children": [
+            {
+              "title": "Unit 1 You and me"
+            },
+            {
+              "title": "Unit 2 Changes in our lives"
+            },
+            {
+              "title": "Unit 3 Our school in the future"
+            },
+            {
+              "title": "Project 1"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Work and play",
+          "children": [
+            {
+              "title": "Unit 4 Art"
+            },
+            {
+              "title": "Unit 5 Crafts"
+            },
+            {
+              "title": "Unit 6 PE lessons"
+            },
+            {
+              "title": "Project 2"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Things we do",
+          "children": [
+            {
+              "title": "Unit 7 Helping others"
+            },
+            {
+              "title": "Unit 8 Reading signs"
+            },
+            {
+              "title": "Unit 9 Reusing things"
+            },
+            {
+              "title": "Project 3"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Things we enjoy",
+          "children": [
+            {
+              "title": "Unit 10 Great storybooks"
+            },
+            {
+              "title": "Unit 11 Western festivals"
+            },
+            {
+              "title": "Unit 12 The five peas"
+            },
+            {
+              "title": "Project 4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
