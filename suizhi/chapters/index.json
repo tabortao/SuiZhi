@@ -1,15 +1,123 @@
 {
   "schema": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "catalogs": [
     {
-      "stage": "初中",
+      "stage": "小学",
+      "subject": "语文",
+      "curriculum": "统编版",
+      "name": "小学语文·统编版",
+      "file": "xiaoxue-yuwen-tongbian.json",
+      "updated": "2026-12-24",
+      "nodeCount": 526
+    },
+    {
+      "stage": "小学",
       "subject": "数学",
-      "curriculum": "人教版",
-      "name": "初中数学·人教版",
-      "file": "chuzhong-shuxue-renjiao.json",
-      "updated": "2026-12-23",
-      "nodeCount": 1265
+      "curriculum": "北京版",
+      "name": "小学数学·北京版",
+      "file": "xiaoxue-shuxue-beijing.json",
+      "updated": "2026-12-24",
+      "nodeCount": 747
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "北京版（2012）",
+      "name": "小学数学·北京版（2012）",
+      "file": "xiaoxue-shuxue-beijing-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 968
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "北师大版",
+      "name": "小学数学·北师大版",
+      "file": "xiaoxue-shuxue-beishida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1060
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "北师大版（2012）",
+      "name": "小学数学·北师大版（2012）",
+      "file": "xiaoxue-shuxue-beishida-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1202
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "沪教版",
+      "name": "小学数学·沪教版",
+      "file": "xiaoxue-shuxue-hujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 638
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "沪教版（2015）",
+      "name": "小学数学·沪教版（2015）",
+      "file": "xiaoxue-shuxue-hujiao-2015.json",
+      "updated": "2026-12-24",
+      "nodeCount": 804
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "冀教版",
+      "name": "小学数学·冀教版",
+      "file": "xiaoxue-shuxue-jijiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 812
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "冀教版（2012）",
+      "name": "小学数学·冀教版（2012）",
+      "file": "xiaoxue-shuxue-jijiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1070
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "青岛版",
+      "name": "小学数学·青岛版",
+      "file": "xiaoxue-shuxue-qingdao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 616
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "青岛版（2012）",
+      "name": "小学数学·青岛版（2012）",
+      "file": "xiaoxue-shuxue-qingdao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 838
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "青岛版（五四学制）",
+      "name": "小学数学·青岛版（五四学制）",
+      "file": "xiaoxue-shuxue-qingdao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 603
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "青岛版（五四学制）（2012）",
+      "name": "小学数学·青岛版（五四学制）（2012）",
+      "file": "xiaoxue-shuxue-qingdao-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 814
     },
     {
       "stage": "小学",
@@ -21,13 +129,2290 @@
       "nodeCount": 872
     },
     {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "苏教版",
+      "name": "小学数学·苏教版",
+      "file": "xiaoxue-shuxue-sujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 822
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "苏教版（2012）",
+      "name": "小学数学·苏教版（2012）",
+      "file": "xiaoxue-shuxue-sujiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1026
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "西南大学版",
+      "name": "小学数学·西南大学版",
+      "file": "xiaoxue-shuxue-xinandaxue.json",
+      "updated": "2026-12-24",
+      "nodeCount": 844
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "西南大学版（2012）",
+      "name": "小学数学·西南大学版（2012）",
+      "file": "xiaoxue-shuxue-xinandaxue-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 982
+    },
+    {
+      "stage": "小学",
+      "subject": "数学",
+      "curriculum": "浙教版（2008）",
+      "name": "小学数学·浙教版（2008）",
+      "file": "xiaoxue-shuxue-zhejiao-2008.json",
+      "updated": "2026-12-24",
+      "nodeCount": 913
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "北京版",
+      "name": "小学英语·北京版",
+      "file": "xiaoxue-yingyu-beijing.json",
+      "updated": "2026-12-24",
+      "nodeCount": 359
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "北京版（2013）",
+      "name": "小学英语·北京版（2013）",
+      "file": "xiaoxue-yingyu-beijing-2013.json",
+      "updated": "2026-12-24",
+      "nodeCount": 412
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "北师大版（三起）",
+      "name": "小学英语·北师大版（三起）",
+      "file": "xiaoxue-yingyu-beishida-sanqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 180
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "北师大版（三起）（2012）",
+      "name": "小学英语·北师大版（三起）（2012）",
+      "file": "xiaoxue-yingyu-beishida-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 284
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "川教版（三起）",
+      "name": "小学英语·川教版（三起）",
+      "file": "xiaoxue-yingyu-chuanjiao-sanqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 72
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "川教版（三起）（2012）",
+      "name": "小学英语·川教版（三起）（2012）",
+      "file": "xiaoxue-yingyu-chuanjiao-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 176
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "沪教版",
+      "name": "小学英语·沪教版",
+      "file": "xiaoxue-yingyu-hujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 52
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "沪教版（五四制）",
+      "name": "小学英语·沪教版（五四制）",
+      "file": "xiaoxue-yingyu-hujiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 80
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "沪教牛津版（深圳用）",
+      "name": "小学英语·沪教牛津版（深圳用）",
+      "file": "xiaoxue-yingyu-hujiaoniujin-91f1b775.json",
+      "updated": "2026-12-24",
+      "nodeCount": 28
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "沪教牛津版（深圳用）（2015）",
+      "name": "小学英语·沪教牛津版（深圳用）（2015）",
+      "file": "xiaoxue-yingyu-hujiaoniujin-b4dd30d5.json",
+      "updated": "2026-12-24",
+      "nodeCount": 332
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "冀教版（三起）",
+      "name": "小学英语·冀教版（三起）",
+      "file": "xiaoxue-yingyu-jijiao-sanqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 208
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "冀教版（三起）（2012）",
+      "name": "小学英语·冀教版（三起）（2012）",
+      "file": "xiaoxue-yingyu-jijiao-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 264
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "教科版",
+      "name": "小学英语·教科版",
+      "file": "xiaoxue-yingyu-jiaoke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 69
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "教科版（广州）（2012）",
+      "name": "小学英语·教科版（广州）（2012）",
+      "file": "xiaoxue-yingyu-jiaoke-guangzhou-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 193
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "接力版",
+      "name": "小学英语·接力版",
+      "file": "xiaoxue-yingyu-jieli.json",
+      "updated": "2026-12-24",
+      "nodeCount": 58
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "接力版（2012）",
+      "name": "小学英语·接力版（2012）",
+      "file": "xiaoxue-yingyu-jieli-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 124
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "科普版",
+      "name": "小学英语·科普版",
+      "file": "xiaoxue-yingyu-kepu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 74
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "科普版（2012）",
+      "name": "小学英语·科普版（2012）",
+      "file": "xiaoxue-yingyu-kepu-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 100
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "辽师大版（三起）",
+      "name": "小学英语·辽师大版（三起）",
+      "file": "xiaoxue-yingyu-liaoshida-sanqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 42
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "辽师大版（三起）（2012）",
+      "name": "小学英语·辽师大版（三起）（2012）",
+      "file": "xiaoxue-yingyu-liaoshida-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 119
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "鲁科版（五四学制）（三起）",
+      "name": "小学英语·鲁科版（五四学制）（三起）",
+      "file": "xiaoxue-yingyu-luke-wusi-sanqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 170
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "鲁科版（五四学制）（三起）（2012）",
+      "name": "小学英语·鲁科版（五四学制）（三起）（2012）",
+      "file": "xiaoxue-yingyu-luke-wusi-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 196
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "闽教版",
+      "name": "小学英语·闽教版",
+      "file": "xiaoxue-yingyu-minjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 134
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "闽教版（2012）",
+      "name": "小学英语·闽教版（2012）",
+      "file": "xiaoxue-yingyu-minjiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 280
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "牛津上海版（三起）（2012）",
+      "name": "小学英语·牛津上海版（三起）（2012）",
+      "file": "xiaoxue-yingyu-niujinshanghai-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 184
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "牛津上海版（试用本）（2007）",
+      "name": "小学英语·牛津上海版（试用本）（2007）",
+      "file": "xiaoxue-yingyu-niujinshanghai-shiyongben-2007.json",
+      "updated": "2026-12-24",
+      "nodeCount": 210
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "清华版（2012）",
+      "name": "小学英语·清华版（2012）",
+      "file": "xiaoxue-yingyu-qinghua-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 408
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "清华大学版",
+      "name": "小学英语·清华大学版",
+      "file": "xiaoxue-yingyu-qinghuadaxue.json",
+      "updated": "2026-12-24",
+      "nodeCount": 58
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "人教大同版",
+      "name": "小学英语·人教大同版",
+      "file": "xiaoxue-yingyu-renjiaodatong.json",
+      "updated": "2026-12-24",
+      "nodeCount": 42
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "人教精通版",
+      "name": "小学英语·人教精通版",
+      "file": "xiaoxue-yingyu-renjiaojingtong.json",
+      "updated": "2026-12-24",
+      "nodeCount": 197
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "人教精通版（2012）",
+      "name": "小学英语·人教精通版（2012）",
+      "file": "xiaoxue-yingyu-renjiaojingtong-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 445
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "人教新起点版（2012）",
+      "name": "小学英语·人教新起点版（2012）",
+      "file": "xiaoxue-yingyu-renjiaoxinqidian-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 467
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "人教PEP版",
+      "name": "小学英语·人教PEP版",
+      "file": "xiaoxue-yingyu-renjiaopep.json",
+      "updated": "2026-12-24",
+      "nodeCount": 180
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "人教PEP版（2012）",
+      "name": "小学英语·人教PEP版（2012）",
+      "file": "xiaoxue-yingyu-renjiaopep-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 69
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "人教PEP版（一起）",
+      "name": "小学英语·人教PEP版（一起）",
+      "file": "xiaoxue-yingyu-renjiaopep-yiqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 25
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "陕旅版（三起）",
+      "name": "小学英语·陕旅版（三起）",
+      "file": "xiaoxue-yingyu-shanlv-sanqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 58
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "陕旅版（三起）（2012）",
+      "name": "小学英语·陕旅版（三起）（2012）",
+      "file": "xiaoxue-yingyu-shanlv-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 88
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "外研版（三起）",
+      "name": "小学英语·外研版（三起）",
+      "file": "xiaoxue-yingyu-waiyan-sanqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 49
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "外研版（三起）（2012）",
+      "name": "小学英语·外研版（三起）（2012）",
+      "file": "xiaoxue-yingyu-waiyan-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 281
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "外研版（一起）（2012）",
+      "name": "小学英语·外研版（一起）（2012）",
+      "file": "xiaoxue-yingyu-waiyan-yiqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 407
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "湘鲁版",
+      "name": "小学英语·湘鲁版",
+      "file": "xiaoxue-yingyu-xianglu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 78
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "湘鲁版（2012）",
+      "name": "小学英语·湘鲁版（2012）",
+      "file": "xiaoxue-yingyu-xianglu-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 104
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "湘少版（三起）",
+      "name": "小学英语·湘少版（三起）",
+      "file": "xiaoxue-yingyu-xiangshao-sanqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 79
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "湘少版（三起）（2012）",
+      "name": "小学英语·湘少版（三起）（2012）",
+      "file": "xiaoxue-yingyu-xiangshao-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 168
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "新交际英语",
+      "name": "小学英语·新交际英语",
+      "file": "xiaoxue-yingyu-xinjiaoji.json",
+      "updated": "2026-12-24",
+      "nodeCount": 34
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "新启航英语",
+      "name": "小学英语·新启航英语",
+      "file": "xiaoxue-yingyu-xinqihang.json",
+      "updated": "2026-12-24",
+      "nodeCount": 18
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "译林版（三起）",
+      "name": "小学英语·译林版（三起）",
+      "file": "xiaoxue-yingyu-yilin-sanqi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 54
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "译林版（三起）（2012）",
+      "name": "小学英语·译林版（三起）（2012）",
+      "file": "xiaoxue-yingyu-yilin-sanqi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 88
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "译林版（一起）（2015）",
+      "name": "小学英语·译林版（一起）（2015）",
+      "file": "xiaoxue-yingyu-yilin-yiqi-2015.json",
+      "updated": "2026-12-24",
+      "nodeCount": 44
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "粤教沪外教版",
+      "name": "小学英语·粤教沪外教版",
+      "file": "xiaoxue-yingyu-yuejiaohuwaijiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 126
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "粤人版",
+      "name": "小学英语·粤人版",
+      "file": "xiaoxue-yingyu-yueren.json",
+      "updated": "2026-12-24",
+      "nodeCount": 62
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "粤人版（2012）",
+      "name": "小学英语·粤人版（2012）",
+      "file": "xiaoxue-yingyu-yueren-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 80
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "重大版",
+      "name": "小学英语·重大版",
+      "file": "xiaoxue-yingyu-zhongda.json",
+      "updated": "2026-12-24",
+      "nodeCount": 142
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "重大版（2012）",
+      "name": "小学英语·重大版（2012）",
+      "file": "xiaoxue-yingyu-zhongda-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 200
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "Join in 外研剑桥英语",
+      "name": "小学英语·Join in 外研剑桥英语",
+      "file": "xiaoxue-yingyu-joininwaiyanjianqiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 47
+    },
+    {
+      "stage": "小学",
+      "subject": "英语",
+      "curriculum": "Join in 外研剑桥英语（2012）",
+      "name": "小学英语·Join in 外研剑桥英语（2012）",
+      "file": "xiaoxue-yingyu-joininwaiyanjianqiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 85
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "大象版",
+      "name": "小学科学·大象版",
+      "file": "xiaoxue-kexue-daxiang.json",
+      "updated": "2026-12-24",
+      "nodeCount": 589
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "大象版（2017）",
+      "name": "小学科学·大象版（2017）",
+      "file": "xiaoxue-kexue-daxiang-2017.json",
+      "updated": "2026-12-24",
+      "nodeCount": 622
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "沪科技版（五四制）",
+      "name": "小学科学·沪科技版（五四制）",
+      "file": "xiaoxue-kexue-hukeji-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 384
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "冀人版",
+      "name": "小学科学·冀人版",
+      "file": "xiaoxue-kexue-jiren.json",
+      "updated": "2026-12-24",
+      "nodeCount": 477
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "冀人版（2017）",
+      "name": "小学科学·冀人版（2017）",
+      "file": "xiaoxue-kexue-jiren-2017.json",
+      "updated": "2026-12-24",
+      "nodeCount": 652
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "教科版",
+      "name": "小学科学·教科版",
+      "file": "xiaoxue-kexue-jiaoke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 545
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "教科版（2017）",
+      "name": "小学科学·教科版（2017）",
+      "file": "xiaoxue-kexue-jiaoke-2017.json",
+      "updated": "2026-12-24",
+      "nodeCount": 951
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "青岛版",
+      "name": "小学科学·青岛版",
+      "file": "xiaoxue-kexue-qingdao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 493
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "青岛版（2017）",
+      "name": "小学科学·青岛版（2017）",
+      "file": "xiaoxue-kexue-qingdao-2017.json",
+      "updated": "2026-12-24",
+      "nodeCount": 796
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "青岛版（五四制）",
+      "name": "小学科学·青岛版（五四制）",
+      "file": "xiaoxue-kexue-qingdao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 484
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "青岛版（五四制）（2017）",
+      "name": "小学科学·青岛版（五四制）（2017）",
+      "file": "xiaoxue-kexue-qingdao-wusi-2017.json",
+      "updated": "2026-12-24",
+      "nodeCount": 527
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "人教鄂教版",
+      "name": "小学科学·人教鄂教版",
+      "file": "xiaoxue-kexue-renjiao-ejiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 507
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "人教鄂教版（2017）",
+      "name": "小学科学·人教鄂教版（2017）",
+      "file": "xiaoxue-kexue-renjiao-ejiao-2017.json",
+      "updated": "2026-12-24",
+      "nodeCount": 513
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "苏教版",
+      "name": "小学科学·苏教版",
+      "file": "xiaoxue-kexue-sujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 525
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "苏教版（2017）",
+      "name": "小学科学·苏教版（2017）",
+      "file": "xiaoxue-kexue-sujiao-2017.json",
+      "updated": "2026-12-24",
+      "nodeCount": 662
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "湘科版",
+      "name": "小学科学·湘科版",
+      "file": "xiaoxue-kexue-xiangke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 542
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "湘科版（2017）",
+      "name": "小学科学·湘科版（2017）",
+      "file": "xiaoxue-kexue-xiangke-2017.json",
+      "updated": "2026-12-24",
+      "nodeCount": 571
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "粤教粤科版",
+      "name": "小学科学·粤教粤科版",
+      "file": "xiaoxue-kexue-yuejiaoyueke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 529
+    },
+    {
+      "stage": "小学",
+      "subject": "科学",
+      "curriculum": "粤教粤科版（2017）",
+      "name": "小学科学·粤教粤科版（2017）",
+      "file": "xiaoxue-kexue-yuejiaoyueke-2017.json",
+      "updated": "2026-12-24",
+      "nodeCount": 511
+    },
+    {
+      "stage": "小学",
+      "subject": "道德与法治",
+      "curriculum": "统编版",
+      "name": "小学道德与法治·统编版",
+      "file": "xiaoxue-daodeyufazhi-tongbian.json",
+      "updated": "2026-12-24",
+      "nodeCount": 223
+    },
+    {
+      "stage": "小学",
+      "subject": "道德与法治",
+      "curriculum": "统编版（2016）",
+      "name": "小学道德与法治·统编版（2016）",
+      "file": "xiaoxue-daodeyufazhi-tongbian-2016.json",
+      "updated": "2026-12-24",
+      "nodeCount": 569
+    },
+    {
+      "stage": "小学",
+      "subject": "道德与法治",
+      "curriculum": "统编版（五四制）",
+      "name": "小学道德与法治·统编版（五四制）",
+      "file": "xiaoxue-daodeyufazhi-tongbian-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 207
+    },
+    {
+      "stage": "小学",
+      "subject": "道德与法治",
+      "curriculum": "统编版（五四制）（2019）",
+      "name": "小学道德与法治·统编版（五四制）（2019）",
+      "file": "xiaoxue-daodeyufazhi-tongbian-wusi-2019.json",
+      "updated": "2026-12-24",
+      "nodeCount": 226
+    },
+    {
+      "stage": "初中",
+      "subject": "语文",
+      "curriculum": "统编版",
+      "name": "初中语文·统编版",
+      "file": "chuzhong-yuwen-tongbian.json",
+      "updated": "2026-12-24",
+      "nodeCount": 505
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "北京版",
+      "name": "初中数学·北京版",
+      "file": "chuzhong-shuxue-beijing.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1242
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "北京版（2013）",
+      "name": "初中数学·北京版（2013）",
+      "file": "chuzhong-shuxue-beijing-2013.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1371
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "北师大版",
+      "name": "初中数学·北师大版",
+      "file": "chuzhong-shuxue-beishida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1244
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "北师大版（2012）",
+      "name": "初中数学·北师大版（2012）",
+      "file": "chuzhong-shuxue-beishida-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1289
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "沪教版（上海）（2012）",
+      "name": "初中数学·沪教版（上海）（2012）",
+      "file": "chuzhong-shuxue-hujiao-shanghai-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1420
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "沪教版（五四制）",
+      "name": "初中数学·沪教版（五四制）",
+      "file": "chuzhong-shuxue-hujiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1197
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "沪科版",
+      "name": "初中数学·沪科版",
+      "file": "chuzhong-shuxue-huke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1157
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "沪科版（2012）",
+      "name": "初中数学·沪科版（2012）",
+      "file": "chuzhong-shuxue-huke-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1181
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "华东师大版",
+      "name": "初中数学·华东师大版",
+      "file": "chuzhong-shuxue-huadongshida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1300
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "华东师大版（2012）",
+      "name": "初中数学·华东师大版（2012）",
+      "file": "chuzhong-shuxue-huadongshida-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1358
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "冀教版",
+      "name": "初中数学·冀教版",
+      "file": "chuzhong-shuxue-jijiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1171
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "冀教版（2012）",
+      "name": "初中数学·冀教版（2012）",
+      "file": "chuzhong-shuxue-jijiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1258
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "鲁教版（五四制）",
+      "name": "初中数学·鲁教版（五四制）",
+      "file": "chuzhong-shuxue-lujiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1323
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "鲁教版（五四制）（2012）",
+      "name": "初中数学·鲁教版（五四制）（2012）",
+      "file": "chuzhong-shuxue-lujiao-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1303
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "青岛版",
+      "name": "初中数学·青岛版",
+      "file": "chuzhong-shuxue-qingdao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1184
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "青岛版（2012）",
+      "name": "初中数学·青岛版（2012）",
+      "file": "chuzhong-shuxue-qingdao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1253
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "人教版",
+      "name": "初中数学·人教版",
+      "file": "chuzhong-shuxue-renjiao.json",
+      "updated": "2026-12-17",
+      "nodeCount": 1265
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "苏科版",
+      "name": "初中数学·苏科版",
+      "file": "chuzhong-shuxue-suke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1164
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "苏科版（2012）",
+      "name": "初中数学·苏科版（2012）",
+      "file": "chuzhong-shuxue-suke-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1226
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "湘教版",
+      "name": "初中数学·湘教版",
+      "file": "chuzhong-shuxue-xiangjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1169
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "湘教版（2012）",
+      "name": "初中数学·湘教版（2012）",
+      "file": "chuzhong-shuxue-xiangjiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1259
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "浙教版",
+      "name": "初中数学·浙教版",
+      "file": "chuzhong-shuxue-zhejiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1081
+    },
+    {
+      "stage": "初中",
+      "subject": "数学",
+      "curriculum": "浙教版（2012）",
+      "name": "初中数学·浙教版（2012）",
+      "file": "chuzhong-shuxue-zhejiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1249
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "北师大版",
+      "name": "初中英语·北师大版",
+      "file": "chuzhong-yingyu-beishida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 391
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "北师大版（2013）",
+      "name": "初中英语·北师大版（2013）",
+      "file": "chuzhong-yingyu-beishida-2013.json",
+      "updated": "2026-12-24",
+      "nodeCount": 171
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "沪教版",
+      "name": "初中英语·沪教版",
+      "file": "chuzhong-yingyu-hujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 558
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "沪教版（五四学制）",
+      "name": "初中英语·沪教版（五四学制）",
+      "file": "chuzhong-yingyu-hujiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 294
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "沪教牛津版（广州深圳沈阳通用）（2012）",
+      "name": "初中英语·沪教牛津版（广州深圳沈阳通用）（2012）",
+      "file": "chuzhong-yingyu-hujiaoniujin-guangzhoushenzhenshenyangtongyong-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 75
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "沪外教版",
+      "name": "初中英语·沪外教版",
+      "file": "chuzhong-yingyu-huwaijiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 285
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "冀教版",
+      "name": "初中英语·冀教版",
+      "file": "chuzhong-yingyu-jijiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 310
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "冀教版（2012）",
+      "name": "初中英语·冀教版（2012）",
+      "file": "chuzhong-yingyu-jijiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 341
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "教科版（五四学制）",
+      "name": "初中英语·教科版（五四学制）",
+      "file": "chuzhong-yingyu-jiaoke-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 37
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "教科版（五四学制）（2012）",
+      "name": "初中英语·教科版（五四学制）（2012）",
+      "file": "chuzhong-yingyu-jiaoke-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 102
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "鲁教版（五四学制）",
+      "name": "初中英语·鲁教版（五四学制）",
+      "file": "chuzhong-yingyu-lujiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 183
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "鲁教版（五四学制）（2012）",
+      "name": "初中英语·鲁教版（五四学制）（2012）",
+      "file": "chuzhong-yingyu-lujiao-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 121
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "人教版",
+      "name": "初中英语·人教版",
+      "file": "chuzhong-yingyu-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 543
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "人教版（2012）",
+      "name": "初中英语·人教版（2012）",
+      "file": "chuzhong-yingyu-renjiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 564
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "人教版（五四学制）（2012）",
+      "name": "初中英语·人教版（五四学制）（2012）",
+      "file": "chuzhong-yingyu-renjiao-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 55
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "仁爱科普版",
+      "name": "初中英语·仁爱科普版",
+      "file": "chuzhong-yingyu-renaikepu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 515
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "仁爱科普版（2012）",
+      "name": "初中英语·仁爱科普版（2012）",
+      "file": "chuzhong-yingyu-renaikepu-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 380
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "外研版",
+      "name": "初中英语·外研版",
+      "file": "chuzhong-yingyu-waiyan.json",
+      "updated": "2026-12-24",
+      "nodeCount": 371
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "外研版（2012）",
+      "name": "初中英语·外研版（2012）",
+      "file": "chuzhong-yingyu-waiyan-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 330
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "译林版",
+      "name": "初中英语·译林版",
+      "file": "chuzhong-yingyu-yilin.json",
+      "updated": "2026-12-24",
+      "nodeCount": 394
+    },
+    {
+      "stage": "初中",
+      "subject": "英语",
+      "curriculum": "译林版（2012）",
+      "name": "初中英语·译林版（2012）",
+      "file": "chuzhong-yingyu-yilin-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 186
+    },
+    {
+      "stage": "初中",
+      "subject": "科学",
+      "curriculum": "沪教版（上海）",
+      "name": "初中科学·沪教版（上海）",
+      "file": "chuzhong-kexue-hujiao-shanghai.json",
+      "updated": "2026-12-24",
+      "nodeCount": 83
+    },
+    {
+      "stage": "初中",
+      "subject": "科学",
+      "curriculum": "华东师大版",
+      "name": "初中科学·华东师大版",
+      "file": "chuzhong-kexue-huadongshida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 162
+    },
+    {
+      "stage": "初中",
+      "subject": "科学",
+      "curriculum": "华东师大版（2012）",
+      "name": "初中科学·华东师大版（2012）",
+      "file": "chuzhong-kexue-huadongshida-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 333
+    },
+    {
+      "stage": "初中",
+      "subject": "科学",
+      "curriculum": "牛津上海版（五四学制）",
+      "name": "初中科学·牛津上海版（五四学制）",
+      "file": "chuzhong-kexue-niujinshanghai-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 293
+    },
+    {
+      "stage": "初中",
+      "subject": "科学",
+      "curriculum": "浙教版",
+      "name": "初中科学·浙教版",
+      "file": "chuzhong-kexue-zhejiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 852
+    },
+    {
+      "stage": "初中",
+      "subject": "科学",
+      "curriculum": "浙教版（2013）",
+      "name": "初中科学·浙教版（2013）",
+      "file": "chuzhong-kexue-zhejiao-2013.json",
+      "updated": "2026-12-24",
+      "nodeCount": 971
+    },
+    {
+      "stage": "初中",
+      "subject": "道德与法治",
+      "curriculum": "统编版",
+      "name": "初中道德与法治·统编版",
+      "file": "chuzhong-daodeyufazhi-tongbian.json",
+      "updated": "2026-12-24",
+      "nodeCount": 906
+    },
+    {
+      "stage": "初中",
+      "subject": "道德与法治",
+      "curriculum": "统编版（2016）",
+      "name": "初中道德与法治·统编版（2016）",
+      "file": "chuzhong-daodeyufazhi-tongbian-2016.json",
+      "updated": "2026-12-24",
+      "nodeCount": 624
+    },
+    {
+      "stage": "初中",
+      "subject": "道德与法治",
+      "curriculum": "统编版（五四学制）",
+      "name": "初中道德与法治·统编版（五四学制）",
+      "file": "chuzhong-daodeyufazhi-tongbian-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1137
+    },
+    {
+      "stage": "初中",
+      "subject": "道德与法治",
+      "curriculum": "统编版（五四学制）（2018）",
+      "name": "初中道德与法治·统编版（五四学制）（2018）",
+      "file": "chuzhong-daodeyufazhi-tongbian-wusi-2018.json",
+      "updated": "2026-12-24",
+      "nodeCount": 625
+    },
+    {
+      "stage": "初中",
+      "subject": "历史与社会",
+      "curriculum": "部编版",
+      "name": "初中历史与社会·部编版",
+      "file": "chuzhong-lishiyushehui-bubian.json",
+      "updated": "2026-12-24",
+      "nodeCount": 197
+    },
+    {
+      "stage": "初中",
+      "subject": "历史与社会",
+      "curriculum": "人教版（人文地理）",
+      "name": "初中历史与社会·人教版（人文地理）",
+      "file": "chuzhong-lishiyushehui-renjiao-renwendili.json",
+      "updated": "2026-12-24",
+      "nodeCount": 108
+    },
+    {
+      "stage": "初中",
+      "subject": "历史与社会",
+      "curriculum": "人教版（新课程标准）",
+      "name": "初中历史与社会·人教版（新课程标准）",
+      "file": "chuzhong-lishiyushehui-renjiao-xinkebiaozhun.json",
+      "updated": "2026-12-24",
+      "nodeCount": 256
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "安徽版",
+      "name": "初中信息科技·安徽版",
+      "file": "chuzhong-xinxijishu-anhui.json",
+      "updated": "2026-12-24",
+      "nodeCount": 96
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "安徽版（2018）",
+      "name": "初中信息科技·安徽版（2018）",
+      "file": "chuzhong-xinxijishu-anhui-2018.json",
+      "updated": "2026-12-24",
+      "nodeCount": 98
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "北师大版（2018）",
+      "name": "初中信息科技·北师大版（2018）",
+      "file": "chuzhong-xinxijishu-beishida-2018.json",
+      "updated": "2026-12-24",
+      "nodeCount": 109
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "川教版",
+      "name": "初中信息科技·川教版",
+      "file": "chuzhong-xinxijishu-chuanjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 42
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "川教版（2018）",
+      "name": "初中信息科技·川教版（2018）",
+      "file": "chuzhong-xinxijishu-chuanjiao-2018.json",
+      "updated": "2026-12-24",
+      "nodeCount": 138
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "川教版（2019）",
+      "name": "初中信息科技·川教版（2019）",
+      "file": "chuzhong-xinxijishu-chuanjiao-2019.json",
+      "updated": "2026-12-24",
+      "nodeCount": 26
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "甘教版（2022）",
+      "name": "初中信息科技·甘教版（2022）",
+      "file": "chuzhong-xinxijishu-ganjiao-2022.json",
+      "updated": "2026-12-24",
+      "nodeCount": 80
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "河大版",
+      "name": "初中信息科技·河大版",
+      "file": "chuzhong-xinxijishu-heda.json",
+      "updated": "2026-12-24",
+      "nodeCount": 33
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "河大版（2023）",
+      "name": "初中信息科技·河大版（2023）",
+      "file": "chuzhong-xinxijishu-heda-2023.json",
+      "updated": "2026-12-24",
+      "nodeCount": 50
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "沪贵版",
+      "name": "初中信息科技·沪贵版",
+      "file": "chuzhong-xinxijishu-hugui.json",
+      "updated": "2026-12-24",
+      "nodeCount": 14
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "冀教版",
+      "name": "初中信息科技·冀教版",
+      "file": "chuzhong-xinxijishu-jijiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 27
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "冀教版（2000）",
+      "name": "初中信息科技·冀教版（2000）",
+      "file": "chuzhong-xinxijishu-jijiao-2000.json",
+      "updated": "2026-12-24",
+      "nodeCount": 69
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "江西科技版（2022）",
+      "name": "初中信息科技·江西科技版（2022）",
+      "file": "chuzhong-xinxijishu-jiangxikeji-2022.json",
+      "updated": "2026-12-24",
+      "nodeCount": 41
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "教科版（云南）",
+      "name": "初中信息科技·教科版（云南）",
+      "file": "chuzhong-xinxijishu-jiaoke-yunnan.json",
+      "updated": "2026-12-24",
+      "nodeCount": 75
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "辽师大版（2015）",
+      "name": "初中信息科技·辽师大版（2015）",
+      "file": "chuzhong-xinxijishu-liaoshida-2015.json",
+      "updated": "2026-12-24",
+      "nodeCount": 110
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "鲁教版",
+      "name": "初中信息科技·鲁教版",
+      "file": "chuzhong-xinxijishu-lujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 34
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "闽教版（2020）",
+      "name": "初中信息科技·闽教版（2020）",
+      "file": "chuzhong-xinxijishu-minjiao-2020.json",
+      "updated": "2026-12-24",
+      "nodeCount": 22
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "南方版",
+      "name": "初中信息科技·南方版",
+      "file": "chuzhong-xinxijishu-nanfang.json",
+      "updated": "2026-12-24",
+      "nodeCount": 76
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "青岛版",
+      "name": "初中信息科技·青岛版",
+      "file": "chuzhong-xinxijishu-qingdao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 110
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "青岛版（2019）",
+      "name": "初中信息科技·青岛版（2019）",
+      "file": "chuzhong-xinxijishu-qingdao-2019.json",
+      "updated": "2026-12-24",
+      "nodeCount": 46
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "清华大学版（2012）",
+      "name": "初中信息科技·清华大学版（2012）",
+      "file": "chuzhong-xinxijishu-qinghuadaxue-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 155
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "清华大学版A版",
+      "name": "初中信息科技·清华大学版A版",
+      "file": "chuzhong-xinxijishu-qinghuaa.json",
+      "updated": "2026-12-24",
+      "nodeCount": 59
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "清华大学版B版",
+      "name": "初中信息科技·清华大学版B版",
+      "file": "chuzhong-xinxijishu-qinghuab.json",
+      "updated": "2026-12-24",
+      "nodeCount": 32
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "人教/蒙教版（2021）",
+      "name": "初中信息科技·人教/蒙教版（2021）",
+      "file": "chuzhong-xinxijishu-renjiaomengjiao-2021.json",
+      "updated": "2026-12-24",
+      "nodeCount": 12
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "人教版",
+      "name": "初中信息科技·人教版",
+      "file": "chuzhong-xinxijishu-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 74
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "人教版（2000）",
+      "name": "初中信息科技·人教版（2000）",
+      "file": "chuzhong-xinxijishu-renjiao-2000.json",
+      "updated": "2026-12-24",
+      "nodeCount": 427
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "苏教版（2000）",
+      "name": "初中信息科技·苏教版（2000）",
+      "file": "chuzhong-xinxijishu-sujiao-2000.json",
+      "updated": "2026-12-24",
+      "nodeCount": 62
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "苏科版",
+      "name": "初中信息科技·苏科版",
+      "file": "chuzhong-xinxijishu-suke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 92
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "泰山版",
+      "name": "初中信息科技·泰山版",
+      "file": "chuzhong-xinxijishu-taishan.json",
+      "updated": "2026-12-24",
+      "nodeCount": 88
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "泰山版（2000）",
+      "name": "初中信息科技·泰山版（2000）",
+      "file": "chuzhong-xinxijishu-taishan-2000.json",
+      "updated": "2026-12-24",
+      "nodeCount": 130
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "泰山版（2019）",
+      "name": "初中信息科技·泰山版（2019）",
+      "file": "chuzhong-xinxijishu-taishan-2019.json",
+      "updated": "2026-12-24",
+      "nodeCount": 54
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "西交大版",
+      "name": "初中信息科技·西交大版",
+      "file": "chuzhong-xinxijishu-xijiaoda.json",
+      "updated": "2026-12-24",
+      "nodeCount": 40
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "湘教版",
+      "name": "初中信息科技·湘教版",
+      "file": "chuzhong-xinxijishu-xiangjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 76
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "新世纪版（2018）",
+      "name": "初中信息科技·新世纪版（2018）",
+      "file": "chuzhong-xinxijishu-xinshiji-2018.json",
+      "updated": "2026-12-24",
+      "nodeCount": 156
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "浙教版",
+      "name": "初中信息科技·浙教版",
+      "file": "chuzhong-xinxijishu-zhejiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 107
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "浙教版（2013）",
+      "name": "初中信息科技·浙教版（2013）",
+      "file": "chuzhong-xinxijishu-zhejiao-2013.json",
+      "updated": "2026-12-24",
+      "nodeCount": 140
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "浙教版（2020）",
+      "name": "初中信息科技·浙教版（2020）",
+      "file": "chuzhong-xinxijishu-zhejiao-2020.json",
+      "updated": "2026-12-24",
+      "nodeCount": 118
+    },
+    {
+      "stage": "初中",
+      "subject": "信息科技",
+      "curriculum": "浙教版（广西、宁波）（2000）",
+      "name": "初中信息科技·浙教版（广西、宁波）（2000）",
+      "file": "chuzhong-xinxijishu-zhejiao-guangxi-ningbo-2000.json",
+      "updated": "2026-12-24",
+      "nodeCount": 5
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "北师大版",
+      "name": "初中物理·北师大版",
+      "file": "chuzhong-wuli-beishida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 939
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "北师大版（2012）",
+      "name": "初中物理·北师大版（2012）",
+      "file": "chuzhong-wuli-beishida-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 701
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "北师大版（北京）",
+      "name": "初中物理·北师大版（北京）",
+      "file": "chuzhong-wuli-beishida-beijing.json",
+      "updated": "2026-12-24",
+      "nodeCount": 933
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "北师大版（北京）（2013）",
+      "name": "初中物理·北师大版（北京）（2013）",
+      "file": "chuzhong-wuli-beishida-beijing-2013.json",
+      "updated": "2026-12-24",
+      "nodeCount": 616
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "沪教版（上海）（2007）",
+      "name": "初中物理·沪教版（上海）（2007）",
+      "file": "chuzhong-wuli-hujiao-shanghai-2007.json",
+      "updated": "2026-12-24",
+      "nodeCount": 708
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "沪科版",
+      "name": "初中物理·沪科版",
+      "file": "chuzhong-wuli-huke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 920
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "沪科版（2012）",
+      "name": "初中物理·沪科版（2012）",
+      "file": "chuzhong-wuli-huke-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 697
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "沪科版（五四学制）",
+      "name": "初中物理·沪科版（五四学制）",
+      "file": "chuzhong-wuli-huke-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 903
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "沪粤版",
+      "name": "初中物理·沪粤版",
+      "file": "chuzhong-wuli-huyue.json",
+      "updated": "2026-12-24",
+      "nodeCount": 915
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "沪粤版（2012）",
+      "name": "初中物理·沪粤版（2012）",
+      "file": "chuzhong-wuli-huyue-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 778
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "教科版",
+      "name": "初中物理·教科版",
+      "file": "chuzhong-wuli-jiaoke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 955
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "教科版（2012）",
+      "name": "初中物理·教科版（2012）",
+      "file": "chuzhong-wuli-jiaoke-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 819
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "鲁科版（五四学制）",
+      "name": "初中物理·鲁科版（五四学制）",
+      "file": "chuzhong-wuli-luke-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 924
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "鲁科版（五四学制）（2012）",
+      "name": "初中物理·鲁科版（五四学制）（2012）",
+      "file": "chuzhong-wuli-luke-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 713
+    },
+    {
       "stage": "初中",
       "subject": "物理",
       "curriculum": "人教版",
       "name": "初中物理·人教版",
       "file": "chuzhong-wuli-renjiao.json",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "nodeCount": 949
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "人教版（2012）",
+      "name": "初中物理·人教版（2012）",
+      "file": "chuzhong-wuli-renjiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 900
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "苏科版",
+      "name": "初中物理·苏科版",
+      "file": "chuzhong-wuli-suke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 879
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "curriculum": "苏科版（2012）",
+      "name": "初中物理·苏科版（2012）",
+      "file": "chuzhong-wuli-suke-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 719
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "curriculum": "北京版",
+      "name": "初中化学·北京版",
+      "file": "chuzhong-huaxue-beijing.json",
+      "updated": "2026-12-24",
+      "nodeCount": 387
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "curriculum": "沪教版",
+      "name": "初中化学·沪教版",
+      "file": "chuzhong-huaxue-hujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 421
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "curriculum": "沪科版（五四学制）",
+      "name": "初中化学·沪科版（五四学制）",
+      "file": "chuzhong-huaxue-huke-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 421
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "curriculum": "科粤版",
+      "name": "初中化学·科粤版",
+      "file": "chuzhong-huaxue-keyue.json",
+      "updated": "2026-12-24",
+      "nodeCount": 415
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "curriculum": "鲁教版",
+      "name": "初中化学·鲁教版",
+      "file": "chuzhong-huaxue-lujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 433
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "curriculum": "鲁教版（五四学制）",
+      "name": "初中化学·鲁教版（五四学制）",
+      "file": "chuzhong-huaxue-lujiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 457
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "curriculum": "人教版",
+      "name": "初中化学·人教版",
+      "file": "chuzhong-huaxue-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 450
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "curriculum": "人教版（五四学制）",
+      "name": "初中化学·人教版（五四学制）",
+      "file": "chuzhong-huaxue-renjiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 451
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "curriculum": "仁爱科普版",
+      "name": "初中化学·仁爱科普版",
+      "file": "chuzhong-huaxue-renaikepu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 396
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "北京版",
+      "name": "初中生物·北京版",
+      "file": "chuzhong-shengwu-beijing.json",
+      "updated": "2026-12-24",
+      "nodeCount": 341
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "北京版（2012）",
+      "name": "初中生物·北京版（2012）",
+      "file": "chuzhong-shengwu-beijing-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 381
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "北师大版",
+      "name": "初中生物·北师大版",
+      "file": "chuzhong-shengwu-beishida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 381
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "北师大版（2012）",
+      "name": "初中生物·北师大版（2012）",
+      "file": "chuzhong-shengwu-beishida-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 422
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "沪教版（五四学制）",
+      "name": "初中生物·沪教版（五四学制）",
+      "file": "chuzhong-shengwu-hujiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 303
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "沪教版（五四学制）（2012）",
+      "name": "初中生物·沪教版（五四学制）（2012）",
+      "file": "chuzhong-shengwu-hujiao-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 183
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "济南版",
+      "name": "初中生物·济南版",
+      "file": "chuzhong-shengwu-jinan.json",
+      "updated": "2026-12-24",
+      "nodeCount": 384
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "济南版（2012）",
+      "name": "初中生物·济南版（2012）",
+      "file": "chuzhong-shengwu-jinan-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 415
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "冀少版",
+      "name": "初中生物·冀少版",
+      "file": "chuzhong-shengwu-jishao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 405
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "冀少版（2012）",
+      "name": "初中生物·冀少版（2012）",
+      "file": "chuzhong-shengwu-jishao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 471
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "鲁科版（五四学制）",
+      "name": "初中生物·鲁科版（五四学制）",
+      "file": "chuzhong-shengwu-luke-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 289
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "鲁科版（五四学制）（2012）",
+      "name": "初中生物·鲁科版（五四学制）（2012）",
+      "file": "chuzhong-shengwu-luke-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 415
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "人教版",
+      "name": "初中生物·人教版",
+      "file": "chuzhong-shengwu-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 379
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "人教版（2012）",
+      "name": "初中生物·人教版（2012）",
+      "file": "chuzhong-shengwu-renjiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 411
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "人教版（五四制）",
+      "name": "初中生物·人教版（五四制）",
+      "file": "chuzhong-shengwu-renjiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 409
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "苏教版",
+      "name": "初中生物·苏教版",
+      "file": "chuzhong-shengwu-sujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 351
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "苏教版（2012）",
+      "name": "初中生物·苏教版（2012）",
+      "file": "chuzhong-shengwu-sujiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 432
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "苏科版",
+      "name": "初中生物·苏科版",
+      "file": "chuzhong-shengwu-suke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 365
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "curriculum": "苏科版（2012）",
+      "name": "初中生物·苏科版（2012）",
+      "file": "chuzhong-shengwu-suke-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 398
+    },
+    {
+      "stage": "初中",
+      "subject": "历史",
+      "curriculum": "统编版",
+      "name": "初中历史·统编版",
+      "file": "chuzhong-lishi-tongbian.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1047
+    },
+    {
+      "stage": "初中",
+      "subject": "历史",
+      "curriculum": "统编版（2016）",
+      "name": "初中历史·统编版（2016）",
+      "file": "chuzhong-lishi-tongbian-2016.json",
+      "updated": "2026-12-24",
+      "nodeCount": 674
+    },
+    {
+      "stage": "初中",
+      "subject": "历史",
+      "curriculum": "统编版（五四学制）",
+      "name": "初中历史·统编版（五四学制）",
+      "file": "chuzhong-lishi-tongbian-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 909
+    },
+    {
+      "stage": "初中",
+      "subject": "历史",
+      "curriculum": "统编版（五四学制）（2018）",
+      "name": "初中历史·统编版（五四学制）（2018）",
+      "file": "chuzhong-lishi-tongbian-wusi-2018.json",
+      "updated": "2026-12-24",
+      "nodeCount": 715
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "沪教版（上海）（2007）",
+      "name": "初中地理·沪教版（上海）（2007）",
+      "file": "chuzhong-dili-hujiao-shanghai-2007.json",
+      "updated": "2026-12-24",
+      "nodeCount": 287
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "晋教版",
+      "name": "初中地理·晋教版",
+      "file": "chuzhong-dili-jinjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 399
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "晋教版（2012）",
+      "name": "初中地理·晋教版（2012）",
+      "file": "chuzhong-dili-jinjiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 252
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "鲁教版（五四学制）",
+      "name": "初中地理·鲁教版（五四学制）",
+      "file": "chuzhong-dili-lujiao-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 712
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "鲁教版（五四学制）（2012）",
+      "name": "初中地理·鲁教版（五四学制）（2012）",
+      "file": "chuzhong-dili-lujiao-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 276
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "人教版",
+      "name": "初中地理·人教版",
+      "file": "chuzhong-dili-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 727
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "人教版（2012）",
+      "name": "初中地理·人教版（2012）",
+      "file": "chuzhong-dili-renjiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 618
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "人教版（五四学制）（2012）",
+      "name": "初中地理·人教版（五四学制）（2012）",
+      "file": "chuzhong-dili-renjiao-wusi-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 257
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "仁爱科普版",
+      "name": "初中地理·仁爱科普版",
+      "file": "chuzhong-dili-renaikepu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 683
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "仁爱科普版（2012）",
+      "name": "初中地理·仁爱科普版（2012）",
+      "file": "chuzhong-dili-renaikepu-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 279
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "商务星球版",
+      "name": "初中地理·商务星球版",
+      "file": "chuzhong-dili-shangwuxingqiu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 765
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "商务星球版（2012）",
+      "name": "初中地理·商务星球版（2012）",
+      "file": "chuzhong-dili-shangwuxingqiu-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 293
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "湘教版",
+      "name": "初中地理·湘教版",
+      "file": "chuzhong-dili-xiangjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 806
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "湘教版（2012）",
+      "name": "初中地理·湘教版（2012）",
+      "file": "chuzhong-dili-xiangjiao-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 492
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "粤人版",
+      "name": "初中地理·粤人版",
+      "file": "chuzhong-dili-yueren.json",
+      "updated": "2026-12-24",
+      "nodeCount": 729
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "粤人版（2012）",
+      "name": "初中地理·粤人版（2012）",
+      "file": "chuzhong-dili-yueren-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 286
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "中华中图版（五四学制）",
+      "name": "初中地理·中华中图版（五四学制）",
+      "file": "chuzhong-dili-zhonghuazhongtu-wusi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 690
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "中图版",
+      "name": "初中地理·中图版",
+      "file": "chuzhong-dili-zhongtu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 695
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "中图版（2012）",
+      "name": "初中地理·中图版（2012）",
+      "file": "chuzhong-dili-zhongtu-2012.json",
+      "updated": "2026-12-24",
+      "nodeCount": 454
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "中图版（北京）",
+      "name": "初中地理·中图版（北京）",
+      "file": "chuzhong-dili-zhongtu-beijing.json",
+      "updated": "2026-12-24",
+      "nodeCount": 681
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "curriculum": "中图版（北京）（2014）",
+      "name": "初中地理·中图版（北京）（2014）",
+      "file": "chuzhong-dili-zhongtu-beijing-2014.json",
+      "updated": "2026-12-24",
+      "nodeCount": 222
+    },
+    {
+      "stage": "高中",
+      "subject": "语文",
+      "curriculum": "统编版",
+      "name": "高中语文·统编版",
+      "file": "gaozhong-yuwen-tongbian.json",
+      "updated": "2026-12-24",
+      "nodeCount": 256
+    },
+    {
+      "stage": "高中",
+      "subject": "数学",
+      "curriculum": "北师大版",
+      "name": "高中数学·北师大版",
+      "file": "gaozhong-shuxue-beishida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1609
+    },
+    {
+      "stage": "高中",
+      "subject": "数学",
+      "curriculum": "沪教版",
+      "name": "高中数学·沪教版",
+      "file": "gaozhong-shuxue-hujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1392
     },
     {
       "stage": "高中",
@@ -37,6 +2422,402 @@
       "file": "gaozhong-shuxue-renjiao.json",
       "updated": "2026-12-23",
       "nodeCount": 2131
+    },
+    {
+      "stage": "高中",
+      "subject": "数学",
+      "curriculum": "苏教版",
+      "name": "高中数学·苏教版",
+      "file": "gaozhong-shuxue-sujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1424
+    },
+    {
+      "stage": "高中",
+      "subject": "数学",
+      "curriculum": "湘教版",
+      "name": "高中数学·湘教版",
+      "file": "gaozhong-shuxue-xiangjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1609
+    },
+    {
+      "stage": "高中",
+      "subject": "英语",
+      "curriculum": "北师大版",
+      "name": "高中英语·北师大版",
+      "file": "gaozhong-yingyu-beishida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 203
+    },
+    {
+      "stage": "高中",
+      "subject": "英语",
+      "curriculum": "沪教版",
+      "name": "高中英语·沪教版",
+      "file": "gaozhong-yingyu-hujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 172
+    },
+    {
+      "stage": "高中",
+      "subject": "英语",
+      "curriculum": "沪外版",
+      "name": "高中英语·沪外版",
+      "file": "gaozhong-yingyu-huwai.json",
+      "updated": "2026-12-24",
+      "nodeCount": 231
+    },
+    {
+      "stage": "高中",
+      "subject": "英语",
+      "curriculum": "冀教版",
+      "name": "高中英语·冀教版",
+      "file": "gaozhong-yingyu-jijiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 224
+    },
+    {
+      "stage": "高中",
+      "subject": "英语",
+      "curriculum": "人教版",
+      "name": "高中英语·人教版",
+      "file": "gaozhong-yingyu-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 296
+    },
+    {
+      "stage": "高中",
+      "subject": "英语",
+      "curriculum": "外研版",
+      "name": "高中英语·外研版",
+      "file": "gaozhong-yingyu-waiyan.json",
+      "updated": "2026-12-24",
+      "nodeCount": 259
+    },
+    {
+      "stage": "高中",
+      "subject": "英语",
+      "curriculum": "译林版",
+      "name": "高中英语·译林版",
+      "file": "gaozhong-yingyu-yilin.json",
+      "updated": "2026-12-24",
+      "nodeCount": 332
+    },
+    {
+      "stage": "高中",
+      "subject": "物理",
+      "curriculum": "沪科版",
+      "name": "高中物理·沪科版",
+      "file": "gaozhong-wuli-huke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1000
+    },
+    {
+      "stage": "高中",
+      "subject": "物理",
+      "curriculum": "教科版",
+      "name": "高中物理·教科版",
+      "file": "gaozhong-wuli-jiaoke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1046
+    },
+    {
+      "stage": "高中",
+      "subject": "物理",
+      "curriculum": "鲁科版",
+      "name": "高中物理·鲁科版",
+      "file": "gaozhong-wuli-luke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1074
+    },
+    {
+      "stage": "高中",
+      "subject": "物理",
+      "curriculum": "人教版",
+      "name": "高中物理·人教版",
+      "file": "gaozhong-wuli-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1056
+    },
+    {
+      "stage": "高中",
+      "subject": "物理",
+      "curriculum": "粤教版",
+      "name": "高中物理·粤教版",
+      "file": "gaozhong-wuli-yuejiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1048
+    },
+    {
+      "stage": "高中",
+      "subject": "化学",
+      "curriculum": "沪科版",
+      "name": "高中化学·沪科版",
+      "file": "gaozhong-huaxue-huke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1134
+    },
+    {
+      "stage": "高中",
+      "subject": "化学",
+      "curriculum": "鲁科版",
+      "name": "高中化学·鲁科版",
+      "file": "gaozhong-huaxue-luke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1181
+    },
+    {
+      "stage": "高中",
+      "subject": "化学",
+      "curriculum": "人教版",
+      "name": "高中化学·人教版",
+      "file": "gaozhong-huaxue-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1310
+    },
+    {
+      "stage": "高中",
+      "subject": "化学",
+      "curriculum": "苏教版",
+      "name": "高中化学·苏教版",
+      "file": "gaozhong-huaxue-sujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1130
+    },
+    {
+      "stage": "高中",
+      "subject": "生物",
+      "curriculum": "北师大版",
+      "name": "高中生物·北师大版",
+      "file": "gaozhong-shengwu-beishida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 473
+    },
+    {
+      "stage": "高中",
+      "subject": "生物",
+      "curriculum": "沪科版",
+      "name": "高中生物·沪科版",
+      "file": "gaozhong-shengwu-huke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 253
+    },
+    {
+      "stage": "高中",
+      "subject": "生物",
+      "curriculum": "人教版",
+      "name": "高中生物·人教版",
+      "file": "gaozhong-shengwu-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 528
+    },
+    {
+      "stage": "高中",
+      "subject": "生物",
+      "curriculum": "苏教版",
+      "name": "高中生物·苏教版",
+      "file": "gaozhong-shengwu-sujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 548
+    },
+    {
+      "stage": "高中",
+      "subject": "生物",
+      "curriculum": "浙科版",
+      "name": "高中生物·浙科版",
+      "file": "gaozhong-shengwu-zheke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 351
+    },
+    {
+      "stage": "高中",
+      "subject": "历史",
+      "curriculum": "统编版",
+      "name": "高中历史·统编版",
+      "file": "gaozhong-lishi-tongbian.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1037
+    },
+    {
+      "stage": "高中",
+      "subject": "地理",
+      "curriculum": "鲁教版",
+      "name": "高中地理·鲁教版",
+      "file": "gaozhong-dili-lujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 441
+    },
+    {
+      "stage": "高中",
+      "subject": "地理",
+      "curriculum": "人教版",
+      "name": "高中地理·人教版",
+      "file": "gaozhong-dili-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 610
+    },
+    {
+      "stage": "高中",
+      "subject": "地理",
+      "curriculum": "湘教版",
+      "name": "高中地理·湘教版",
+      "file": "gaozhong-dili-xiangjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 496
+    },
+    {
+      "stage": "高中",
+      "subject": "地理",
+      "curriculum": "中图版",
+      "name": "高中地理·中图版",
+      "file": "gaozhong-dili-zhongtu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 167
+    },
+    {
+      "stage": "高中",
+      "subject": "地理",
+      "curriculum": "中图中华地图版",
+      "name": "高中地理·中图中华地图版",
+      "file": "gaozhong-dili-zhongtuzhonghuaditu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 332
+    },
+    {
+      "stage": "高中",
+      "subject": "政治",
+      "curriculum": "统编版",
+      "name": "高中政治·统编版",
+      "file": "gaozhong-zhengzhi-tongbian.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1039
+    },
+    {
+      "stage": "高中",
+      "subject": "政治",
+      "curriculum": "学生读本",
+      "name": "高中政治·学生读本",
+      "file": "gaozhong-zhengzhi-xueshengduben.json",
+      "updated": "2026-12-24",
+      "nodeCount": 143
+    },
+    {
+      "stage": "高中",
+      "subject": "信息技术",
+      "curriculum": "沪科版",
+      "name": "高中信息技术·沪科版",
+      "file": "gaozhong-xinxijishu-huke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 192
+    },
+    {
+      "stage": "高中",
+      "subject": "信息技术",
+      "curriculum": "华东师大版",
+      "name": "高中信息技术·华东师大版",
+      "file": "gaozhong-xinxijishu-huadongshida.json",
+      "updated": "2026-12-24",
+      "nodeCount": 121
+    },
+    {
+      "stage": "高中",
+      "subject": "信息技术",
+      "curriculum": "教科版",
+      "name": "高中信息技术·教科版",
+      "file": "gaozhong-xinxijishu-jiaoke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 164
+    },
+    {
+      "stage": "高中",
+      "subject": "信息技术",
+      "curriculum": "人教/中图版",
+      "name": "高中信息技术·人教/中图版",
+      "file": "gaozhong-xinxijishu-renjiaozhongtu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 218
+    },
+    {
+      "stage": "高中",
+      "subject": "信息技术",
+      "curriculum": "粤教版",
+      "name": "高中信息技术·粤教版",
+      "file": "gaozhong-xinxijishu-yuejiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 463
+    },
+    {
+      "stage": "高中",
+      "subject": "信息技术",
+      "curriculum": "浙教版",
+      "name": "高中信息技术·浙教版",
+      "file": "gaozhong-xinxijishu-zhejiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 230
+    },
+    {
+      "stage": "高中",
+      "subject": "通用技术",
+      "curriculum": "地质版",
+      "name": "高中通用技术·地质版",
+      "file": "gaozhong-tongyongjishu-dizhi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 220
+    },
+    {
+      "stage": "高中",
+      "subject": "通用技术",
+      "curriculum": "人教版",
+      "name": "高中通用技术·人教版",
+      "file": "gaozhong-tongyongjishu-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 158
+    },
+    {
+      "stage": "高中",
+      "subject": "通用技术",
+      "curriculum": "苏教版",
+      "name": "高中通用技术·苏教版",
+      "file": "gaozhong-tongyongjishu-sujiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 305
+    },
+    {
+      "stage": "高中",
+      "subject": "通用技术",
+      "curriculum": "豫科版",
+      "name": "高中通用技术·豫科版",
+      "file": "gaozhong-tongyongjishu-yuke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 194
+    },
+    {
+      "stage": "高中",
+      "subject": "通用技术",
+      "curriculum": "粤科版",
+      "name": "高中通用技术·粤科版",
+      "file": "gaozhong-tongyongjishu-yueke.json",
+      "updated": "2026-12-24",
+      "nodeCount": 217
+    },
+    {
+      "stage": "高中",
+      "subject": "日语",
+      "curriculum": "人教版",
+      "name": "高中日语·人教版",
+      "file": "gaozhong-riyu-renjiao.json",
+      "updated": "2026-12-24",
+      "nodeCount": 490
+    },
+    {
+      "stage": "高中",
+      "subject": "日语",
+      "curriculum": "新版标准日本语",
+      "name": "高中日语·新版标准日本语",
+      "file": "gaozhong-riyu-xinbanbiaozhunribenyu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 255
     }
   ]
 }
