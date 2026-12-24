@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "教科版",
+  "name": "小学英语·教科版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "UNIT 1 I LOVE MY FAMILY"
+        },
+        {
+          "title": "UNIT 2 COME TO MY HOUSE"
+        },
+        {
+          "title": "UNIT 3 THIS IS MY ROOM"
+        },
+        {
+          "title": "UNIT 4 WHAT DO YOU SEE?"
+        },
+        {
+          "title": "UNIT 5 I WANT A PET"
+        },
+        {
+          "title": "UNIT 6 I WANT AN ICE CREAM!"
+        }
+      ]
+    },
+    {
+      "title": "二年级下册",
+      "children": [
+        {
+          "title": "UNIT 1 IT'S A NICE T-SHIRT"
+        },
+        {
+          "title": "UNIT 2 I GO TO SCHOOL BY BUS"
+        },
+        {
+          "title": "UNIT 3 I WANT TO BE A TEACHER"
+        },
+        {
+          "title": "UNIT 4 PLEASE TAKE ME TO THE PARK"
+        },
+        {
+          "title": "UNIT 5 MY FAVOURITE DAY IS MONDAY"
+        }
+      ]
+    },
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Letters in Our Life"
+        },
+        {
+          "title": "Unit 2 English and Chinese"
+        },
+        {
+          "title": "Unit 3  Who's Who?"
+        },
+        {
+          "title": "Unit 4 Colour a Keyboard"
+        },
+        {
+          "title": "Unit 5 Set a Password"
+        },
+        {
+          "title": "Unit 6 I Can Draw"
+        },
+        {
+          "title": "Unit 7 Be a Good Listener"
+        },
+        {
+          "title": "Unit 8 It's Time to Exercise!"
+        },
+        {
+          "title": "Review A Music Show"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Get up"
+        },
+        {
+          "title": "Unit 2 What a Day!"
+        },
+        {
+          "title": "Unit 3 Plan My Day"
+        },
+        {
+          "title": "Unit 4 Come and Join Us!"
+        },
+        {
+          "title": "Unit 5 Our Classroom, Our Call"
+        },
+        {
+          "title": "Unit 6 I'm on Duty"
+        },
+        {
+          "title": "Unit 7 School Rules"
+        },
+        {
+          "title": "Unit 8 A Polite Way"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Come on In!"
+        },
+        {
+          "title": "Unit 2 Help Yourself"
+        },
+        {
+          "title": "Unit 3 I'm the Chef Today!"
+        },
+        {
+          "title": "Unit 4 Help Out in the Kitchen"
+        },
+        {
+          "title": "Unit 5 She Helps Me a Lot"
+        },
+        {
+          "title": "Unit 6 I Love My Family"
+        },
+        {
+          "title": "Unit 7 Family Time"
+        },
+        {
+          "title": "Unit 8 Joy in the Air"
+        },
+        {
+          "title": "Review Happy New Year!"
+        },
+        {
+          "title": "Questions and Answers"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 The School Garden"
+        },
+        {
+          "title": "Unit 2 Busy as a Bee"
+        },
+        {
+          "title": "Unit 3 Grow Taller"
+        },
+        {
+          "title": "Unit 4 Let's Do It!"
+        },
+        {
+          "title": "Unit 5 How's the Weather?"
+        },
+        {
+          "title": "Unit 6 Tidy Up My Closet"
+        },
+        {
+          "title": "Unit 7 Let's Make a Call!"
+        },
+        {
+          "title": "Unit 8 The Best Place to Live"
+        },
+        {
+          "title": "Questions and Answers"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Learn Words in Chunks"
+        },
+        {
+          "title": "Unit 2 It's for Everybody"
+        },
+        {
+          "title": "Unit 3 Best Friends Forever"
+        },
+        {
+          "title": "Unit 4 Here Comes a Typhoon!"
+        },
+        {
+          "title": "Unit 5 A Trip to Harbin"
+        },
+        {
+          "title": "Unit 6 Space Travel"
+        },
+        {
+          "title": "Unit 7 Make a Bird Feeder"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 I Am Angry"
+        },
+        {
+          "title": "Unit 2 Talk lt Out"
+        },
+        {
+          "title": "Unit 3 Work lt Out Together"
+        },
+        {
+          "title": "Unit 4 Cat or Dog?"
+        },
+        {
+          "title": "Unit 5 Shop Smart"
+        },
+        {
+          "title": "Unit 6 Keep lt Green"
+        },
+        {
+          "title": "Unit 7 Play lt Safe"
+        }
+      ]
+    }
+  ]
+}
