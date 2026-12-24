@@ -1,0 +1,886 @@
+{
+  "schema": 1,
+  "stage": "高中",
+  "subject": "英语",
+  "curriculum": "外研版",
+  "name": "高中英语·外研版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 A New Start",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Exploring English",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Family Matters",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Friends Forever",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Into the Wild",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 At One with Nature",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Food for Thought",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Let's Celebrate!",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 On the Move",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Stage and Screen",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 On the Road",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Earth First",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Knowing Me, Knowing You",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Making a Difference",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The World of Science",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Amazing Art",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 What an Adventure!",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Disaster and Hope",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Laugh out Loud!",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Onwards and Upwards",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Faster, Higher, Stronger",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Meeting the Muse",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Revealing Nature",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Nurturing Nature",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Growing Up",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Improving Yourself",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Times Change！",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Breaking Boundaries",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 A delicate World",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Survival",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Face Values",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 A life's Work",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 War and Peace",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 A Glimpse of the Future",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Learning from Nature",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Nature in Words",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第四册",
+      "children": [
+        {
+          "title": "Unit 1 Looking Forwards",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Lessons in Life",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The World Meets China",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Everyday Economics",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Into the Unknown",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Space and Beyond",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas"
+            },
+            {
+              "title": "Using language"
+            },
+            {
+              "title": "Developing ideas"
+            },
+            {
+              "title": "Presenting ideas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
