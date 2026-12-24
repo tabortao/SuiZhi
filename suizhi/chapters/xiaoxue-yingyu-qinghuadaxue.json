@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "清华大学版",
+  "name": "小学英语·清华大学版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit One My English Class",
+          "children": [
+            {
+              "title": "Lesson1 Hello!"
+            },
+            {
+              "title": "Lesson2 How are You?"
+            },
+            {
+              "title": "Lesson3 Good Morning!"
+            },
+            {
+              "title": "Lesson4 Good Manners"
+            },
+            {
+              "title": "I Can Do It!"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Making Friends",
+          "children": [
+            {
+              "title": "Lesson5 Introducing Each Other"
+            },
+            {
+              "title": "Lesson6 Getting to Know Each Other"
+            },
+            {
+              "title": "Lesson7 Friends Go Together"
+            },
+            {
+              "title": "Lesson8 Introducing Friends"
+            },
+            {
+              "title": "Lesson9 Getting to Know Friends"
+            },
+            {
+              "title": "I Can Do It!"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three I Dream of ...",
+          "children": [
+            {
+              "title": "Lesson10 I Dream of Flying"
+            },
+            {
+              "title": "Lesson11 I Dream of Jumping"
+            },
+            {
+              "title": "Lesson12 I Dream of Driving"
+            },
+            {
+              "title": "Lesson13 I Dream of Swimming"
+            },
+            {
+              "title": "Lesson14 I Dream of Climbing"
+            },
+            {
+              "title": "I Can Do It!"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Special Days",
+          "children": [
+            {
+              "title": "Lesson15 Happy Teachers' Day!"
+            },
+            {
+              "title": "Lesson16 Happy National Day!"
+            },
+            {
+              "title": "Lesson17 Merry Christmas!"
+            },
+            {
+              "title": "Lesson18 Happy New Year!"
+            },
+            {
+              "title": "Lesson19 Happy Birthday!"
+            },
+            {
+              "title": "I Can Do It!"
+            }
+          ]
+        },
+        {
+          "title": "Fun Reading"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit One Spring Semester Begins",
+          "children": [
+            {
+              "title": "Lesson 1 Going Back to School"
+            },
+            {
+              "title": "Lesson 2 You Look Great!"
+            },
+            {
+              "title": "Lesson 3 Ready for the New Semester"
+            },
+            {
+              "title": "Lesson 4 Ready to Learn"
+            },
+            {
+              "title": "I Can Do It!"
+            }
+          ]
+        },
+        {
+          "title": "Unit Two Where do You Want to Go?",
+          "children": [
+            {
+              "title": "Lesson 5 I Want to Go to the Children's Park"
+            },
+            {
+              "title": "Lesson 6 I Want to Go to the City Zoo"
+            },
+            {
+              "title": "Lesson 7 I Want to Climb the Great Wall"
+            },
+            {
+              "title": "Lesson 8 I Want to Visit the Science Museum"
+            },
+            {
+              "title": "Lesson 9 Where are They Going?"
+            },
+            {
+              "title": "I Can Do It!"
+            }
+          ]
+        },
+        {
+          "title": "Unit Three Green Living",
+          "children": [
+            {
+              "title": "Lesson 10 Can I Have Your Small Bag?"
+            },
+            {
+              "title": "Lesson 11 It's Light Outside"
+            },
+            {
+              "title": "Lesson 12 Let's Make a Birthday Card"
+            },
+            {
+              "title": "Lesson 13 Let's Take the Bus"
+            },
+            {
+              "title": "Lesson 14 Let's Clean Up"
+            },
+            {
+              "title": "I Can Do It!"
+            }
+          ]
+        },
+        {
+          "title": "Unit Four Habits and Rules",
+          "children": [
+            {
+              "title": "Lesson 15 I Go to Bed Early"
+            },
+            {
+              "title": "Lesson 16 My Desk is Clean and Tidy"
+            },
+            {
+              "title": "Lesson 17 Don't Cross Now"
+            },
+            {
+              "title": "Lesson 18 I Pick Up Trash"
+            },
+            {
+              "title": "Lesson 19 I Wait for My Turn"
+            },
+            {
+              "title": "I Can Do It!"
+            }
+          ]
+        },
+        {
+          "title": "Fun Reading"
+        }
+      ]
+    }
+  ]
+}
