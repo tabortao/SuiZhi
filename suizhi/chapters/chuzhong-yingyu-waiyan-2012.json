@@ -1,0 +1,1149 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "外研版（2012）",
+  "name": "初中英语·外研版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Starter Module 1 My teacher and my friends",
+          "children": [
+            {
+              "title": "Unit 1 Good morning，Miss Zhou."
+            },
+            {
+              "title": "Unit 2 Good morning. I'm Chen Zhong."
+            },
+            {
+              "title": "Unit 3 This is my friend."
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Starter Module 2 My English lesson",
+          "children": [
+            {
+              "title": "Unit 1 Open your book."
+            },
+            {
+              "title": "Unit 2 What's your number?"
+            },
+            {
+              "title": "Unit 3 I'm twelve."
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Starter Module 3 My English book",
+          "children": [
+            {
+              "title": "Unit 1 What's this in English?"
+            },
+            {
+              "title": "Unit 2 Can you help me, please?"
+            },
+            {
+              "title": "Unit 3 What colour is it?"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Starter Module 4 My everyday life",
+          "children": [
+            {
+              "title": "Unit 1 What day is it today?"
+            },
+            {
+              "title": "Unit 2 What's the weather like?"
+            },
+            {
+              "title": "Unit 3 What's your favourite sport?"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 1 My classmates",
+          "children": [
+            {
+              "title": "Unit 1 Nice to meet you."
+            },
+            {
+              "title": "Unit 2 I'm Wang Lingling and I'm thirteen years old."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My family",
+          "children": [
+            {
+              "title": "Unit 1 Is this your mum?"
+            },
+            {
+              "title": "Unit 2 These are my parents."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 My school",
+          "children": [
+            {
+              "title": "Unit 1 There are thirty students in my class."
+            },
+            {
+              "title": "Unit 2 The library is on the left of the playground."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Healthy food",
+          "children": [
+            {
+              "title": "Unit 1 We've got lots of apples."
+            },
+            {
+              "title": "Unit 2 Is your food and drink healthy?"
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 My school day",
+          "children": [
+            {
+              "title": "Unit 1 I love history."
+            },
+            {
+              "title": "Unit 2 We start work at nine o'clock."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Revision module A"
+        },
+        {
+          "title": "Module 6 A trip to the zoo",
+          "children": [
+            {
+              "title": "Unit 1 Does it eat meat?"
+            },
+            {
+              "title": "Unit 2 The tiger lives in Asia."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 Computers",
+          "children": [
+            {
+              "title": "Unit 1 How do I write my homework on the computer?"
+            },
+            {
+              "title": "Unit 2 When do you use a computer?"
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 8 Choosing presents",
+          "children": [
+            {
+              "title": "Unit 1 I always like birthday parties."
+            },
+            {
+              "title": "Unit 2 She often goes to concerts."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 9 People and places",
+          "children": [
+            {
+              "title": "Unit 1 We're enjoying the school trip a lot."
+            },
+            {
+              "title": "Unit 2 They're waiting for buses or trains."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 10 Spring Festival",
+          "children": [
+            {
+              "title": "Unit 1 Are you getting ready for Spring Festival?"
+            },
+            {
+              "title": "Unit 2 My mother's cleaning our house and sweeping away bad luck."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Revision module B"
+        },
+        {
+          "title": "综合复习与测试"
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Module 1 Lost and found",
+          "children": [
+            {
+              "title": "Unit 1 Whose bag is this?"
+            },
+            {
+              "title": "Unit 2 Are they yours?"
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 What can you do?",
+          "children": [
+            {
+              "title": "Unit 1 I can play the piano."
+            },
+            {
+              "title": "Unit 2 I can run really fast."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Making plans",
+          "children": [
+            {
+              "title": "Unit 1 What are you going to do at the weekend?"
+            },
+            {
+              "title": "Unit 2 We're going to cheer the players."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Life in the future",
+          "children": [
+            {
+              "title": "Unit 1 Everyone will study at home."
+            },
+            {
+              "title": "Unit 2 Every family will have a small plane."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Shopping",
+          "children": [
+            {
+              "title": "Unit 1 What can I do for you?"
+            },
+            {
+              "title": "Unit 2 You can buy everything on the Internet."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Around town",
+          "children": [
+            {
+              "title": "Unit 1 Could you tell me how to get to the National Stadium?"
+            },
+            {
+              "title": "Unit 2 The London Eye is on your right."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Revision module A"
+        },
+        {
+          "title": "Module 7 My past life",
+          "children": [
+            {
+              "title": "Unit 1 I was born in a small village."
+            },
+            {
+              "title": "Unit 2 I was born in Quincy."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 8 Story time",
+          "children": [
+            {
+              "title": "Unit 1 Once upon a time…"
+            },
+            {
+              "title": "Unit 2 Goldilocks hurried out of the house."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 9 Life history",
+          "children": [
+            {
+              "title": "Unit 1 He left school and began work at the age of twelve."
+            },
+            {
+              "title": "Unit 2 He decided to be an actor."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 10 A holiday journey",
+          "children": [
+            {
+              "title": "Unit 1 What did you do?"
+            },
+            {
+              "title": "Unit 2 This morning we took a walk."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 11 Body language",
+          "children": [
+            {
+              "title": "Unit 1 They touch noses!"
+            },
+            {
+              "title": "Unit 2 Here are some ways to welcome them."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 12 Western music",
+          "children": [
+            {
+              "title": "Unit 1 It's so beautiful！"
+            },
+            {
+              "title": "Unit 2 Vienna is the centre of European classical music."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Revision module B"
+        },
+        {
+          "title": "综合复习与测试"
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Module 1 How to learn English",
+          "children": [
+            {
+              "title": "Unit 1 Let's try to speak English as much as possible."
+            },
+            {
+              "title": "Unit 2 You should smile at her!"
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 My home town and my country",
+          "children": [
+            {
+              "title": "Unit 1 It's taller than many other buildings."
+            },
+            {
+              "title": "Unit 2 Cambridge is a beautiful city in the east of England."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Sports",
+          "children": [
+            {
+              "title": "Unit 1 Nothing is more enjoyable than playing tennis."
+            },
+            {
+              "title": "Unit 2 This year we are training more carefully."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Planes, ships and trains",
+          "children": [
+            {
+              "title": "Unit 1 He lives the farthest from school."
+            },
+            {
+              "title": "Unit 2 What is the best way to travel?"
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Lao She Teahouse",
+          "children": [
+            {
+              "title": "Unit 1 I wanted to see the Beijing Opera."
+            },
+            {
+              "title": "Unit 2 It describes the changes in Chinese society."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Animals in danger",
+          "children": [
+            {
+              "title": "Unit 1 It allows people to get closer to them."
+            },
+            {
+              "title": "Unit 2 The WWF is working hard to save them all."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Revision module A"
+        },
+        {
+          "title": "Module 7 A famous story",
+          "children": [
+            {
+              "title": "Unit 1 Alice was sitting with her sister by the river."
+            },
+            {
+              "title": "Unit 2 She was thinking about her cat."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 8 Accidents",
+          "children": [
+            {
+              "title": "Unit 1 While the lights were changing to red, a car suddenly appeared."
+            },
+            {
+              "title": "Unit 2 I was trying to pick it up when it bit me again."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 9 Population",
+          "children": [
+            {
+              "title": "Unit 1 The world's population was about 7.8 billion in 2020."
+            },
+            {
+              "title": "Unit 2 Arnwick was a city with 200,000 people."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 10 The weather",
+          "children": [
+            {
+              "title": "Unit 1 It might snow."
+            },
+            {
+              "title": "Unit 2 The weather is fine all year round."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 11 Way of life",
+          "children": [
+            {
+              "title": "Unit 1 In China, we open a gift later."
+            },
+            {
+              "title": "Unit 2 In England, you usually drink tea with milk."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Module 12 Help",
+          "children": [
+            {
+              "title": "Unit 1 What should we do before help arrives?"
+            },
+            {
+              "title": "Unit 2 Stay away from windows and heavy furniture."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Revision module B"
+        },
+        {
+          "title": "综合复习与测试"
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Module 1 Feelings and impressions",
+          "children": [
+            {
+              "title": "Unit 1 It smells delicious."
+            },
+            {
+              "title": "Unit 2 I feel nervous when I speak Chinese."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Experiences",
+          "children": [
+            {
+              "title": "Unit 1 I've also entered lots of speaking competitions."
+            },
+            {
+              "title": "Unit 2 They have seen the Pyramids."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Journey to space",
+          "children": [
+            {
+              "title": "Unit 1 Has it arrived yet?"
+            },
+            {
+              "title": "Unit 2 We have not found life on any other planets yet."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Seeing the doctor",
+          "children": [
+            {
+              "title": "Unit 1 I haven't done much exercise since I got my computer."
+            },
+            {
+              "title": "Unit 2 We have played football for a year now."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Cartoons",
+          "children": [
+            {
+              "title": "Unit 1 It's time to watch a cartoon."
+            },
+            {
+              "title": "Unit 2 Tintin has been popular for over eighty years."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Revision module A"
+        },
+        {
+          "title": "Module 6 Hobbies",
+          "children": [
+            {
+              "title": "Unit 1 Do you collect anything?"
+            },
+            {
+              "title": "Unit 2 Hobbies can make you grow as a person."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 Summer in Los Angeles",
+          "children": [
+            {
+              "title": "Unit 1 Please write to me and send me some photos!"
+            },
+            {
+              "title": "Unit 2 Fill out our form and come to learn English in Los Angeles!"
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 8 Time off",
+          "children": [
+            {
+              "title": "Unit 1 I can hardly believe we're in the city centre."
+            },
+            {
+              "title": "Unit 2 We thought somebody was moving about."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 9 Friendship",
+          "children": [
+            {
+              "title": "Unit 1 Could I ask if you've mentioned this to her?"
+            },
+            {
+              "title": "Unit 2 I believe that the world is what you think it is."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 10 On the radio",
+          "children": [
+            {
+              "title": "Unit 1 I hope that you can join us one day."
+            },
+            {
+              "title": "Unit 2 It seemed that they were speaking to me in person."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Revision module B"
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Module 1 Wonders of the world",
+          "children": [
+            {
+              "title": "Unit 1 It's more than 2,000 years old."
+            },
+            {
+              "title": "Unit 2 The Grand Canyon was not just big."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Public holidays",
+          "children": [
+            {
+              "title": "Unit 1 My family always go somewhere interesting as soon as the holiday begins."
+            },
+            {
+              "title": "Unit 2 We have celebrated the festival since the first pioneers arrived in America."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Heroes",
+          "children": [
+            {
+              "title": "Unit 1 His work helped feed millions of people a year, so he was a true hero."
+            },
+            {
+              "title": "Unit 2 There were few doctors，so he had to work very hard on his own."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Home alone",
+          "children": [
+            {
+              "title": "Unit 1 I can look after myself，although it won't be easy for me."
+            },
+            {
+              "title": "Unit 2 I became so bored with their orders that I wished they would leave me alone."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 5 Museums",
+          "children": [
+            {
+              "title": "Unit 1 Don't cross that rope!"
+            },
+            {
+              "title": "Unit 2 If you ever go to London，make sure you visit the Science Museum."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Problems",
+          "children": [
+            {
+              "title": "Unit 1 If I start after dinner，I'll finish it before I go to bed."
+            },
+            {
+              "title": "Unit 2 If you tell him the truth now，you will show that you are honest."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Revision module A"
+        },
+        {
+          "title": "Module 7 Great books",
+          "children": [
+            {
+              "title": "Unit 1 We're still influenced by Confucius's ideas."
+            },
+            {
+              "title": "Unit 2 It is still read and loved."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 8 Sports life",
+          "children": [
+            {
+              "title": "Unit 1 Daming wasn't chosen for the team last time."
+            },
+            {
+              "title": "Unit 2 He was invited to competitions around the world."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 9 Great inventions",
+          "children": [
+            {
+              "title": "Unit 1 Will computers be used more than books in the future?"
+            },
+            {
+              "title": "Unit 2 Will books be replaced by the Internet?"
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 10 Australia",
+          "children": [
+            {
+              "title": "Unit 1 I have some photos that I took in Australia last year."
+            },
+            {
+              "title": "Unit 2 The game that they like most is Australian football."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 11 Photos",
+          "children": [
+            {
+              "title": "Unit 1 He's the boy who won the photo competition last year!"
+            },
+            {
+              "title": "Unit 2 The photo which we liked best was taken by Zhao Min."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 12 Save our world",
+          "children": [
+            {
+              "title": "Unit 1 If everyone starts to do something，the world will be saved."
+            },
+            {
+              "title": "Unit 2 Repeat these three words daily：reduce, reuse and recycle."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            },
+            {
+              "title": "本模块复习与测试"
+            }
+          ]
+        },
+        {
+          "title": "Revision module B"
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Module 1 Travel",
+          "children": [
+            {
+              "title": "Unit 1 We toured the city by bus and by taxi."
+            },
+            {
+              "title": "Unit 2 It's a long story."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Education",
+          "children": [
+            {
+              "title": "Unit 1 They don't sit in rows."
+            },
+            {
+              "title": "Unit 2 What do I like best about school?"
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Life now and then",
+          "children": [
+            {
+              "title": "Unit 1 They sometimes work harder."
+            },
+            {
+              "title": "Unit 2 I think life is better today."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Rules and suggestions",
+          "children": [
+            {
+              "title": "Unit 1 You must be careful of falling stones."
+            },
+            {
+              "title": "Unit 2 We must keep the camp clean."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Revision module A"
+        },
+        {
+          "title": "Module 5 Look after yourself",
+          "children": [
+            {
+              "title": "Unit 1 We'd better get you to hospital."
+            },
+            {
+              "title": "Unit 2 Get off the sofa!"
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 6 Eating together",
+          "children": [
+            {
+              "title": "Unit 1 When is the school-leavers' party?"
+            },
+            {
+              "title": "Unit 2 Knives and forks are used for most Western food."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 7 English for you and me",
+          "children": [
+            {
+              "title": "Unit 1 Have you ever been to an English corner?"
+            },
+            {
+              "title": "Unit 2 We all own English."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Module 8 My future life",
+          "children": [
+            {
+              "title": "Unit 1 Here's to our friendship !"
+            },
+            {
+              "title": "Unit 2 I know that you will be better at maths."
+            },
+            {
+              "title": "Unit 3 Language in use"
+            }
+          ]
+        },
+        {
+          "title": "Revision module B"
+        }
+      ]
+    }
+  ]
+}
