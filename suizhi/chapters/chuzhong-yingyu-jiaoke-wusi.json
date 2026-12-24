@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "教科版（五四学制）",
+  "name": "初中英语·教科版（五四学制）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Welcome to junior high"
+        },
+        {
+          "title": "Unit 2 We are family"
+        },
+        {
+          "title": "Unit 3 That's life!"
+        },
+        {
+          "title": "Unit 4 School is great"
+        },
+        {
+          "title": "Unit 5 You are what you eat"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 What's your style?"
+        },
+        {
+          "title": "Unit 2 Sports for life"
+        },
+        {
+          "title": "Unit 3 Amazing animals"
+        },
+        {
+          "title": "Unit 4 Lost and found"
+        },
+        {
+          "title": "Unit 5 Summer fun"
+        }
+      ]
+    },
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 That's entertainment!"
+        },
+        {
+          "title": "Unit 2 Making history"
+        },
+        {
+          "title": "Unit 3 What's the story?"
+        },
+        {
+          "title": "Unit 4 The best things in life are free"
+        },
+        {
+          "title": "Unit 5 Amazing homes"
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Back to school"
+        },
+        {
+          "title": "Unit 2 Get connected"
+        },
+        {
+          "title": "Unit 3 Hidden dangers"
+        },
+        {
+          "title": "Unit 4 Be inspired"
+        },
+        {
+          "title": "Unit 5 Food for thought"
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What is art?"
+        },
+        {
+          "title": "Unit 2 Spread the word!"
+        },
+        {
+          "title": "Unit 3 Healthy body, healthy mind"
+        },
+        {
+          "title": "Unit 4 Technology matters"
+        },
+        {
+          "title": "Unit 5 A world of celebration"
+        }
+      ]
+    },
+    {
+      "title": "九年级全一册",
+      "children": [
+        {
+          "title": "Unit 1 High flyers"
+        },
+        {
+          "title": "Unit 2 Everything changes"
+        },
+        {
+          "title": "Unit 3 No limits"
+        },
+        {
+          "title": "Unit 4 Wonderful world"
+        },
+        {
+          "title": "Unit 5 Joyful journey"
+        },
+        {
+          "title": "Unit 6 Keep calm!"
+        }
+      ]
+    }
+  ]
+}
