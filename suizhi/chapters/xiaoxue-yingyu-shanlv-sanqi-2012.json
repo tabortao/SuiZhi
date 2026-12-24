@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "陕旅版（三起）（2012）",
+  "name": "小学英语·陕旅版（三起）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello!"
+        },
+        {
+          "title": "Unit 2 How Are You?"
+        },
+        {
+          "title": "Unit3 Good Morning!"
+        },
+        {
+          "title": "Unit 4 What's This?"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 5 I Have a Bag"
+        },
+        {
+          "title": "Unit 6 Look at My Toys!"
+        },
+        {
+          "title": "Unit 7 Are These Bears?"
+        },
+        {
+          "title": "Unit 8 What Color Is It?"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My Body"
+        },
+        {
+          "title": "Unit 2 My Family"
+        },
+        {
+          "title": "Unit 3 How Do You Come to School?"
+        },
+        {
+          "title": "Unit 4 Whose Coat Is This?"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 5 Do You Like Candies?"
+        },
+        {
+          "title": "Unit 6 Where Is My Eraser?"
+        },
+        {
+          "title": "Unit 7 There Is a TV in the Classroom"
+        },
+        {
+          "title": "Unit 8 The Ruler Is Long"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What Is Your Father?"
+        },
+        {
+          "title": "Unit  2 What Do They Have on the Farm?"
+        },
+        {
+          "title": "Unit  3 What's for Breakfast?"
+        },
+        {
+          "title": "Unit  4 When Do You Have Classes?"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit  5 Our School"
+        },
+        {
+          "title": "Unit  6 What Subjects Do They Have This Morning?"
+        },
+        {
+          "title": "Unit  7 It's Tuesday"
+        },
+        {
+          "title": "Unit  8 Boys Like to Play Ball"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Our New House"
+        },
+        {
+          "title": "Unit 2 I'm Cooking in the Kitchen"
+        },
+        {
+          "title": "Unit 3 Is it Snowing?"
+        },
+        {
+          "title": "Unit 4 What Do You Do on Saturday?"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 5 Where Are You Going?"
+        },
+        {
+          "title": "Unit 6 Today Is Her Birthday"
+        },
+        {
+          "title": "Unit 7 Be Careful!"
+        },
+        {
+          "title": "Unit 8 What Can You Do?"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Get Up on Time!"
+        },
+        {
+          "title": "Unit 2 Be Helpful at Home!"
+        },
+        {
+          "title": "Unit 3 What's Your Favorite Food?"
+        },
+        {
+          "title": "Unit 4 At Table"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 5 Can You Tell Me the Way to the Supermarket?"
+        },
+        {
+          "title": "Unit 6 How Much Is It?"
+        },
+        {
+          "title": "Unit 7 She Looks Tall and Thin"
+        },
+        {
+          "title": "Unit 8 Where Are You from?"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 How Are You Feeling Now?"
+        },
+        {
+          "title": "Unit 2 Spring Is Coming!"
+        },
+        {
+          "title": "Unit 3 Spring Begins from March"
+        },
+        {
+          "title": "Unit 4 He Lives in a Village"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 5 What's the Weather like Today?"
+        },
+        {
+          "title": "Unit 6 My Holiday"
+        },
+        {
+          "title": "Unit 7 I Have a Headache"
+        },
+        {
+          "title": "Unit 8 Have a Good Habit!"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 It's Time to Play the Violin"
+        },
+        {
+          "title": "Unit 2 I'm Healthy"
+        },
+        {
+          "title": "Unit 3 Care for the Earth"
+        },
+        {
+          "title": "Unit 4 Let's Go on a Picnic"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 5 It Was Here Just Now"
+        },
+        {
+          "title": "Unit 6 What Did You Do Last Weekend?"
+        },
+        {
+          "title": "Unit 7 I Had a Good Time"
+        },
+        {
+          "title": "Unit 8 New Year's Party"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 May I Speak to Kitty?"
+        },
+        {
+          "title": "Unit 2 What Would You Like?"
+        },
+        {
+          "title": "Unit 3 Who's That Man?"
+        },
+        {
+          "title": "Unit 4 At the Sports Meeting"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Unit 5 What Is He like?"
+        },
+        {
+          "title": "Unit 6 A School Sale"
+        },
+        {
+          "title": "Unit 7 Shanghai Is in the Southeast of China"
+        },
+        {
+          "title": "Unit 8 What's Your Dream?"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    }
+  ]
+}
