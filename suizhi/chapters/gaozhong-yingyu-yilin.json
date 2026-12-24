@@ -1,0 +1,1111 @@
+{
+  "schema": 1,
+  "stage": "高中",
+  "subject": "英语",
+  "curriculum": "译林版",
+  "name": "高中英语·译林版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Back to School",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Let's Talk Teens",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Getting Along with Others",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Looking Good,Feeling Good",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Workbook",
+          "children": [
+            {
+              "title": "Unit 1 Back to school"
+            },
+            {
+              "title": "Unit 2 Let's talk teens"
+            },
+            {
+              "title": "Unit 3 Getting along with others"
+            },
+            {
+              "title": "Unit 4 Looking good, feeling good"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Lights,Camera,Action!",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Be Sporty,Be Healthy",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Festivals and Customs",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Exploring Literature",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Workbook",
+          "children": [
+            {
+              "title": "Unit 1 Lights, camera, action!"
+            },
+            {
+              "title": "Unit 2 Be sporty, be healthy"
+            },
+            {
+              "title": "Unit 3 Festivals and customs"
+            },
+            {
+              "title": "Unit 4 Exploring literature"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Nature in the Balance",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Natural Disasters",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The world Online",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Scientists Who Changed the World",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Workbook",
+          "children": [
+            {
+              "title": "Unit 1 Nature in the balance"
+            },
+            {
+              "title": "Unit 2 Natural disasters"
+            },
+            {
+              "title": "Unit 3 The world online"
+            },
+            {
+              "title": "Unit 4 Scientists who changed the world"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Food Matters",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 The Universal Language",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The Art of Painting",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Exploring Poetry",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Workbook",
+          "children": [
+            {
+              "title": "Unit 1 Food matters"
+            },
+            {
+              "title": "Unit 2 The universal language"
+            },
+            {
+              "title": "Unit 3 The art of painting"
+            },
+            {
+              "title": "Unit 4 Exploring poetry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 The Mass Media",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Sports Culture",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Fit for Life",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Living with Technology",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Workbook",
+          "children": [
+            {
+              "title": "Unit 1 The mass media"
+            },
+            {
+              "title": "Unit 2 Sports culture"
+            },
+            {
+              "title": "Unit 3 Fit for life"
+            },
+            {
+              "title": "Unit 4 Living with technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Wish You were Here",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Out of This World",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Back to the Past",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Protecting Our Heritage Sites",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Workbook",
+          "children": [
+            {
+              "title": "Unit 1 Wish you were here"
+            },
+            {
+              "title": "Unit 2 Out of this world"
+            },
+            {
+              "title": "Unit 3 Back to the past"
+            },
+            {
+              "title": "Unit 4 Protecting our heritage sites"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第四册",
+      "children": [
+        {
+          "title": "Unit 1 Honesty and responsibility",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Understanding each other",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Careers and skills",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Never too old to learn",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and usage"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Workbook",
+          "children": [
+            {
+              "title": "Unit 1 Honesty and responsibility"
+            },
+            {
+              "title": "Unit 2 Understanding each other"
+            },
+            {
+              "title": "Unit 3 Careers and skills"
+            },
+            {
+              "title": "Unit 4 Never too old to learn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Our living planet",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and composition"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Working the land",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and composition"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 On the move",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and composition"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Fun with Science",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and composition"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Beware and take care",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and composition"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Building the future",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and composition"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Helping people",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and composition"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Law and order",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar and composition"
+            },
+            {
+              "title": "Integrated skills"
+            },
+            {
+              "title": "Extended reading"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Assessment"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
