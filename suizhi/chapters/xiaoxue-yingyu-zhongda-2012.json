@@ -1,0 +1,715 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "重大版（2012）",
+  "name": "小学英语·重大版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello, Miss Liu!",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Look, a Ball!",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 What's Your Number?",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 What Colour Is It?",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 It's a Lemon",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Happy New Year!",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Who's This Boy?",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 I Have a New Toy",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 This Is My Father",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Put on Your Clothes",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Have a Drink",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Let's Play Football",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 How Many New Books Do You Have?",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 He Has a Funny Face",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Wash Your Hands First",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Where Is Lucy From?",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Those Are Pandas",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 It's Time for PE Class",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Where Is My Pencil Box?",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Welcome to Our Farm",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 There Is a Cake on the Table",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Whose Cap Is This?",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 When Is the Tiger Show?",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 How's the Weather Today?",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Days of a Week",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Our Favourite Sports",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 At the Table",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Our Houses",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Our New Rooms",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Good Helpers",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 At Home",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Seasons of a Year",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Our School",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 At the Shop",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Our Teachers",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Months of a Year",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Our Hobbies",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Around Our City",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Our Holiday Plans",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Our Winter Holidays",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 A Terrible Day",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Public Rules",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 The Water Journey",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Our Dreams",
+          "children": [
+            {
+              "title": "Lesson One"
+            },
+            {
+              "title": "Lesson Two"
+            },
+            {
+              "title": "Lesson Three"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    }
+  ]
+}
