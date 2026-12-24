@@ -1,0 +1,339 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "湘鲁版（2012）",
+  "name": "小学英语·湘鲁版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Nice to meet you!"
+        },
+        {
+          "title": "Unit 2 Let's play a game!"
+        },
+        {
+          "title": "Unit 3 It has two big eyes."
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Is this your pen?"
+        },
+        {
+          "title": "Unit 5 Where is your book?"
+        },
+        {
+          "title": "Unit 6 How many apples?"
+        },
+        {
+          "title": "Review2"
+        },
+        {
+          "title": "Unit 7 How old are you?"
+        },
+        {
+          "title": "Unit 8 I like PE!"
+        },
+        {
+          "title": "Unit 9 This is my fish."
+        },
+        {
+          "title": "Review 3"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Welcome back!"
+        },
+        {
+          "title": "Unit 2 She is a new pupil."
+        },
+        {
+          "title": "Unit 3 I like running."
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 What's your favourite food?"
+        },
+        {
+          "title": "Unit 5 Pass me the milk,please!"
+        },
+        {
+          "title": "Unit 6 Let's draw a panda!"
+        },
+        {
+          "title": "Review 2"
+        },
+        {
+          "title": "Unit 7 Where are you!"
+        },
+        {
+          "title": "Unit 8 Do you have a pet?"
+        },
+        {
+          "title": "Unit 9 Let's go to the zoo!"
+        },
+        {
+          "title": "Review 3"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What can you see?"
+        },
+        {
+          "title": "Unit 2 May I use your crayon?"
+        },
+        {
+          "title": "Unit 3 I can run fast!"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 Let's have some fruit"
+        },
+        {
+          "title": "Unit 5 What would you like?"
+        },
+        {
+          "title": "Unit 6 May I help you?"
+        },
+        {
+          "title": "Review 2"
+        },
+        {
+          "title": "Unit 7 What time is it?"
+        },
+        {
+          "title": "Unit 8 Where are you from?"
+        },
+        {
+          "title": "Unit 9 What are you doing?"
+        },
+        {
+          "title": "Review 3"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 What do we need?"
+        },
+        {
+          "title": "Unit 2 There are many flowers."
+        },
+        {
+          "title": "Unit 3  They are playing."
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 4 What's the weather like?"
+        },
+        {
+          "title": "Unit 5 What do you do on Saturdays?"
+        },
+        {
+          "title": "Unit 6 Where are you going?"
+        },
+        {
+          "title": "Review 2"
+        },
+        {
+          "title": "Unit 7 Does she like toys?"
+        },
+        {
+          "title": "Unit 8 How much is it?"
+        },
+        {
+          "title": "Unit 9 What are you going to do this summer?"
+        },
+        {
+          "title": "Review 3"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 There is a big music room."
+        },
+        {
+          "title": "Unit 2 Where is the library?"
+        },
+        {
+          "title": "Unit 3 She has long hair."
+        },
+        {
+          "title": "Unit 4 Whose toy is this?"
+        },
+        {
+          "title": "Unit 5 What do you usually do?"
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 6  I often walk to school."
+        },
+        {
+          "title": "Unit 7 I want to be a doctor."
+        },
+        {
+          "title": "Unit 8 What does your father do?"
+        },
+        {
+          "title": "Unit 9 Merry Christmas!"
+        },
+        {
+          "title": "Unit 10 The Spring Festival is coming!"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 What subjects do you study?"
+        },
+        {
+          "title": "Unit 2 We have Art in the art room."
+        },
+        {
+          "title": "Unit 3 What time do you usually go to school?"
+        },
+        {
+          "title": "Unit 4 There is homework time."
+        },
+        {
+          "title": "Unit 5 You must come to school on time."
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 6 Is this a shopping centre?"
+        },
+        {
+          "title": "Unit 7 Everyone has something to do."
+        },
+        {
+          "title": "Unit 8 I will study the moon."
+        },
+        {
+          "title": "Unit 9 What do you want to do?"
+        },
+        {
+          "title": "Unit 10 It's one of the famous mountains in China."
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Who is Cousin Harry ?"
+        },
+        {
+          "title": "Unit 2 We are in the east of the city."
+        },
+        {
+          "title": "Unit 3 What's in the sports shop?"
+        },
+        {
+          "title": "Unit 4 It's like an English salad."
+        },
+        {
+          "title": "Unit 5 I hurt my knee."
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 6 I am ill today."
+        },
+        {
+          "title": "Unit 7 I'm good at sports."
+        },
+        {
+          "title": "Unit 8 Do you enjoy playing tennis?"
+        },
+        {
+          "title": "Unit 9 When is your birthday?"
+        },
+        {
+          "title": "Unit 10 What's your favourite month?"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 There are four seasons in a year."
+        },
+        {
+          "title": "Unit 2 Is she your mum's favourite singer?"
+        },
+        {
+          "title": "Unit 3 Who was she?"
+        },
+        {
+          "title": "Unit 4 We went on a science field trip"
+        },
+        {
+          "title": "Unit 5 We are going to learn about Chinese festivals."
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 6 I danced on Children's Day last year."
+        },
+        {
+          "title": "Unit 7 Can you see the lightning?"
+        },
+        {
+          "title": "Unit 8 We will be in a junior middle school"
+        },
+        {
+          "title": "Unit 9  China is a great country!"
+        },
+        {
+          "title": "Unit 10 Goodbye to all our friends"
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    }
+  ]
+}
