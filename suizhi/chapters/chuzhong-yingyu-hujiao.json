@@ -1,0 +1,2065 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "沪教版",
+  "name": "初中英语·沪教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Friendship",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 School life",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The seasons",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 The Earth",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Off to space",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Travelling around Asia",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Fun after school",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Collecting as a hobby",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 People around us",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Travelling around the world",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Trees and us",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Our animal friends",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Water is life",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Electricity everywhere",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Role models of our time",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Follow your interests",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Look it up!",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Amazing numbers",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Our digital lives",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Inventions",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Going on an exchange trip",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Wisdom counts",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 The secret of memory",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Pets and us",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Helping those in need",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Body language",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Comics and animation",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Arts and heritage",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Saving animals in danger",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Learning by doing",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Space exploration",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Imagine that!",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Great people",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Great ideas",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Family traditions",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 A better me",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 My time, my joy",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Food and health",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Reading Mark Twain",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 The power of love",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Sport and sportsmanship",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Finding balance in life",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Protecting the environment",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Natural disasters",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Great explorers and explorations",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Experiencing different cultures",
+          "children": [
+            {
+              "title": "Section 1 Experiencing and understanding language",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Listening"
+                }
+              ]
+            },
+            {
+              "title": "Section 2 Exploring and applying rules (Grammar)"
+            },
+            {
+              "title": "Section 3 Expressing and communicating ideas",
+              "children": [
+                {
+                  "title": "Speaking"
+                },
+                {
+                  "title": "Writing"
+                }
+              ]
+            },
+            {
+              "title": "Section 4 Extending and developing competencies",
+              "children": [
+                {
+                  "title": "Focusing on culture"
+                },
+                {
+                  "title": "Cross-curricular connection"
+                }
+              ]
+            },
+            {
+              "title": "Checking your progress (Project)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
