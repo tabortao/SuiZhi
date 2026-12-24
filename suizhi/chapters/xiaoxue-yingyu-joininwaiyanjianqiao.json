@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "Join in 外研剑桥英语",
+  "name": "小学英语·Join in 外研剑桥英语",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Welcome unit Let's begin!"
+        },
+        {
+          "title": "Unit 1 Hello, hello!"
+        },
+        {
+          "title": "Unit 2 Colourful world"
+        },
+        {
+          "title": "Unit 3 Numbers are fun!"
+        },
+        {
+          "title": "Unit 4 My school things"
+        },
+        {
+          "title": "Unit 5 In my classroom"
+        },
+        {
+          "title": "Unit 6 Meet my family"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 All about feelings"
+        },
+        {
+          "title": "Unit 2 Know your body"
+        },
+        {
+          "title": "Unit 3 Looking good!"
+        },
+        {
+          "title": "Unit 4 Rain or sun, it's fun"
+        },
+        {
+          "title": "Unit 5 Days of the week"
+        },
+        {
+          "title": "Unit 6 Time to eat!"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 I love sports!"
+        },
+        {
+          "title": "Unit 2 In town"
+        },
+        {
+          "title": "Unit 3 Cool jobs"
+        },
+        {
+          "title": "Unit 4 Let's shop!"
+        },
+        {
+          "title": "Unit 5 Shapes are fun!"
+        },
+        {
+          "title": "Unit 6 Our animal friends"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Around the clock"
+        },
+        {
+          "title": "Unit 2 All year round"
+        },
+        {
+          "title": "Unit 3 That's my room"
+        },
+        {
+          "title": "Unit 4 Friends for life"
+        },
+        {
+          "title": "Unit 5 A great day out"
+        },
+        {
+          "title": "Unit 6 Fun times"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 My school is cool"
+        },
+        {
+          "title": "Unit 2 School activities are fun!"
+        },
+        {
+          "title": "Unit 3 The ice world"
+        },
+        {
+          "title": "Unit 4 I love the sea!"
+        },
+        {
+          "title": "Unit 5 Work it out!"
+        },
+        {
+          "title": "Unit 6 Big days"
+        },
+        {
+          "title": "More activities"
+        },
+        {
+          "title": "Plays"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Good food, good health"
+        },
+        {
+          "title": "Unit 2 Let's travel!"
+        },
+        {
+          "title": "Unit 3 Call of the wild"
+        },
+        {
+          "title": "Unit 4 Time flies!"
+        },
+        {
+          "title": "Unit 5 Powerful earth"
+        },
+        {
+          "title": "Unit 6 Winter fun"
+        },
+        {
+          "title": "More activities"
+        },
+        {
+          "title": "Plays"
+        }
+      ]
+    }
+  ]
+}
