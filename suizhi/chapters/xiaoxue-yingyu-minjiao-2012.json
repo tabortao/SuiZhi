@@ -1,0 +1,995 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "闽教版（2012）",
+  "name": "小学英语·闽教版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Greetings",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Numbers",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Age and Phone Numbers",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 My Family",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Colors",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 School Things",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 The New Year",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Birthday",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Ability",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Food",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Time",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Parts of the Body",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Clothes (1)",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Clothes (2)",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Children's Day",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Our Classroom",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Our School",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Numbers and Animals",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Numbers and Time",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Daily Activities",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Meals",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Christmas",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8  The Spring Festival",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Days of the Week",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Cleaning Day",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 School Subjects",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Transportation",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Shopping",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Weather",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Seasons",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Summer Vacation",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Meeting New Friends",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Teachers' Day",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Planning a Trip",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Weekend Activities",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Months of the Year",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6  Asking the Way",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Making Phone Calls",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 My Friends",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Winter Vacation",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 A Visit to the Zoo",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Zhong Nanshan",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 A Spring Outing",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Sports Day",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Feelings",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Tall Buildings",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Dates of the Month",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The Olympic Games",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Physical Exercises",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Food and Health",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Buying New Clothes",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Housework",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 An Unusual Day",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Thanksgiving",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 The Universe",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Winter Activities",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Helping Each Other",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Seeing a Doctor",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Mother's Day",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 1"
+        },
+        {
+          "title": "Unit 5 Occupation",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Dream Job",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 A Visit to a Middle School",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Farewell",
+          "children": [
+            {
+              "title": "Part A"
+            },
+            {
+              "title": "Part B"
+            },
+            {
+              "title": "Part C"
+            }
+          ]
+        },
+        {
+          "title": "Review 2"
+        }
+      ]
+    }
+  ]
+}
