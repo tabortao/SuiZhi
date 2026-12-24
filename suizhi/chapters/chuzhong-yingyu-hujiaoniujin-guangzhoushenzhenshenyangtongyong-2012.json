@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "沪教牛津版（广州深圳沈阳通用）（2012）",
+  "name": "初中英语·沪教牛津版（广州深圳沈阳通用）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Module 1 My life",
+          "children": [
+            {
+              "title": "Unit 1 Making friends"
+            },
+            {
+              "title": "Unit 2 Daily life"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 The natural world",
+          "children": [
+            {
+              "title": "Unit 3 The Earth"
+            },
+            {
+              "title": "Unit 4 Seasons"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Travels",
+          "children": [
+            {
+              "title": "Unit 5 Visiting the Moon"
+            },
+            {
+              "title": "Unit 6 Travelling around Asia"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Fun time",
+          "children": [
+            {
+              "title": "Unit 7 School clubs"
+            },
+            {
+              "title": "Unit 8 Collecting things"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Module 1 People and places",
+          "children": [
+            {
+              "title": "Unit 1 People around us"
+            },
+            {
+              "title": "Unit 2 Travelling around the world"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Man’s best friends",
+          "children": [
+            {
+              "title": "Unit 3 Our animal friends"
+            },
+            {
+              "title": "Unit 4 Save the trees"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Natural elements",
+          "children": [
+            {
+              "title": "Unit 5 Water"
+            },
+            {
+              "title": "Unit 6 Electricity"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Colourful life",
+          "children": [
+            {
+              "title": "Unit 7 Poems"
+            },
+            {
+              "title": "Unit 8 From hobby to career"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Module 1 Amazing things",
+          "children": [
+            {
+              "title": "Unit 1 Encyclopaedias"
+            },
+            {
+              "title": "Unit 2 Numbers"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Science and technology",
+          "children": [
+            {
+              "title": "Unit 3 Computers"
+            },
+            {
+              "title": "Unit 4 Inventions"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Culture and history",
+          "children": [
+            {
+              "title": "Unit 5 Educational exchanges"
+            },
+            {
+              "title": "Unit 6 Ancient stories"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 School life",
+          "children": [
+            {
+              "title": "Unit 7 Memory"
+            },
+            {
+              "title": "Unit 8 English Week"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Module 1 Social communication",
+          "children": [
+            {
+              "title": "Unit 1 Helping those in need"
+            },
+            {
+              "title": "Unit 2 Body language"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Arts and crafts",
+          "children": [
+            {
+              "title": "Unit 3 Traditional skills"
+            },
+            {
+              "title": "Unit 4 Cartoons and comic strips"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Animals",
+          "children": [
+            {
+              "title": "Unit 5 Save the endangered animals"
+            },
+            {
+              "title": "Unit 6 Pets"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 Discovery",
+          "children": [
+            {
+              "title": "Unit 7 The unknown world"
+            },
+            {
+              "title": "Unit 8 Life in the future"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Module 1 Geniuses",
+          "children": [
+            {
+              "title": "Unit 1 Wise men in history"
+            },
+            {
+              "title": "Unit 2 Great minds"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Ideas and viewpoints",
+          "children": [
+            {
+              "title": "Unit 3 Family life"
+            },
+            {
+              "title": "Unit 4 Problems and advice"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Leisure time",
+          "children": [
+            {
+              "title": "Unit 5 Action!"
+            },
+            {
+              "title": "Unit 6 Healthy diet"
+            }
+          ]
+        },
+        {
+          "title": "Module 4 A taste of literature",
+          "children": [
+            {
+              "title": "Unit 7 The Adventures of Tom Sawyer"
+            },
+            {
+              "title": "Unit 8 Surpise endings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Module 1 Explorations and exchanges",
+          "children": [
+            {
+              "title": "Unit 1 Great explorations"
+            },
+            {
+              "title": "Unit 2 Culture shock"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Environmental problems",
+          "children": [
+            {
+              "title": "Unit 3 The environment"
+            },
+            {
+              "title": "Unit 4 Natural disasters"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Sport and health",
+          "children": [
+            {
+              "title": "Unit 5 Sport"
+            },
+            {
+              "title": "Unit 6 Caring for your health"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
