@@ -1,0 +1,660 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "鲁教版（五四学制）",
+  "name": "初中英语·鲁教版（五四学制）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Bridging Unit 1 Hello!",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to You"
+            }
+          ]
+        },
+        {
+          "title": "Bridging Unit 2 Keep Tidy!",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to You"
+            }
+          ]
+        },
+        {
+          "title": "Bridging Unit 3 Welcome!",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to You"
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 You and Me",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to You"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 We're Family!",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to You"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 My School",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to You"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My Favourite Subject",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to You"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Fun Clubs",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to You"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Touring the World",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to You"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 A Day in the Life",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Happy Birthday!",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Animal Friends",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 No Rules, No Order",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Keep Fit",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Eat Well",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Go Shopping",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Here and Now",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Rain or Shine",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 A Day to Remember",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Once upon a Time",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Happy Holiday",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Home Sweet Home",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Avoid Danger, Keep Safe",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Same or Different?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Amazing Plants and Animals",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 What a Delicious Meal!",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Plan for Yourself",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 When Tomorrow Comes",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Let's Communicate!",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 For Fun For Health For Spirit",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Time to Relax",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Stay Healthy",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Growing Up",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 The Wonders of Nature",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Nature's Temper",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Crossing Cultures",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 To Spend or to Save",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 A Good Read",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Making a Difference",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The Changing World",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Inspiring People",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Smart Learning",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Our Memory",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Make the World Greener",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            },
+            {
+              "title": "Over to you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级全一册"
+    }
+  ]
+}
