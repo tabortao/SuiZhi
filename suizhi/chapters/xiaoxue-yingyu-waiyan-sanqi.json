@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "外研版（三起）",
+  "name": "小学英语·外研版（三起）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Let's be friends!"
+        },
+        {
+          "title": "Unit 2 My school things"
+        },
+        {
+          "title": "Unit 3 It's a colourful world!"
+        },
+        {
+          "title": "Unit 4 Fun with numbers"
+        },
+        {
+          "title": "Unit 5 We're family"
+        },
+        {
+          "title": "Unit 6 My sweet home"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Animal friends"
+        },
+        {
+          "title": "Unit 2 Know your body"
+        },
+        {
+          "title": "Unit 3 Yummy food"
+        },
+        {
+          "title": "Unit 4 What's your hobby?"
+        },
+        {
+          "title": "Unit 5 What time is it?"
+        },
+        {
+          "title": "Unit 6 A great week"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 I love sports"
+        },
+        {
+          "title": "Unit 2 Helping at home"
+        },
+        {
+          "title": "Unit 3 What's the weather like?"
+        },
+        {
+          "title": "Unit 4 Wonderful seasons"
+        },
+        {
+          "title": "Unit 5 Let's go!"
+        },
+        {
+          "title": "Unit 6 Find your way"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 People at work"
+        },
+        {
+          "title": "Unit 2 How do you feel today?"
+        },
+        {
+          "title": "Unit 3 Everyone's got talent!"
+        },
+        {
+          "title": "Unit 4 Plant life"
+        },
+        {
+          "title": "Unit 5 School activities"
+        },
+        {
+          "title": "Unit 6 Cool clothes"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What's on your plate?"
+        },
+        {
+          "title": "Unit 2 A green life"
+        },
+        {
+          "title": "Unit 3 Happy together"
+        },
+        {
+          "title": "Unit 4 A better me"
+        },
+        {
+          "title": "Unit 5 Look into the future"
+        },
+        {
+          "title": "Unit 6 Enjoy the festivals"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Growing up"
+        },
+        {
+          "title": "Unit 2 You can make a difference"
+        },
+        {
+          "title": "Unit 3 We love reading"
+        },
+        {
+          "title": "Unit 4 Back in time"
+        },
+        {
+          "title": "Unit 5 Work it out"
+        },
+        {
+          "title": "Unit 6 Then and now"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What do you do with money?"
+        },
+        {
+          "title": "Unit 2 What's your opinion?"
+        },
+        {
+          "title": "Unit 3 Wonderful nature"
+        },
+        {
+          "title": "Unit 4 We can do it!"
+        },
+        {
+          "title": "Unit 5 Health matters"
+        },
+        {
+          "title": "Unit 6 See the world"
+        }
+      ]
+    }
+  ]
+}
