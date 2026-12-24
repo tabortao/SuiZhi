@@ -1,0 +1,1048 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "外研版（三起）（2012）",
+  "name": "小学英语·外研版（三起）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Module 1",
+          "children": [
+            {
+              "title": "Unit 1 I'm Sam."
+            },
+            {
+              "title": "Unit 2 How are you?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2",
+          "children": [
+            {
+              "title": "Unit 1 I'm Ms Smart."
+            },
+            {
+              "title": "Unit 2 What's your name?"
+            }
+          ]
+        },
+        {
+          "title": "Module 3",
+          "children": [
+            {
+              "title": "Unit 1 Point to the door."
+            },
+            {
+              "title": "Unit 2 Point to the desk."
+            }
+          ]
+        },
+        {
+          "title": "Module 4",
+          "children": [
+            {
+              "title": "Unit 1 It's red!"
+            },
+            {
+              "title": "Unit 2 It's a black dog."
+            }
+          ]
+        },
+        {
+          "title": "Module 5",
+          "children": [
+            {
+              "title": "Unit 1 How many?"
+            },
+            {
+              "title": "Unit 2 Nine girls?"
+            }
+          ]
+        },
+        {
+          "title": "Module 6",
+          "children": [
+            {
+              "title": "Unit 1 Happy birthday！"
+            },
+            {
+              "title": "Unit 2 How old are you?"
+            }
+          ]
+        },
+        {
+          "title": "Module 7",
+          "children": [
+            {
+              "title": "Unit 1 What's this?"
+            },
+            {
+              "title": "Unit 2 What's that?"
+            }
+          ]
+        },
+        {
+          "title": "Module8",
+          "children": [
+            {
+              "title": "Unit 1 Is it a monster?"
+            },
+            {
+              "title": "Unit 2 Where's the cat?"
+            }
+          ]
+        },
+        {
+          "title": "Module9",
+          "children": [
+            {
+              "title": "Unit 1 This is my mother."
+            },
+            {
+              "title": "Unit 2 He's a doctor."
+            }
+          ]
+        },
+        {
+          "title": "Module 10",
+          "children": [
+            {
+              "title": "Unit 1 This is his head."
+            },
+            {
+              "title": "Unit 2 Point to her nose."
+            }
+          ]
+        },
+        {
+          "title": "Review Module",
+          "children": [
+            {
+              "title": "Unit 1"
+            },
+            {
+              "title": "Unit 2"
+            }
+          ]
+        },
+        {
+          "title": "Reading for Pleasure The Three Bears"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Module 1",
+          "children": [
+            {
+              "title": "Unit 1 It's the ABC Song"
+            },
+            {
+              "title": "Unit 2 My favourite colour is yellow"
+            }
+          ]
+        },
+        {
+          "title": "Module 2",
+          "children": [
+            {
+              "title": "Unit 1 They're monkeys."
+            },
+            {
+              "title": "Unit 2 That man is short."
+            }
+          ]
+        },
+        {
+          "title": "Module 3",
+          "children": [
+            {
+              "title": "Unit 1 I like football."
+            },
+            {
+              "title": "Unit 2 I don't like riding my bike."
+            }
+          ]
+        },
+        {
+          "title": "Module 4",
+          "children": [
+            {
+              "title": "Unit 1 Do you like meat?"
+            },
+            {
+              "title": "Unit 2 Does Lingling like oranges?"
+            }
+          ]
+        },
+        {
+          "title": "Module 5",
+          "children": [
+            {
+              "title": "Unit 1 She goes to school on Mondays."
+            },
+            {
+              "title": "Unit 2 Does your mum go to work on Saturdays?"
+            }
+          ]
+        },
+        {
+          "title": "Module 6",
+          "children": [
+            {
+              "title": "Unit 1 What do you do on Sundays？"
+            },
+            {
+              "title": "Unit 2 What does Lingling have at school?"
+            }
+          ]
+        },
+        {
+          "title": "Module 7",
+          "children": [
+            {
+              "title": "Unit 1 We fly kites in spring."
+            },
+            {
+              "title": "Unit 2 It's warm today."
+            }
+          ]
+        },
+        {
+          "title": "Module 8",
+          "children": [
+            {
+              "title": "Unit 1 It's on your desk."
+            },
+            {
+              "title": "Unit 2 Daming flies a kite in the park."
+            }
+          ]
+        },
+        {
+          "title": "Module 9",
+          "children": [
+            {
+              "title": "Unit 1 I've got a new book"
+            },
+            {
+              "title": "Unit 2 Has Amy got a bike?"
+            }
+          ]
+        },
+        {
+          "title": "Module 10",
+          "children": [
+            {
+              "title": "Unit 1 Here's a red hat."
+            },
+            {
+              "title": "Unit 2 She's got an orange sweater."
+            }
+          ]
+        },
+        {
+          "title": "Review Module",
+          "children": [
+            {
+              "title": "Unit 1"
+            },
+            {
+              "title": "Unit 2"
+            }
+          ]
+        },
+        {
+          "title": "Reading for Pleasure Little Red Riding Hood"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Module 1",
+          "children": [
+            {
+              "title": "Unit 1 Go straight on."
+            },
+            {
+              "title": "Unit 2 It's at the station."
+            }
+          ]
+        },
+        {
+          "title": "Module 2",
+          "children": [
+            {
+              "title": "Unit 1 She's reading a book."
+            },
+            {
+              "title": "Unit 2 What are you doing?"
+            }
+          ]
+        },
+        {
+          "title": "Module 3",
+          "children": [
+            {
+              "title": "Unit 1 What are they doing?"
+            },
+            {
+              "title": "Unit 2 What's the elephant doing?"
+            }
+          ]
+        },
+        {
+          "title": "Module 4",
+          "children": [
+            {
+              "title": "Unit 1 Do you want some rice?"
+            },
+            {
+              "title": "Unit 2 How much is it?"
+            }
+          ]
+        },
+        {
+          "title": "Module 5",
+          "children": [
+            {
+              "title": "Unit 1 Can you run fast?"
+            },
+            {
+              "title": "Unit 2 Can Sam play football?"
+            }
+          ]
+        },
+        {
+          "title": "Module 6",
+          "children": [
+            {
+              "title": "Unit 1 Can I have some sweets?"
+            },
+            {
+              "title": "Unit 2 Happy Mid-Autumn Festival!"
+            }
+          ]
+        },
+        {
+          "title": "Module 7",
+          "children": [
+            {
+              "title": "Unit 1 There is a horse in this photo."
+            },
+            {
+              "title": "Unit 2 There are twelve boys on the bike."
+            }
+          ]
+        },
+        {
+          "title": "Module 8",
+          "children": [
+            {
+              "title": "Unit 1 We're going to visit Hainan."
+            },
+            {
+              "title": "Unit 2 Sam is going to ride a horse."
+            }
+          ]
+        },
+        {
+          "title": "Module 9",
+          "children": [
+            {
+              "title": "Unit 1 Are you going to run on sports day?"
+            },
+            {
+              "title": "Unit 2 I'm going to do the high jump."
+            }
+          ]
+        },
+        {
+          "title": "Module 10",
+          "children": [
+            {
+              "title": "Unit 1 We have a big family dinner."
+            },
+            {
+              "title": "Unit 2 Merry Christmas!"
+            }
+          ]
+        },
+        {
+          "title": "Review Module",
+          "children": [
+            {
+              "title": "Unit 1"
+            },
+            {
+              "title": "Unit 2"
+            }
+          ]
+        },
+        {
+          "title": "Reading For Pleasure Jack and the Beanstalk"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Module 1",
+          "children": [
+            {
+              "title": "Unit 1 She's a nice teacher"
+            },
+            {
+              "title": "Unit 2 He's cool"
+            }
+          ]
+        },
+        {
+          "title": "Module 2",
+          "children": [
+            {
+              "title": "Unit 1 London is a big city."
+            },
+            {
+              "title": "Unit 2 It's very old."
+            }
+          ]
+        },
+        {
+          "title": "Module 3",
+          "children": [
+            {
+              "title": "Unit 1 Robots will do everything."
+            },
+            {
+              "title": "Unit 2 On Monday I'll go swimming"
+            }
+          ]
+        },
+        {
+          "title": "Module 4",
+          "children": [
+            {
+              "title": "Unit 1 Will you take your kite?"
+            },
+            {
+              "title": "Unit 2 Will it be hot in Haikou?"
+            }
+          ]
+        },
+        {
+          "title": "Module 5",
+          "children": [
+            {
+              "title": "Unit 1 I was two then."
+            },
+            {
+              "title": "Unit 2 They were young."
+            }
+          ]
+        },
+        {
+          "title": "Module 6",
+          "children": [
+            {
+              "title": "Unit 1 Were you at home yesterday?"
+            },
+            {
+              "title": "Unit 2 Was it a big city then?"
+            }
+          ]
+        },
+        {
+          "title": "Module 7",
+          "children": [
+            {
+              "title": "Unit 1 I helped Mum."
+            },
+            {
+              "title": "Unit 2 Grandma cooked fish."
+            }
+          ]
+        },
+        {
+          "title": "Module 8",
+          "children": [
+            {
+              "title": "Unit 1 They sang beautifully."
+            },
+            {
+              "title": "Unit 2 I took some pictures."
+            }
+          ]
+        },
+        {
+          "title": "Module 9",
+          "children": [
+            {
+              "title": "Unit 1 Did he live in New York?"
+            },
+            {
+              "title": "Unit 2 Did you have a nice holiday?"
+            }
+          ]
+        },
+        {
+          "title": "Module 10",
+          "children": [
+            {
+              "title": "Unit 1 Did you fall off your bike?"
+            },
+            {
+              "title": "Unit 2 Sam had lots of chocolate."
+            }
+          ]
+        },
+        {
+          "title": "Review Module",
+          "children": [
+            {
+              "title": "Unit 1"
+            },
+            {
+              "title": "Unit 2"
+            }
+          ]
+        },
+        {
+          "title": "Reading for Pleasure He shouted，“Wolf！Wolf！”"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Module 1",
+          "children": [
+            {
+              "title": "Unit 1 Did you come back yesterday?"
+            },
+            {
+              "title": "Unit 2 We bought ice creams."
+            }
+          ]
+        },
+        {
+          "title": "Module 2",
+          "children": [
+            {
+              "title": "Unit 1 What did you buy?"
+            },
+            {
+              "title": "Unit 2 How much cheese did you buy?"
+            }
+          ]
+        },
+        {
+          "title": "Module 3",
+          "children": [
+            {
+              "title": "Unit 1 Where did you go?"
+            },
+            {
+              "title": "Unit 2 Daming took a photo of his father."
+            }
+          ]
+        },
+        {
+          "title": "Module 4",
+          "children": [
+            {
+              "title": "Unit 1 Mum bought a new T-shirt for me."
+            },
+            {
+              "title": "Unit 2 What's the matter with Daming?"
+            }
+          ]
+        },
+        {
+          "title": "Module 5",
+          "children": [
+            {
+              "title": "Unit 1 There are only nineteen crayons."
+            },
+            {
+              "title": "Unit 2 There are forty."
+            }
+          ]
+        },
+        {
+          "title": "Module 6",
+          "children": [
+            {
+              "title": "Unit 1 You can play football well."
+            },
+            {
+              "title": "Unit 2 He ran very fast."
+            }
+          ]
+        },
+        {
+          "title": "Module 7",
+          "children": [
+            {
+              "title": "Unit 1 He can't see."
+            },
+            {
+              "title": "Unit 2 This little girl can't walk."
+            }
+          ]
+        },
+        {
+          "title": "Module 8",
+          "children": [
+            {
+              "title": "Unit 1 What time does your school start?"
+            },
+            {
+              "title": "Unit 2 Yesterday I went to Sam and Amy's school."
+            }
+          ]
+        },
+        {
+          "title": "Module 9",
+          "children": [
+            {
+              "title": "Unit 1 Are you feeling bored?"
+            },
+            {
+              "title": "Unit 2 I feel happy."
+            }
+          ]
+        },
+        {
+          "title": "Module 10",
+          "children": [
+            {
+              "title": "Unit 1 He was in the kitchen."
+            },
+            {
+              "title": "Unit 2 Don't shout, please!"
+            }
+          ]
+        },
+        {
+          "title": "Review Module",
+          "children": [
+            {
+              "title": "Unit 1"
+            },
+            {
+              "title": "Unit 2"
+            }
+          ]
+        },
+        {
+          "title": "Reading for pleasure  The Twins and Big Surprise"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Module 1",
+          "children": [
+            {
+              "title": "Unit 1 We lived in a small house."
+            },
+            {
+              "title": "Unit 2 She didn't have a television."
+            }
+          ]
+        },
+        {
+          "title": "Module 2",
+          "children": [
+            {
+              "title": "Unit 1 She learnt English."
+            },
+            {
+              "title": "Unit 2 Mr Li was a teacher."
+            }
+          ]
+        },
+        {
+          "title": "Module 3",
+          "children": [
+            {
+              "title": "Unit 1 She had eggs and sausages."
+            },
+            {
+              "title": "Unit 2 Sam ate four hamburgers."
+            }
+          ]
+        },
+        {
+          "title": "Module 4",
+          "children": [
+            {
+              "title": "Unit 1 Let's make a home library."
+            },
+            {
+              "title": "Unit 2 We can find information from books and CDs."
+            }
+          ]
+        },
+        {
+          "title": "Module 5",
+          "children": [
+            {
+              "title": "Unit 1 It's big and light."
+            },
+            {
+              "title": "Unit 2 It's too big for you."
+            }
+          ]
+        },
+        {
+          "title": "Module 6",
+          "children": [
+            {
+              "title": "Unit 1 I went there last year."
+            },
+            {
+              "title": "Unit 2 She visited the Tianchi Lake."
+            }
+          ]
+        },
+        {
+          "title": "Module 7",
+          "children": [
+            {
+              "title": "Unit 1 My father goes to work at eight o'clock every morning."
+            },
+            {
+              "title": "Unit 2 I'll be home at seven o'clock."
+            }
+          ]
+        },
+        {
+          "title": "Module 8",
+          "children": [
+            {
+              "title": "Unit 1 Will you help me?"
+            },
+            {
+              "title": "Unit 2 I made a kite."
+            }
+          ]
+        },
+        {
+          "title": "Module 9",
+          "children": [
+            {
+              "title": "Unit 1 We laughed a lot."
+            },
+            {
+              "title": "Unit 2 Mum bought new T-shirts for you."
+            }
+          ]
+        },
+        {
+          "title": "Module 10",
+          "children": [
+            {
+              "title": "Unit 1 Where are you going?"
+            },
+            {
+              "title": "Unit 2 I'm in New York now."
+            }
+          ]
+        },
+        {
+          "title": "Review Module",
+          "children": [
+            {
+              "title": "Unit 1"
+            },
+            {
+              "title": "Unit 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Module 1",
+          "children": [
+            {
+              "title": "Unit 1 It's more than twenty thousand kilometres long."
+            },
+            {
+              "title": "Unit 2 It's in the west."
+            }
+          ]
+        },
+        {
+          "title": "Module 2",
+          "children": [
+            {
+              "title": "Unit 1 There's Chinese dancing."
+            },
+            {
+              "title": "Unit 2 There are lots of beautiful lakes in China."
+            }
+          ]
+        },
+        {
+          "title": "Module 3",
+          "children": [
+            {
+              "title": "Unit 1 Collecting stamps is my hobby."
+            },
+            {
+              "title": "Unit 2 What's your hobby?"
+            }
+          ]
+        },
+        {
+          "title": "Module 4",
+          "children": [
+            {
+              "title": "Unit 1 Thanksgiving is my favourite festival."
+            },
+            {
+              "title": "Unit 2 Our favourite festival is the Spring Festival."
+            }
+          ]
+        },
+        {
+          "title": "Module 5",
+          "children": [
+            {
+              "title": "Unit 1 Can you be my Chinese pen friend?"
+            },
+            {
+              "title": "Unit 2 I can speak French."
+            }
+          ]
+        },
+        {
+          "title": "Module 6",
+          "children": [
+            {
+              "title": "Unit 1 You've got a letter from New York."
+            },
+            {
+              "title": "Unit 2 I've got a stamp from China."
+            }
+          ]
+        },
+        {
+          "title": "Module 7",
+          "children": [
+            {
+              "title": "Unit 1 I don't believe it!"
+            },
+            {
+              "title": "Unit 2 Pandas love bamboo."
+            }
+          ]
+        },
+        {
+          "title": "Module 8",
+          "children": [
+            {
+              "title": "Unit 1 Do you often play with dolls?"
+            },
+            {
+              "title": "Unit 2 I often go swimming."
+            }
+          ]
+        },
+        {
+          "title": "Module 9",
+          "children": [
+            {
+              "title": "Unit 1 Do you want to visit the UN building?"
+            },
+            {
+              "title": "Unit 2 I want to go to Shanghai."
+            }
+          ]
+        },
+        {
+          "title": "Module 10",
+          "children": [
+            {
+              "title": "Unit 1 Don't talk in the library."
+            },
+            {
+              "title": "Unit 2 Go straight on!"
+            }
+          ]
+        },
+        {
+          "title": "Review Module",
+          "children": [
+            {
+              "title": "Unit 1"
+            },
+            {
+              "title": "Unit 2"
+            }
+          ]
+        },
+        {
+          "title": "Reading for Pleasure",
+          "children": [
+            {
+              "title": "A Backward Morning"
+            },
+            {
+              "title": "A Visit to the Zoo"
+            },
+            {
+              "title": "Tom's New Hobby"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Module 1",
+          "children": [
+            {
+              "title": "Unit 1 I want a hot dog, please."
+            },
+            {
+              "title": "Unit 2 What do you want to eat?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2",
+          "children": [
+            {
+              "title": "Unit 1 When are we going to eat?"
+            },
+            {
+              "title": "Unit 2 It will snow in Harbin."
+            }
+          ]
+        },
+        {
+          "title": "Module 3",
+          "children": [
+            {
+              "title": "Unit 1 The sun is shining"
+            },
+            {
+              "title": "Unit 2 The cows are drinking water."
+            }
+          ]
+        },
+        {
+          "title": "Module 4",
+          "children": [
+            {
+              "title": "Unit 1 The balloons are flying away!"
+            },
+            {
+              "title": "Unit 2 The apples are falling down the stairs"
+            }
+          ]
+        },
+        {
+          "title": "Module 5",
+          "children": [
+            {
+              "title": "Unit 1 He is playing the suona,but the phone rings."
+            },
+            {
+              "title": "Unit 2 He's riding his bike, but it starts to rain."
+            }
+          ]
+        },
+        {
+          "title": "Module 6",
+          "children": [
+            {
+              "title": "Unit 1 It was Daming's birthday yesterday."
+            },
+            {
+              "title": "Unit 2 The name of the spaceship is Shenzhou V."
+            }
+          ]
+        },
+        {
+          "title": "Module 7",
+          "children": [
+            {
+              "title": "Unit 1 He spent about twenty-one hours in space."
+            },
+            {
+              "title": "Unit 2 She couldn't see or hear."
+            }
+          ]
+        },
+        {
+          "title": "Module 8",
+          "children": [
+            {
+              "title": "Unit 1 Why do you have cups on your heads?"
+            },
+            {
+              "title": "Unit 2 Why are you wearing a hat?"
+            }
+          ]
+        },
+        {
+          "title": "Module 9",
+          "children": [
+            {
+              "title": "Unit 1 Best wishes to you!"
+            },
+            {
+              "title": "Unit 2 Wishing you happiness every day."
+            }
+          ]
+        },
+        {
+          "title": "Module 10",
+          "children": [
+            {
+              "title": "Unit 1 We're going to different schools."
+            },
+            {
+              "title": "Unit 2 What are you going to study?"
+            }
+          ]
+        },
+        {
+          "title": "Review Module",
+          "children": [
+            {
+              "title": "Unit 1"
+            },
+            {
+              "title": "Unit 2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
