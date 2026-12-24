@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "沪教版（五四制）",
+  "name": "小学英语·沪教版（五四制）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Greetings"
+        },
+        {
+          "title": "Unit 2 New friends"
+        },
+        {
+          "title": "Unit 3 My schoolbag"
+        },
+        {
+          "title": "Unit 4 My classroom"
+        },
+        {
+          "title": "Unit 5 Lovely faces"
+        },
+        {
+          "title": "Unit 6 My family"
+        },
+        {
+          "title": "Unit 7 Animals in our lives"
+        },
+        {
+          "title": "Unit 8 Have a go!"
+        },
+        {
+          "title": "Unit 9 Yes, I can!"
+        },
+        {
+          "title": "Unit 10 Fun numbers"
+        }
+      ]
+    },
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Back to school"
+        },
+        {
+          "title": "Unit 2 Lunch time"
+        },
+        {
+          "title": "Unit 3 Colours in the park"
+        },
+        {
+          "title": "Unit 4 In the playground"
+        },
+        {
+          "title": "Unit 5 Weather"
+        },
+        {
+          "title": "Unit 6 Clothes"
+        },
+        {
+          "title": "Unit 7 After school"
+        },
+        {
+          "title": "Unit 8 Traffic safety"
+        },
+        {
+          "title": "Unit 9 I see animals"
+        },
+        {
+          "title": "Unit 10 I like toys"
+        }
+      ]
+    },
+    {
+      "title": "二年级上册",
+      "children": [
+        {
+          "title": "Unit 1 My morning"
+        },
+        {
+          "title": "Unit 2 My room"
+        },
+        {
+          "title": "Unit 3 On the way"
+        },
+        {
+          "title": "Unit 4 Playing sports"
+        },
+        {
+          "title": "Unit 5 In the sky"
+        },
+        {
+          "title": "Unit 6 In the sea"
+        },
+        {
+          "title": "Unit 7 Seasons"
+        },
+        {
+          "title": "Unit 8 Yummy fruit"
+        },
+        {
+          "title": "Unit 9 The five senses"
+        },
+        {
+          "title": "Unit 10 This is me"
+        }
+      ]
+    },
+    {
+      "title": "二年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Holidays"
+        },
+        {
+          "title": "Unit 2 Housework"
+        },
+        {
+          "title": "Unit 3 Feelings"
+        },
+        {
+          "title": "Unit 4 I like robots"
+        },
+        {
+          "title": "Unit 5 Friends"
+        },
+        {
+          "title": "Unit 6 Mothers"
+        },
+        {
+          "title": "Unit 7 Plants"
+        },
+        {
+          "title": "Unit 8 Near the water"
+        },
+        {
+          "title": "Unit 9 Wash my hands"
+        },
+        {
+          "title": "Unit 10 Good night"
+        }
+      ]
+    },
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Starter"
+        },
+        {
+          "title": "Unit 1 A new start"
+        },
+        {
+          "title": "Unit 2 Proud of you, proud of myself"
+        },
+        {
+          "title": "Unit 3 Our garden"
+        },
+        {
+          "title": "Unit 4 Water"
+        },
+        {
+          "title": "Unit 5 I can help"
+        },
+        {
+          "title": "Unit 6 How do you feel?"
+        },
+        {
+          "title": "Unit 7 Jobs"
+        },
+        {
+          "title": "Unit 8 Finding places"
+        },
+        {
+          "title": "Unit 9 Special days in China"
+        },
+        {
+          "title": "Unit 10 Foods around the world"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Starter"
+        },
+        {
+          "title": "Unit 1 My school"
+        },
+        {
+          "title": "Unit 2 My classmates"
+        },
+        {
+          "title": "Unit 3 Animals and their homes"
+        },
+        {
+          "title": "Unit 4 Our birthday"
+        },
+        {
+          "title": "Unit 5 Visiting places"
+        },
+        {
+          "title": "Unit 6 It's autumn!"
+        },
+        {
+          "title": "Unit 7 My healthy breakfast"
+        },
+        {
+          "title": "Unit 8 Be honest"
+        },
+        {
+          "title": "Unit 9 What time is it?"
+        },
+        {
+          "title": "Unit 10 Weather"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Starter"
+        },
+        {
+          "title": "Unit 1 Clubs in our school"
+        },
+        {
+          "title": "Unit 2 Traditional games"
+        },
+        {
+          "title": "Unit 3 Amazing plants"
+        },
+        {
+          "title": "Unit 4 Together with animals"
+        },
+        {
+          "title": "Unit 5 Seeing a doctor"
+        },
+        {
+          "title": "Unit 6 Try my best"
+        },
+        {
+          "title": "Unit 7 Great scientists"
+        },
+        {
+          "title": "Unit 8 Useful inventions"
+        },
+        {
+          "title": "Unit 9 Using computers"
+        },
+        {
+          "title": "Unit 10 A greener life"
+        }
+      ]
+    }
+  ]
+}
