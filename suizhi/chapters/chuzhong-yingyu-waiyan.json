@@ -1,0 +1,1354 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "外研版",
+  "name": "初中英语·外研版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Starter Welcome to junior high!",
+          "children": [
+            {
+              "title": "Get ready"
+            },
+            {
+              "title": "Know your school"
+            },
+            {
+              "title": "Get to know each other"
+            },
+            {
+              "title": "Make a wishing tree"
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 A new start",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 More than fun",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Family ties",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Time to celebrate",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 The power of plants",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Fantastic friends",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 The secrets of happiness",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Go for it!",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Food matters",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 The art of having fun",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Amazing nature",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Hitting the road",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 This is me",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Getting along",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Make it happen!",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Digital life",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Play by the rules?",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 When disaster strikes",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Career talks",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Growing pains and gains",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 What makes a great team?",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Helping out",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Looking into nature",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Living with nature",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Teenagers today",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 On the money",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Past passing by",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Heroes",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 A fine balance",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Live green",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Life choices",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 The road to success",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Art for life",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 More than words",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Under the waves",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Looking beyond",
+          "children": [
+            {
+              "title": "Starting out"
+            },
+            {
+              "title": "Understanding ideas",
+              "children": [
+                {
+                  "title": "Reading"
+                },
+                {
+                  "title": "Grammar"
+                }
+              ]
+            },
+            {
+              "title": "Developing ideas",
+              "children": [
+                {
+                  "title": "Listening and speaking"
+                },
+                {
+                  "title": "Reading for writing"
+                }
+              ]
+            },
+            {
+              "title": "Presenting ideas"
+            },
+            {
+              "title": "Reflection"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
