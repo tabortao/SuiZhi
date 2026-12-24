@@ -1,0 +1,956 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "沪外教版",
+  "name": "初中英语·沪外教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 School life",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Making friends",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Be healthy, be happy",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Ready, steady, go",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Go sightseeing",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Inventors and their inventions",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Global warming",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Holidays and festivals",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Learning to be",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Wonders of nature",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Social networking",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Epic engineering",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Sports and sportsmanship",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Writers and their masterpieces",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Who we are",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Road to success",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Animal protection",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Dream jobs",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Be strong, be brave",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 In the neighbourhood",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Culture and customs",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Great minds",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Means of communication",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Fighting pandemics",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Learning to learn",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Volunteering",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Arts and crafts",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Protecting Mother Earth",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Welcome to the music world",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 The power of language",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Data safety",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 High-tech world",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Personal finance",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Movies and plays",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Natural disasters",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Law and order",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 DIY",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 My hometown",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 A world of wonder",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Building team spirit",
+          "children": [
+            {
+              "title": "A Getting ready"
+            },
+            {
+              "title": "B Reading and critical thinking"
+            },
+            {
+              "title": "C Grammaring"
+            },
+            {
+              "title": "D Listening and speaking"
+            },
+            {
+              "title": "E Writing"
+            },
+            {
+              "title": "F Project"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
