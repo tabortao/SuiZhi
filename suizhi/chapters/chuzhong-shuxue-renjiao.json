@@ -5,7 +5,7 @@
   "curriculum": "人教版",
   "name": "初中数学·人教版",
   "source": "public",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-17",
   "nodes": [
     {
       "title": "七年级上册",
@@ -4262,7 +4262,5 @@
         }
       ]
     }
-  ],
-  "schema": 1,
-  "updatedAt": "2026-12-23"
+  ]
 }
