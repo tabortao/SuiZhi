@@ -1,0 +1,399 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "接力版（2012）",
+  "name": "小学英语·接力版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Lesson 1    Hello!"
+        },
+        {
+          "title": "Lesson 2    Good morning!"
+        },
+        {
+          "title": "Lesson 3    I am a pupil."
+        },
+        {
+          "title": "Lesson 4    A box?"
+        },
+        {
+          "title": "Lesson 5    Is it a tree?"
+        },
+        {
+          "title": "Lesson 6    What is this?"
+        },
+        {
+          "title": "Lesson 7    It's an apple."
+        },
+        {
+          "title": "Lesson 8    It's not a ball."
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Lesson 9    Show me a ball."
+        },
+        {
+          "title": "Lesson 10  Are you Ann?"
+        },
+        {
+          "title": "Lesson 11  I am hot."
+        },
+        {
+          "title": "Lesson 12  Are you a teacher?"
+        },
+        {
+          "title": "Lesson 13  This is Peter."
+        },
+        {
+          "title": "Lesson 14  Who is she?"
+        },
+        {
+          "title": "Lesson 15  He is a bus driver."
+        },
+        {
+          "title": "Lesson 16   Numbers 1-10"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Lesson 1 How old are you?"
+        },
+        {
+          "title": "Lesson 2 Happy birthday!"
+        },
+        {
+          "title": "Lesson 3 Touch your nose."
+        },
+        {
+          "title": "Lesson 4 Left and right."
+        },
+        {
+          "title": "Lesson 5 Who is on the left of Mary?"
+        },
+        {
+          "title": "Lesson 6 What colour is it?"
+        },
+        {
+          "title": "Lesson 7 Where is the red dress?"
+        },
+        {
+          "title": "Lesson 8  It's  in the box."
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Lesson 9 I can draw a car."
+        },
+        {
+          "title": "Lesson 10 Tom can swim."
+        },
+        {
+          "title": "Lesson 11 I have black hair."
+        },
+        {
+          "title": "Lesson 12 Tom has a short ruler."
+        },
+        {
+          "title": "Lesson 13 This is your ball."
+        },
+        {
+          "title": "Lesson 14 What is wrong?"
+        },
+        {
+          "title": "Lesson 15 It's tall."
+        },
+        {
+          "title": "Lesson 16 Games"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Lesson 1 Nice to meet you."
+        },
+        {
+          "title": "Lesson 2 What is it?"
+        },
+        {
+          "title": "Lesson 3 Where is the cat?"
+        },
+        {
+          "title": "Lesson 4 Put up your left hand."
+        },
+        {
+          "title": "Lesson 5 The park is on your left."
+        },
+        {
+          "title": "Lesson 6 I can see with my eyes."
+        },
+        {
+          "title": "Lesson 7 This is my family."
+        },
+        {
+          "title": "Lesson 8 What's the weather like?"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Lesson 9 What day is it today?"
+        },
+        {
+          "title": "Lesson 10 What is he?"
+        },
+        {
+          "title": "Lesson 11 Please give me a banana."
+        },
+        {
+          "title": "Lesson 12 It's a small flower."
+        },
+        {
+          "title": "Lesson 13 The dress is clean."
+        },
+        {
+          "title": "Lesson 14 Is the cat fat or thin?"
+        },
+        {
+          "title": "Lesson 15 These are pigs."
+        },
+        {
+          "title": "Lesson 16 How many pupils can you see?"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Lesson 1 How old is he?"
+        },
+        {
+          "title": "Lesson 2 How much is the football?"
+        },
+        {
+          "title": "Lesson 3 What time is it?"
+        },
+        {
+          "title": "Lesson 4 I get up at half past six."
+        },
+        {
+          "title": "Lesson 5 What are you doing?"
+        },
+        {
+          "title": "Lesson 6 What is it doing?"
+        },
+        {
+          "title": "Lesson 7 Where are you going?"
+        },
+        {
+          "title": "Lesson 8 I can swim."
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Lesson 9 Be careful!"
+        },
+        {
+          "title": "Lesson 10  Who has a watch?"
+        },
+        {
+          "title": "Lesson 11 Whose key is this?"
+        },
+        {
+          "title": "Lesson 12 Do you have a pen?"
+        },
+        {
+          "title": "Lesson 13  I want some soup."
+        },
+        {
+          "title": "Lesson 14  Do you want milk or water?"
+        },
+        {
+          "title": "Lesson 15  Where is Tom?"
+        },
+        {
+          "title": "Lesson 16 Sue is behind John."
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Lesson 1 I like grapes."
+        },
+        {
+          "title": "Lesson 2 What's your favourite subject?"
+        },
+        {
+          "title": "Lesson 3 I often play sports."
+        },
+        {
+          "title": "Lesson 4 He goes to school at 7：30."
+        },
+        {
+          "title": "Lesson 5 What does she do?"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Lesson 6 What would you like for dinner?"
+        },
+        {
+          "title": "Lesson 7 Can I have a Coke?"
+        },
+        {
+          "title": "Lesson 8 The pandas are playing football!"
+        },
+        {
+          "title": "Lesson 9 Merry Christmas!"
+        },
+        {
+          "title": "Lesson 10 Are you reading a book?"
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Lesson 1 My favourite season is spring."
+        },
+        {
+          "title": "Lesson 2 I like dancing."
+        },
+        {
+          "title": "Lesson 3 There is a desk beside the bed."
+        },
+        {
+          "title": "Lesson 4 Don't play football on the street."
+        },
+        {
+          "title": "Lesson 5 Is there a library in your school？"
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Lesson 6 Is there a bookshop near here？"
+        },
+        {
+          "title": "Lesson 7 Your parents were young then."
+        },
+        {
+          "title": "Lesson 8 What did you do last Saturday？"
+        },
+        {
+          "title": "Lesson 9 I went to Beijing on my last holiday."
+        },
+        {
+          "title": "Lesson 10 I'm going to play basketball."
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Lesson 1 How many candles are there？"
+        },
+        {
+          "title": "Lesson 2 The Mid－Autumn Festival is coming."
+        },
+        {
+          "title": "Lesson 3 We are having a sports meet."
+        },
+        {
+          "title": "Lesson 4 I was late for school."
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Lesson 5 I have a headache."
+        },
+        {
+          "title": "Lesson 6 I like pandas!"
+        },
+        {
+          "title": "Lesson 7 Why not go to the farm?"
+        },
+        {
+          "title": "Lesson 8 Lingling went to the US."
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Lesson 1 He is wearing a blue T－shirt."
+        },
+        {
+          "title": "Lesson 2 How can we do it?"
+        },
+        {
+          "title": "Lesson 3 It's cold in Harbin."
+        },
+        {
+          "title": "Lesson 4 Sally is going to Beijing."
+        },
+        {
+          "title": "Revision 1"
+        },
+        {
+          "title": "Lesson 5 Can I help you?"
+        },
+        {
+          "title": "Lesson 6 Beijing is a great city."
+        },
+        {
+          "title": "Lesson 7 We had a good time!"
+        },
+        {
+          "title": "Lesson 8 It's time to say goodbye."
+        },
+        {
+          "title": "Revision 2"
+        }
+      ]
+    }
+  ]
+}
