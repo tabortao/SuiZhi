@@ -1,0 +1,1934 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "人教版",
+  "name": "初中英语·人教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Starter Unit 1 Hello!",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1b"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            }
+          ]
+        },
+        {
+          "title": "Starter Unit 2 Keep Tidy!",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1b"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            }
+          ]
+        },
+        {
+          "title": "Starter Unit 3 Welcome!",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1b"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "Pronunciation"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            }
+          ]
+        },
+        {
+          "title": "Unit 1 You and Me",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 We're Family!",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 My School",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2f"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My Favourite Subject",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2f"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Fun Clubs",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 A Day in the Life",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Happy Birthday!",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Animal friends",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2f"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 No Rules, No Order",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2f"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1c"
+                },
+                {
+                  "title": "2a-2c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Keep Fit",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Eat Well",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Here and Now",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Rain or Shine",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 A Day to Remember",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Once upon a Time",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2b"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Happy Holiday",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2f"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Home Sweet Home",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Same or Different?",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Amazing Plants and Animals",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 What a Delicious Meal!",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Plan for Yourself",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 When Tomorrow Comes",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Let's Communicate!",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "Pronunciation"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Time to Relax",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Stay Healthy",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Growing Up",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 The Wonders of Nature",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Nature's Temper",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3d"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Crossing Cultures",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 A Good Read",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Making a Difference",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The Changing World",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3d"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Inspiring people",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3c"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3d"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Smart Learning",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3e"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3d"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Our Memory",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Power of Ideas",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Beyond Earth",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "3a-3c"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Feel the Rhythm",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 More than a Game",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3c"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Let's Celebrate!",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 A Look into the Past",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2e"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1e"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 A Taste of Art",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Reduce,Reuse,Recycle",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3d"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3c"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Open to New Beginnings",
+          "children": [
+            {
+              "title": "Section A",
+              "children": [
+                {
+                  "title": "1a-1d"
+                },
+                {
+                  "title": "2a-2d"
+                },
+                {
+                  "title": "3a-3c"
+                },
+                {
+                  "title": "Grammar Focus"
+                }
+              ]
+            },
+            {
+              "title": "Section B",
+              "children": [
+                {
+                  "title": "1a-1f"
+                },
+                {
+                  "title": "Vocabulary in Use"
+                },
+                {
+                  "title": "3a-3d"
+                }
+              ]
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Reading Plus"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
