@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "粤人版",
+  "name": "小学英语·粤人版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Nice to meet you",
+          "children": [
+            {
+              "title": "Lesson 1 Hello!"
+            },
+            {
+              "title": "Lesson 2 What's your name?"
+            },
+            {
+              "title": "Lesson 3 How are you today?"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Our family",
+          "children": [
+            {
+              "title": "Lesson 1 My small family"
+            },
+            {
+              "title": "Lesson 2 My big family"
+            },
+            {
+              "title": "Lesson 3 A family tree"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3  Our friends",
+          "children": [
+            {
+              "title": "Lesson 1 Meeting new friends"
+            },
+            {
+              "title": "Lesson 2 Making friends"
+            },
+            {
+              "title": "Lesson 3 What is a good friend?"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My tidy bag",
+          "children": [
+            {
+              "title": "Lesson 1 I have a big bag"
+            },
+            {
+              "title": "Lesson 2 What colour is it?"
+            },
+            {
+              "title": "Lesson 3 My tidy bag"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Our toys",
+          "children": [
+            {
+              "title": "Lesson 1 Welcome to the toy shop"
+            },
+            {
+              "title": "Lesson 2 I like my toys"
+            },
+            {
+              "title": "Lesson 3 Let's play together"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My body",
+          "children": [
+            {
+              "title": "Lesson 1 This is me"
+            },
+            {
+              "title": "Lesson 2 Look at me"
+            },
+            {
+              "title": "Lesson 3 A happy me"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 At school",
+          "children": [
+            {
+              "title": "Lesson 1 My classroom"
+            },
+            {
+              "title": "Lesson 2 Rules at school"
+            },
+            {
+              "title": "Lesson 3 Be kind"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 My favourite food",
+          "children": [
+            {
+              "title": "Lesson 1 I like food"
+            },
+            {
+              "title": "Lesson 2 Happy birthday, Amber!"
+            },
+            {
+              "title": "Lesson 3 My food plan"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 We love animals",
+          "children": [
+            {
+              "title": "Lesson 1 Welcome to the zoo"
+            },
+            {
+              "title": "Lesson 2 Look at the zoo animals"
+            },
+            {
+              "title": "Lesson 3 Hi, panda!"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Hello, pets!",
+          "children": [
+            {
+              "title": "Lesson 1 Getting to know pets"
+            },
+            {
+              "title": "Lesson 2 Our pets"
+            },
+            {
+              "title": "Lesson 3 Pets and me"
+            },
+            {
+              "title": "Project"
+            },
+            {
+              "title": "Phonics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
