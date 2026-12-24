@@ -1,0 +1,719 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "冀教版（三起）",
+  "name": "小学英语·冀教版（三起）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello!",
+          "children": [
+            {
+              "title": "Lesson 1 Hello!"
+            },
+            {
+              "title": "Lesson 2 How are you?"
+            },
+            {
+              "title": "Lesson 3 Good morning!"
+            },
+            {
+              "title": "Lesson 4 Nice to meet you."
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My school",
+          "children": [
+            {
+              "title": "Lesson 1 This is my school."
+            },
+            {
+              "title": "Lesson 2 In the classroom"
+            },
+            {
+              "title": "Lesson 3 In the library"
+            },
+            {
+              "title": "Lesson 4 Fun with letters"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Colours and letters",
+          "children": [
+            {
+              "title": "Lesson 1 Fun with colours"
+            },
+            {
+              "title": "Lesson 2 What colour is it?"
+            },
+            {
+              "title": "Lesson 3 Letters all around"
+            },
+            {
+              "title": "Lesson 4 My letter book"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My friends",
+          "children": [
+            {
+              "title": "Lesson 1 This is my friend."
+            },
+            {
+              "title": "Lesson 2 Friends share."
+            },
+            {
+              "title": "Lesson 3 Story: Don't worry."
+            },
+            {
+              "title": "Lesson 4 We are friends."
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 About me",
+          "children": [
+            {
+              "title": "Lesson 1 Let's make a robot!"
+            },
+            {
+              "title": "Lesson 2 Look at my face."
+            },
+            {
+              "title": "Lesson 3 Story: It's OK to be different."
+            },
+            {
+              "title": "Lesson 4 This is me!"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 My family",
+          "children": [
+            {
+              "title": "Lesson 1 Li Ming's family"
+            },
+            {
+              "title": "Lesson 2 Jenny's family"
+            },
+            {
+              "title": "Lesson 3 Story: A happy family"
+            },
+            {
+              "title": "Lesson 4 I love my family."
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Reading for fun"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Food we like",
+          "children": [
+            {
+              "title": "Lesson1 What do you like?"
+            },
+            {
+              "title": "Lesson2 How much?"
+            },
+            {
+              "title": "Lesson3 Story: Where is the bread from?"
+            },
+            {
+              "title": "Lesson4 My favourite food"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Good food, good health",
+          "children": [
+            {
+              "title": "Lesson1 What would you like for breakfast?"
+            },
+            {
+              "title": "Lesson2 A good lunch"
+            },
+            {
+              "title": "Lesson3 Story: We need a healthy diet."
+            },
+            {
+              "title": "Lesson4 Three meals a day"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 My day",
+          "children": [
+            {
+              "title": "Lesson1 In the morning"
+            },
+            {
+              "title": "Lesson2 In the evening"
+            },
+            {
+              "title": "Lesson3 Story: All done!"
+            },
+            {
+              "title": "Lesson4 I like to be clean and tidy."
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 On the farm",
+          "children": [
+            {
+              "title": "Lesson1 Welcome to the farm!"
+            },
+            {
+              "title": "Lesson2 How many ducks?"
+            },
+            {
+              "title": "Lesson3 Story: The wolf and the little sheep"
+            },
+            {
+              "title": "Lesson4 I like all farm animals."
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 At the zoo",
+          "children": [
+            {
+              "title": "Lesson1 The zoo is fun!"
+            },
+            {
+              "title": "Lesson2 What do they eat?"
+            },
+            {
+              "title": "Lesson3 Story: I'm back home."
+            },
+            {
+              "title": "Lesson4 My favourite animal"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 My week",
+          "children": [
+            {
+              "title": "Lesson1 Days of the week"
+            },
+            {
+              "title": "Lesson2 It's a school day."
+            },
+            {
+              "title": "Lesson3 Story: A nice week"
+            },
+            {
+              "title": "Lesson4 My Sunday"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Reading for fun"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 School life",
+          "children": [
+            {
+              "title": "Lesson 1 Welcome to our school!"
+            },
+            {
+              "title": "Lesson 2 School subjects"
+            },
+            {
+              "title": "Lesson 3 Story: Wang Lele's school days"
+            },
+            {
+              "title": "Lesson 4 My school"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 School rules",
+          "children": [
+            {
+              "title": "Lesson 1 Follow the signs."
+            },
+            {
+              "title": "Lesson 2 Library rules"
+            },
+            {
+              "title": "Lesson 3 Story: Help each other."
+            },
+            {
+              "title": "Lesson 4 Follow the rules."
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Sports",
+          "children": [
+            {
+              "title": "Lesson 1 I like sports."
+            },
+            {
+              "title": "Lesson 2 The sports meet is fun."
+            },
+            {
+              "title": "Lesson 3 Story: A volleyball game"
+            },
+            {
+              "title": "Lesson 4 My favourite sport"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Jobs",
+          "children": [
+            {
+              "title": "Lesson 1 What do they do?"
+            },
+            {
+              "title": "Lesson 2 Jobs and our life"
+            },
+            {
+              "title": "Lesson 3 Story: I am proud of my father."
+            },
+            {
+              "title": "Lesson 4 What do you want to be?"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Meet my family",
+          "children": [
+            {
+              "title": "Lesson 1 My family photo"
+            },
+            {
+              "title": "Lesson 2 A loving family"
+            },
+            {
+              "title": "Lesson 3 Story: A birthday party"
+            },
+            {
+              "title": "Lesson 4 Visiting grandparents"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 More about me",
+          "children": [
+            {
+              "title": "Lesson 1 How tall are you?"
+            },
+            {
+              "title": "Lesson 2 Where do you live?"
+            },
+            {
+              "title": "Lesson 3 Story: I love animals."
+            },
+            {
+              "title": "Lesson 4 About me"
+            },
+            {
+              "title": "Unit review"
+            }
+          ]
+        },
+        {
+          "title": "Reading for fun"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 I love nature!",
+          "children": [
+            {
+              "title": "Lesson 1 Here comes the sun."
+            },
+            {
+              "title": "Lesson 2 The rainbow"
+            },
+            {
+              "title": "Lesson 3 Story: The sun and the wind"
+            },
+            {
+              "title": "Lesson 4 How we grow"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Weather",
+          "children": [
+            {
+              "title": "Lesson 1 How's the weather today?"
+            },
+            {
+              "title": "Lesson 2 Weather and clothes"
+            },
+            {
+              "title": "Lesson 3 Story: A rainy day"
+            },
+            {
+              "title": "Lesson 4 So much weather in a day"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Seasons",
+          "children": [
+            {
+              "title": "Lesson 1 Four seasons"
+            },
+            {
+              "title": "Lesson 2 Seasons and months"
+            },
+            {
+              "title": "Lesson 3 Story: Thanks for the four seasons"
+            },
+            {
+              "title": "Lesson 4 I like all the seasons!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Festivals and holidays",
+          "children": [
+            {
+              "title": "Lesson 1 When is it?"
+            },
+            {
+              "title": "Lesson 2 More about festivals"
+            },
+            {
+              "title": "Lesson 3 Story: The new year in different countries"
+            },
+            {
+              "title": "Lesson 4 Happy Children's Day"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 My community",
+          "children": [
+            {
+              "title": "Lesson 1 Places in my community"
+            },
+            {
+              "title": "Lesson 2 How can we get there?"
+            },
+            {
+              "title": "Lesson 3 Story: Follow the rules."
+            },
+            {
+              "title": "Lesson 4 I love my community!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Safety first",
+          "children": [
+            {
+              "title": "Lesson 1 How do you get to school?"
+            },
+            {
+              "title": "Lesson 2 The traffic lights"
+            },
+            {
+              "title": "Lesson 3 Story: Be safe on the way."
+            },
+            {
+              "title": "Lesson 4 Traffic rules"
+            }
+          ]
+        },
+        {
+          "title": "Reading for fun"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 School clubs",
+          "children": [
+            {
+              "title": "Lesson 1 Which club do you want to join?"
+            },
+            {
+              "title": "Lesson 2 What are your interests?"
+            },
+            {
+              "title": "Lesson 3 Story: Albert loves football."
+            },
+            {
+              "title": "Lesson 4 Clubs are fun!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Sports games and safety",
+          "children": [
+            {
+              "title": "Lesson 1 Games are fun!"
+            },
+            {
+              "title": "Lesson 2 Play safely"
+            },
+            {
+              "title": "Lesson 3 Story: Animal sports games"
+            },
+            {
+              "title": "Lesson 4 Safety tips for roller skating"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 A better me",
+          "children": [
+            {
+              "title": "Lesson 1 Do you work hard at school?"
+            },
+            {
+              "title": "Lesson 2 Healthy and strong"
+            },
+            {
+              "title": "Lesson 3 Story: Charlie's plan works."
+            },
+            {
+              "title": "Lesson 4 Jenny's week"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Countries",
+          "children": [
+            {
+              "title": "Lesson 1 Where is your country?"
+            },
+            {
+              "title": "Lesson 2 More about the countries"
+            },
+            {
+              "title": "Lesson 3 Story: A trip around the world"
+            },
+            {
+              "title": "Lesson 4 More about China"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Cities and hometowns",
+          "children": [
+            {
+              "title": "Lesson 1 Cities in China"
+            },
+            {
+              "title": "Lesson 2 Which city is it?"
+            },
+            {
+              "title": "Lesson 3 Look at the photos."
+            },
+            {
+              "title": "Lesson 4 My hometown"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 What a wonderful trip!",
+          "children": [
+            {
+              "title": "Lesson 1 Where did you go?"
+            },
+            {
+              "title": "Lesson 2 Amazing places"
+            },
+            {
+              "title": "Lesson 3 Story: A visit to the Great Wall"
+            },
+            {
+              "title": "Lesson 4 My wonderful trip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Pocket money",
+          "children": [
+            {
+              "title": "Lesson 1 Different pocket money"
+            },
+            {
+              "title": "Lesson 2 What gift to buy"
+            },
+            {
+              "title": "Lesson 3 Story: Three cups"
+            },
+            {
+              "title": "Lesson 4 Be wise with money"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 How to solve problems",
+          "children": [
+            {
+              "title": "Lesson 1 I can speak English better now."
+            },
+            {
+              "title": "Lesson 2 Lynn lost her cap again!"
+            },
+            {
+              "title": "Lesson 3 Story: A little horse crossed the river."
+            },
+            {
+              "title": "Lesson 4 Think and try!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Volunteering",
+          "children": [
+            {
+              "title": "Lesson 1 Let's volunteer!"
+            },
+            {
+              "title": "Lesson 2 What can we do for the elderly?"
+            },
+            {
+              "title": "Lesson 3 Story: A day of volunteering"
+            },
+            {
+              "title": "Lesson 4 Volunteers needed"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Going green",
+          "children": [
+            {
+              "title": "Lesson 1 The earth is heating up."
+            },
+            {
+              "title": "Lesson 2 A green life"
+            },
+            {
+              "title": "Lesson 3 Story: A Green Miracle-Saihanba"
+            },
+            {
+              "title": "Lesson 4 Let's start with small things!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Holiday fun",
+          "children": [
+            {
+              "title": "Lesson 1 Christmas"
+            },
+            {
+              "title": "Lesson 2 Making a card"
+            },
+            {
+              "title": "Lesson 3 Story: My favourite holiday"
+            },
+            {
+              "title": "Lesson 4 Mary's Christmas"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Chinese festivals",
+          "children": [
+            {
+              "title": "Lesson 1 The Spring Festival"
+            },
+            {
+              "title": "Lesson 2 More Chinese festivals"
+            },
+            {
+              "title": "Lesson 3 Story: The story of Nian"
+            },
+            {
+              "title": "Lesson 4 My Spring Festival"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
