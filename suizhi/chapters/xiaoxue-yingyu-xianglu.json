@@ -1,0 +1,293 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "湘鲁版",
+  "name": "小学英语·湘鲁版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Module 1 Making Friends",
+          "children": [
+            {
+              "title": "Unit 1 Hello!"
+            },
+            {
+              "title": "Unit 2 Nice to meet you!"
+            },
+            {
+              "title": "Unit 3 How are you today?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Meeting People",
+          "children": [
+            {
+              "title": "Unit 4 She is my grandmother"
+            },
+            {
+              "title": "Unit 5 He is a cook"
+            },
+            {
+              "title": "Unit 6 His hair is short"
+            }
+          ]
+        },
+        {
+          "title": "Module 3  Keeping Pets",
+          "children": [
+            {
+              "title": "Unit 7 Do you like birds?"
+            },
+            {
+              "title": "Unit 8 How many dogs are there?"
+            },
+            {
+              "title": "Unit 9 I have a white rabbit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Module 1 My Day",
+          "children": [
+            {
+              "title": "Unit 1 It's time to go to school"
+            },
+            {
+              "title": "Unit 2 Where is my pen?"
+            },
+            {
+              "title": "Unit 3 What would you like?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Sports",
+          "children": [
+            {
+              "title": "Unit 4 Can you play football?"
+            },
+            {
+              "title": "Unit 5 We play basketball on Monday"
+            },
+            {
+              "title": "Unit 6 What sports do you like?"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 My Favourite Season",
+          "children": [
+            {
+              "title": "Unit 7 What's your favourite season?"
+            },
+            {
+              "title": "Unit 8 I wear a coat in winter"
+            },
+            {
+              "title": "Unit 9 What can you do in Sanya?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Module 1 Feelings",
+          "children": [
+            {
+              "title": "Unit 1 You look excited"
+            },
+            {
+              "title": "Unit 2 How do you feel?"
+            },
+            {
+              "title": "Unit 3 Playing the piano makes me happy!"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Rules",
+          "children": [
+            {
+              "title": "Unit 4 Be quiet, please!"
+            },
+            {
+              "title": "Unit 5 Can I swim in the lake?"
+            },
+            {
+              "title": "Unit 6 We should wait for the green light"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Weather",
+          "children": [
+            {
+              "title": "Unit 7 What's the weather like?"
+            },
+            {
+              "title": "Unit 8 What do you want to do on sunny days?"
+            },
+            {
+              "title": "Unit 9 Please stay indoors on rainy days"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Module 1 School Life",
+          "children": [
+            {
+              "title": "Unit 1 What subjects do you like?"
+            },
+            {
+              "title": "Unit 2 She is good at singing and dancing"
+            },
+            {
+              "title": "Unit 3 What club do you want to join?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Classmates",
+          "children": [
+            {
+              "title": "Unit 4 She is a helpful girl"
+            },
+            {
+              "title": "Unit 5 How do you help each other?"
+            },
+            {
+              "title": "Unit 6 May I help you?"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Animals",
+          "children": [
+            {
+              "title": "Unit 7 It has a long tail"
+            },
+            {
+              "title": "Unit 8 They are eating grass"
+            },
+            {
+              "title": "Unit 9 We get milk from cows"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Module 1 Habits",
+          "children": [
+            {
+              "title": "Unit 1 I'm going to tidy my room this weekend"
+            },
+            {
+              "title": "Unit 2 I always do my homework before dinner"
+            },
+            {
+              "title": "Unit 3 How long do you read every day?"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Art Trip",
+          "children": [
+            {
+              "title": "Unit 4 Will you write a book report?"
+            },
+            {
+              "title": "Unit 5 How can I get to the art museum?"
+            },
+            {
+              "title": "Unit 6 Which song are you going to sing?"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Hometown",
+          "children": [
+            {
+              "title": "Unit 7 Where does he come from?"
+            },
+            {
+              "title": "Unit 8 Welcome to my hometown!"
+            },
+            {
+              "title": "Unit 9 What will our hometown be like in the future?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Module 1 Learning and Growing",
+          "children": [
+            {
+              "title": "Unit 1 Were you good at English?"
+            },
+            {
+              "title": "Unit 2 I asked a lot of questions"
+            },
+            {
+              "title": "Unit 3 Never give up!"
+            }
+          ]
+        },
+        {
+          "title": "Module 2 Great People",
+          "children": [
+            {
+              "title": "Unit 4 Helen Keller is my favorite writer"
+            },
+            {
+              "title": "Unit 5 Why was Lu Xun a great man?"
+            },
+            {
+              "title": "Unit 6 Lei Feng was a model soldier"
+            }
+          ]
+        },
+        {
+          "title": "Module 3 Green Earth",
+          "children": [
+            {
+              "title": "Unit 7 Fresh air is good for our health"
+            },
+            {
+              "title": "Unit 8 Water is life"
+            },
+            {
+              "title": "Unit 9 What do trees do for us?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
