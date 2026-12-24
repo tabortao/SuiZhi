@@ -1,11 +1,11 @@
 {
+  "schema": 1,
   "stage": "初中",
   "subject": "物理",
   "curriculum": "人教版",
   "name": "初中物理·人教版",
-  "schema": 1,
   "source": "public",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "nodes": [
     {
       "title": "八年级上册",
