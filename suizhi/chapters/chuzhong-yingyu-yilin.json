@@ -1,0 +1,1293 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "译林版",
+  "name": "初中英语·译林版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 This is me!",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Hobbies",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Welcome to our school!",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 School days",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 A video about my new school life"
+        },
+        {
+          "title": "Unit 5 A healthy lifestyle",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 My clothes, my style",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Be wise with money",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Let's celebrate!",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 2 A party plan to celebrate New Year"
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Home",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Neighbourhood",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 My hometown",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Chinese folk art",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 A travel guide to my hometown"
+        },
+        {
+          "title": "Unit 5 Animal friends",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Beautiful landscapes",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Outdoor fun",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Wonderland",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Pronunciation"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 2 A school newspaper about nature"
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Friendship",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Word power"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 School life",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Word power"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 To be a good learner",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Word power"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 DIY fun",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Word power"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 A class booklet about best friends"
+        },
+        {
+          "title": "Unit 5 Wild animals",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Word power"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Seasons",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Word power"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 The natural world",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Word power"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Safe and sound",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Word power"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 2 An audio campaign to help nature"
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Past and present",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Amazing China",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The world at one click",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 A good read",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 An information folder about a country"
+        },
+        {
+          "title": "Unit 5 Good manners",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Sunshine for all",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Charities",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 A green world",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 2 A leaflet about how to be a good citizen"
+        }
+      ]
+    },
+    {
+      "title": "九年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Know yourself",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Teenage problems",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Never give up",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Life is beautiful",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 A poster about yourself"
+        },
+        {
+          "title": "Unit 5 Music speaks",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 The art of the brush",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 The big screen",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 The world of literature",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 2 A video about an art form"
+        }
+      ]
+    },
+    {
+      "title": "九年级下册",
+      "children": [
+        {
+          "title": "Unit 1 A world of cultures",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Great people",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 1 A poster about the culture of a country"
+        },
+        {
+          "title": "Unit 3 Life made easy",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Exploring space",
+          "children": [
+            {
+              "title": "Welcome to the unit"
+            },
+            {
+              "title": "Reading"
+            },
+            {
+              "title": "Grammar"
+            },
+            {
+              "title": "Integration"
+            },
+            {
+              "title": "Assessment"
+            },
+            {
+              "title": "Further study"
+            },
+            {
+              "title": "Workbook"
+            }
+          ]
+        },
+        {
+          "title": "Project 2 A flyer of a product in the future"
+        }
+      ]
+    }
+  ]
+}
