@@ -1,0 +1,517 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "重大版",
+  "name": "小学英语·重大版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 My First Day",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My Classmates",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3  School Rules",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My Family",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Weather and Life",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Lovely Animals",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Wonderful Me",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Doing Sports",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Three Meals",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Nice Clothes",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Seasons and Life",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Plants around Us",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 My Favourite Subjects",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Our Classroom",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Daily Routine",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Weekend Activities",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Change of Seasons",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Pet Friends",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Our School",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 A School Day",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Safety Rules",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Our Holidays",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Weather and Us",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 On the Farm",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Being a Better Learner",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Being a Better Me",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Famous People",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My Favourite Stories",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Our Earth",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Spending Money Wisely",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Touring around the World",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Colourful Arts",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Sports and Games",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Fun Science",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
