@@ -1,0 +1,440 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "鲁教版（五四学制）（2012）",
+  "name": "初中英语·鲁教版（五四学制）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Good morning！"
+        },
+        {
+          "title": "Unit 2 What's this in English？"
+        },
+        {
+          "title": "Unit 3 What color is it？"
+        },
+        {
+          "title": "Unit 4 My name's Gina."
+        },
+        {
+          "title": "Unit 5 This is my sister."
+        },
+        {
+          "title": "Unit 6 Is this your pencil？"
+        },
+        {
+          "title": "Unit 7 Where's my schoolbag？"
+        },
+        {
+          "title": "Unit 8 Do you have a soccer ball？"
+        },
+        {
+          "title": "Unit 9 Do you like bananas？"
+        },
+        {
+          "title": "Unit 10 How much are these socks？"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 When is your birthday？"
+        },
+        {
+          "title": "Unit 2 My favorite subject is science."
+        },
+        {
+          "title": "Unit 3 Can you play the guitar？"
+        },
+        {
+          "title": "Unit 4 What time do you go to school？"
+        },
+        {
+          "title": "Unit 5 How do you get to school?"
+        },
+        {
+          "title": "Unit 6 Don't eat in class."
+        },
+        {
+          "title": "Unit 7 Why do you like pandas?"
+        },
+        {
+          "title": "Unit 8 I'm watching TV."
+        },
+        {
+          "title": "Unit 9 It's raining!"
+        },
+        {
+          "title": "Unit 10 Is there a post office near here？"
+        }
+      ]
+    },
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What does he look like？"
+        },
+        {
+          "title": "Unit 2 I'd like some noodles."
+        },
+        {
+          "title": "Unit 3 How was your school trip?"
+        },
+        {
+          "title": "Unit 4 What did you do last weekend？"
+        },
+        {
+          "title": "Unit 5 Where did you go on vacation？"
+        },
+        {
+          "title": "Unit 6 How often do you exercise？"
+        },
+        {
+          "title": "Unit 7 I'm more outgoing than my sister."
+        },
+        {
+          "title": "Unit 8 What's the best movie theater?"
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Do you want to watch a game show?"
+        },
+        {
+          "title": "Unit 2 I'm going to study computer science."
+        },
+        {
+          "title": "Unit 3 Will people have robots?"
+        },
+        {
+          "title": "Unit 4 How do you make a banana milk shake？"
+        },
+        {
+          "title": "Unit 5 Can you come to my party？"
+        },
+        {
+          "title": "Unit 6 If you go to the party, you'll have a great time!"
+        },
+        {
+          "title": "Unit 7 What's the matter?"
+        },
+        {
+          "title": "Unit 8 I'll help to clean up the city parks."
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Could you please clean your room?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Why don't you talk to your parents?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 What were you doing when the rainstorm came?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 An old man tried to move the mountains.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 What's the highest mountain in the world?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Have you read Treasure Island yet?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Have you ever been to a museum?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 I've had this bike for three years.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 When was he born?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 It's a nice day, isn't it?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Where would you like to visit？",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 How can we become good learners?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 I think that mooncakes are delicious!",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Could you please tell me where the restrooms are?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 I used to be afraid of the dark.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 What are the shirts made of?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级全册",
+      "children": [
+        {
+          "title": "Unit 1 When was it invented?",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Teenagers should be allowed to choose their own clothes.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 It must belong to Carla.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 I like music that I can dance to.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 You're supposed to shake hands.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Sad movies make me cry.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Life is full of the unexpected.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 We're trying to save the earth!",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 It's important to have good habits.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        },
+        {
+          "title": "Unit 10 I remember meeting all of you in Grade 6.",
+          "children": [
+            {
+              "title": "Section A"
+            },
+            {
+              "title": "Section B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
