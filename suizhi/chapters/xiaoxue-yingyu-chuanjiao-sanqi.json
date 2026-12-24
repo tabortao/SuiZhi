@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "川教版（三起）",
+  "name": "小学英语·川教版（三起）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Module A Polite Kids",
+          "children": [
+            {
+              "title": "Unit 1 Good Morning!"
+            },
+            {
+              "title": "Unit 2 I'm Li Le"
+            },
+            {
+              "title": "Unit 3 I Can Sing"
+            }
+          ]
+        },
+        {
+          "title": "Module B Beautiful Colours",
+          "children": [
+            {
+              "title": "Unit 4 What Colour Is It?"
+            },
+            {
+              "title": "Unit 5 Look at My Picture"
+            },
+            {
+              "title": "Unit 6 What's Your Favourite Colour?"
+            }
+          ]
+        },
+        {
+          "title": "Module C Useful Numbers",
+          "children": [
+            {
+              "title": "Unit 7 How Old Are You?"
+            },
+            {
+              "title": "Unit 8 Can I Help You?"
+            },
+            {
+              "title": "Unit 9 I Like Fruit Salad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Module A Lovely Animals",
+          "children": [
+            {
+              "title": "Unit 1 What's This?"
+            },
+            {
+              "title": "Unit 2 I Have a Farm"
+            },
+            {
+              "title": "Unit 3 I Like This Dog"
+            }
+          ]
+        },
+        {
+          "title": "Module B Happy Family",
+          "children": [
+            {
+              "title": "Unit 4 This Is My Family"
+            },
+            {
+              "title": "Unit 5 What's Your Job?"
+            },
+            {
+              "title": "Unit 6 Let's Make a Birthday Card"
+            }
+          ]
+        },
+        {
+          "title": "Module C Great School",
+          "children": [
+            {
+              "title": "Unit 7 I Have Great Classmates"
+            },
+            {
+              "title": "Unit 8 Is It the Library?"
+            },
+            {
+              "title": "Unit 9 Who Is Your English Teacher?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Module A Important Rules",
+          "children": [
+            {
+              "title": "Unit 1 Don't Pick the Flowers!"
+            },
+            {
+              "title": "Unit 2 Follow the Rules"
+            },
+            {
+              "title": "Unit 3 What Should We Do?"
+            }
+          ]
+        },
+        {
+          "title": "Module B Colourful Seasons",
+          "children": [
+            {
+              "title": "Unit 4 How's the Weather?"
+            },
+            {
+              "title": "Unit 5 What Season Is It?"
+            },
+            {
+              "title": "Unit 6 What's Your Favourite Season?"
+            }
+          ]
+        },
+        {
+          "title": "Module C Healthy Habits",
+          "children": [
+            {
+              "title": "Unit 7 Talk about Your Meals"
+            },
+            {
+              "title": "Unit 8 Do You Like Sports?"
+            },
+            {
+              "title": "Unit 9 You Have Healthy Habits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Module A Colourful School Life",
+          "children": [
+            {
+              "title": "Unit 1 What Time Is It?"
+            },
+            {
+              "title": "Unit 2 What's the Missing Number?"
+            },
+            {
+              "title": "Unit 3 I Can Run Fast"
+            }
+          ]
+        },
+        {
+          "title": "Module B Sweet Home",
+          "children": [
+            {
+              "title": "Unit 4 This Is Our Home"
+            },
+            {
+              "title": "Unit 5 Where Are My Glasses?"
+            },
+            {
+              "title": "Unit 6 I Can Do Chores"
+            }
+          ]
+        },
+        {
+          "title": "Module C Our Friendly World",
+          "children": [
+            {
+              "title": "Unit 7 Where Are You From?"
+            },
+            {
+              "title": "Unit 8 Look at the Rainbow!"
+            },
+            {
+              "title": "Unit 9 A Book about Our Cities"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Module A Being a Good Learner",
+          "children": [
+            {
+              "title": "Unit 1 I Have Music Class on Friday"
+            },
+            {
+              "title": "Unit 2 Do You Often Take Notes?"
+            }
+          ]
+        },
+        {
+          "title": "Module B Having a Nice Weekend",
+          "children": [
+            {
+              "title": "Unit 3 I'm Going to the Park"
+            },
+            {
+              "title": "Unit 4 Where Shall We Meet?"
+            }
+          ]
+        },
+        {
+          "title": "Module C Experiencing the Culture",
+          "children": [
+            {
+              "title": "Unit 5 When Is the Mid-Autumn Festival?"
+            },
+            {
+              "title": "Unit 6 The Spring Festival Is Coming"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Module A Following the Greats",
+          "children": [
+            {
+              "title": "Unit 1 What's He Famous for?"
+            },
+            {
+              "title": "Unit 2 What Are They Doing?"
+            }
+          ]
+        },
+        {
+          "title": "Module B Living a Smart Life",
+          "children": [
+            {
+              "title": "Unit 3 How Much Is It?"
+            },
+            {
+              "title": "Unit 4 It Is Good for the Environment"
+            }
+          ]
+        },
+        {
+          "title": "Module C Staying Safe",
+          "children": [
+            {
+              "title": "Unit 5 What Happened?"
+            },
+            {
+              "title": "Unit 6 What Will You Do?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
