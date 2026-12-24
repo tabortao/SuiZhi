@@ -1,0 +1,461 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "粤教沪外教版",
+  "name": "小学英语·粤教沪外教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Nice to meet you",
+          "children": [
+            {
+              "title": "Lesson 1 Hello!"
+            },
+            {
+              "title": "Lesson 2 What's your name?"
+            },
+            {
+              "title": "Lesson 3 How are you today?"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Our family",
+          "children": [
+            {
+              "title": "Lesson 1 My small family"
+            },
+            {
+              "title": "Lesson 2 My big family"
+            },
+            {
+              "title": "Lesson 3 A family tree"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Our friends",
+          "children": [
+            {
+              "title": "Lesson 1 Meeting new friends"
+            },
+            {
+              "title": "Lesson 2 Making friends"
+            },
+            {
+              "title": "Lesson 3 What is a good friend?"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My tidy bag",
+          "children": [
+            {
+              "title": "Lesson 1 I have a big bag"
+            },
+            {
+              "title": "Lesson 2 What colour is it?"
+            },
+            {
+              "title": "Lesson 3 My tidy bag"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Our toys",
+          "children": [
+            {
+              "title": "Lesson 1 Welcome to the toy shop"
+            },
+            {
+              "title": "Lesson 2 I like my toys"
+            },
+            {
+              "title": "Lesson 3 Let's play together"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 My body",
+          "children": [
+            {
+              "title": "Lesson 1 This is me"
+            },
+            {
+              "title": "Lesson 2 Look at me"
+            },
+            {
+              "title": "Lesson 3 A happy me"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 At school",
+          "children": [
+            {
+              "title": "Lesson 1 My classroom"
+            },
+            {
+              "title": "Lesson 2 Rules at school"
+            },
+            {
+              "title": "Lesson 3 Be kind"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 My favourite food",
+          "children": [
+            {
+              "title": "Lesson 1 I like food"
+            },
+            {
+              "title": "Lesson 2 Happy birthday, Amber!"
+            },
+            {
+              "title": "Lesson 3 My food plan"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 We love animals",
+          "children": [
+            {
+              "title": "Lesson 1 Welcome to the zoo"
+            },
+            {
+              "title": "Lesson 2 Look at the zoo animals"
+            },
+            {
+              "title": "Lesson 3 Hi, panda!"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Hello, pets!",
+          "children": [
+            {
+              "title": "Lesson 1 Getting to know pets"
+            },
+            {
+              "title": "Lesson 2 Our pets"
+            },
+            {
+              "title": "Lesson 3 Pets and me"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 My home",
+          "children": [
+            {
+              "title": "Lesson 1 My new house"
+            },
+            {
+              "title": "Lesson 2 My tidy room"
+            },
+            {
+              "title": "Lesson 3 I love my home"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My job",
+          "children": [
+            {
+              "title": "Lesson 1 What's your job?"
+            },
+            {
+              "title": "Lesson 2 What do you do?"
+            },
+            {
+              "title": "Lesson 3 What do you want to be?"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Our school",
+          "children": [
+            {
+              "title": "Lesson 1 Places at school"
+            },
+            {
+              "title": "Lesson 2 Things we do at school"
+            },
+            {
+              "title": "Lesson 3 I love my school"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My day",
+          "children": [
+            {
+              "title": "Lesson 1 What time is it?"
+            },
+            {
+              "title": "Lesson 2 My daily life"
+            },
+            {
+              "title": "Lesson 3 My Saturday plan"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Let's go shopping",
+          "children": [
+            {
+              "title": "Lesson 1 What do you want to buy?"
+            },
+            {
+              "title": "Lesson 2 How to buy things in the shop"
+            },
+            {
+              "title": "Lesson 3 My lucky money"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Around my home",
+          "children": [
+            {
+              "title": "Lesson 1 Places around home"
+            },
+            {
+              "title": "Lesson 2 Signs around us"
+            },
+            {
+              "title": "Lesson 3 Signs make a better place"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Special days",
+          "children": [
+            {
+              "title": "Lesson 1 Special days at school"
+            },
+            {
+              "title": "Lesson 2 Special days at home"
+            },
+            {
+              "title": "Lesson 3 Children's Day"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Weather and seasons",
+          "children": [
+            {
+              "title": "Lesson 1 What's the weather like?"
+            },
+            {
+              "title": "Lesson 2 What is your favourite season?"
+            },
+            {
+              "title": "Lesson 3 Seasons around the world"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Country life",
+          "children": [
+            {
+              "title": "Lesson 1 On the farm"
+            },
+            {
+              "title": "Lesson 2 Working on the farm"
+            },
+            {
+              "title": "Lesson 3 I love country life"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 We love sports",
+          "children": [
+            {
+              "title": "Lesson 1 Sports Day is coming!"
+            },
+            {
+              "title": "Lesson 2 Let's join the club!"
+            },
+            {
+              "title": "Lesson 3 Let's play sports together!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Friends",
+          "children": [
+            {
+              "title": "Lesson 1 Get to know friends"
+            },
+            {
+              "title": "Lesson 2 With our friends"
+            },
+            {
+              "title": "Lesson 3 Love our friends"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My week",
+          "children": [
+            {
+              "title": "Lesson 1 My school life"
+            },
+            {
+              "title": "Lesson 2 My weekend life"
+            },
+            {
+              "title": "Lesson 3 My week plan"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 I am a good helper",
+          "children": [
+            {
+              "title": "Lesson 1 Duties at school"
+            },
+            {
+              "title": "Lesson 2 Chores at home"
+            },
+            {
+              "title": "Lesson 3 Happy helpers"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Eat healthy",
+          "children": [
+            {
+              "title": "Lesson 1 Foods around the world"
+            },
+            {
+              "title": "Lesson 2 Dining out"
+            },
+            {
+              "title": "Lesson 3 Healthy eating"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Seeing a doctor",
+          "children": [
+            {
+              "title": "Lesson 1 I don't feel well"
+            },
+            {
+              "title": "Lesson 2 I hurt my leg"
+            },
+            {
+              "title": "Lesson 3 Let's keep healthy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Growing up",
+          "children": [
+            {
+              "title": "Lesson 1 I'm taller"
+            },
+            {
+              "title": "Lesson 2 I can be better!"
+            },
+            {
+              "title": "Lesson 3 My future"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Smiling at problems",
+          "children": [
+            {
+              "title": "Lesson 1 How to learn Chinese well"
+            },
+            {
+              "title": "Lesson 2 How to find lost things"
+            },
+            {
+              "title": "Lesson 3 Take it easy"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 School: now, then and future",
+          "children": [
+            {
+              "title": "Lesson 1 School now"
+            },
+            {
+              "title": "Lesson 2 School then"
+            },
+            {
+              "title": "Lesson 3 School in the future"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Great people",
+          "children": [
+            {
+              "title": "Lesson 1 What do you know about them?"
+            },
+            {
+              "title": "Lesson 2 How did they become great?"
+            },
+            {
+              "title": "Lesson 3 What shall I do to be great?"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Inventions",
+          "children": [
+            {
+              "title": "Lesson 1 Great inventions in our life"
+            },
+            {
+              "title": "Lesson 2 My inventions"
+            },
+            {
+              "title": "Lesson 3 Is technology our friend?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
