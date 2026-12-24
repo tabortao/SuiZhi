@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "湘少版（三起）",
+  "name": "小学英语·湘少版（三起）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello!"
+        },
+        {
+          "title": "Unit 2 What's your name?"
+        },
+        {
+          "title": "Unit 3 How old are you?"
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Assessment Ⅰ"
+        },
+        {
+          "title": "Unit 4 This is my family"
+        },
+        {
+          "title": "Unit 5 Is this your pen?"
+        },
+        {
+          "title": "Unit 6 Touch your head"
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Assessment Ⅱ"
+        },
+        {
+          "title": "Unit 7 What colour is it?"
+        },
+        {
+          "title": "Unit 8 What's this?"
+        },
+        {
+          "title": "Unit 9 I like apples"
+        },
+        {
+          "title": "Unit 10 Happy birthday!"
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Assessment Ⅲ"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 How are you?"
+        },
+        {
+          "title": "Unit 2 What time is it?"
+        },
+        {
+          "title": "Unit 3 What's the weather like?"
+        },
+        {
+          "title": "Unit 4 Do you like the dress?"
+        },
+        {
+          "title": "Unit 5 How many kites are there?"
+        },
+        {
+          "title": "Unit 6 There is an egg here"
+        },
+        {
+          "title": "Unit 7 Wash your hands"
+        },
+        {
+          "title": "Unit 8 Children's Day"
+        },
+        {
+          "title": "Unit 9 l go there by bus"
+        },
+        {
+          "title": "Unit 10 ls she a driver?"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 This is our school"
+        },
+        {
+          "title": "Unit 2 What time do you get up?"
+        },
+        {
+          "title": "Unit 3 I like dumplings"
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Assessment Ⅰ"
+        },
+        {
+          "title": "Unit 4 Look at the elephant"
+        },
+        {
+          "title": "Unit 5 Can you play basketball?"
+        },
+        {
+          "title": "Unit 6 What are those?"
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Assessment Ⅱ"
+        },
+        {
+          "title": "Unit 7 Whose watch is this?"
+        },
+        {
+          "title": "Unit 8 Don't talk in the library"
+        },
+        {
+          "title": "Unit 9 Welcome to my home!"
+        },
+        {
+          "title": "Unit 10 What's her job?"
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Assessment Ⅲ"
+        },
+        {
+          "title": "Let's Read More"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 It's on your head"
+        },
+        {
+          "title": "Unit 2 What classes do you have this morning?"
+        },
+        {
+          "title": "Unit 3 Today is Wednesday"
+        },
+        {
+          "title": "Unit 4 Class One gets 54 points"
+        },
+        {
+          "title": "Unit 5 She helps students"
+        },
+        {
+          "title": "Unit 6 What's your favourite season?"
+        },
+        {
+          "title": "Unit 7 What can you see?"
+        },
+        {
+          "title": "Unit 8 He is cleaning the window"
+        },
+        {
+          "title": "Unit 9 The Dragon Boat Festival"
+        },
+        {
+          "title": "Unit 10 What does that sign mean?"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What does she look like?"
+        },
+        {
+          "title": "Unit 2 I'd like a sandwich"
+        },
+        {
+          "title": "Unit 3 I can email my friends with the computer"
+        },
+        {
+          "title": "Unit 4 Can I use your pencil, please?"
+        },
+        {
+          "title": "Unit 5 May I have a pet?"
+        },
+        {
+          "title": "Unit 6 Which one do you want?"
+        },
+        {
+          "title": "Unit 7 What chores do you do at home?"
+        },
+        {
+          "title": "Unit 8 What's your hobby?"
+        },
+        {
+          "title": "Unit 9 I'm sorry"
+        },
+        {
+          "title": "Unit 10 The Spring Festival"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What did you do during the holidays?"
+        },
+        {
+          "title": "Unit 2 Beibei always gets up early"
+        },
+        {
+          "title": "Unit 3 The Mid-Autumn Festival"
+        },
+        {
+          "title": "Unit 4 It will be sunny and cool tomorrow"
+        },
+        {
+          "title": "Unit 5 I will bring a bottle of orange juice"
+        },
+        {
+          "title": "Unit 6 What can I do?"
+        },
+        {
+          "title": "Unit 7 We shouldn't waste water"
+        },
+        {
+          "title": "Unit 8 This bird is bigger than the first one"
+        },
+        {
+          "title": "Unit 9 I don't feel well"
+        },
+        {
+          "title": "Unit 10 Festivals bring families together"
+        }
+      ]
+    }
+  ]
+}
