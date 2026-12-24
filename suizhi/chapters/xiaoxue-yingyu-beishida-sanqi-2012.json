@@ -1,0 +1,955 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "北师大版（三起）（2012）",
+  "name": "小学英语·北师大版（三起）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello!",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Friends",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Playing Together",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My Family",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 My Things",
+          "children": [
+            {
+              "title": "Lesson 1"
+            },
+            {
+              "title": "Lesson 2"
+            },
+            {
+              "title": "Lesson 3"
+            },
+            {
+              "title": "Lesson 4"
+            },
+            {
+              "title": "Lesson 5"
+            },
+            {
+              "title": "Lesson 6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Review"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 7 Fruits",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Vegetables",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 Numbers",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 10 Colors",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 11 I Can",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 12 Review"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Signs",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Shopping",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Uncle Booky's Study",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Bobby's House",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 At School",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Review"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit7 At the restaurant",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit8 Talent Show",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit9 Hot Soup",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit10 Mocky's Store",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit11 Illness",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit12 Review"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Jobs",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Animals",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Clothes",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Position",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Places",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Review"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit7 Days of the Week",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit8 Time",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit9 Day and Night",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit10 Activities",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit11 Weather",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit12 Review"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Space",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 An Accident",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Sports",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Birthday",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Height and Weight",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Review"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit7 Vacation",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit8 Music",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit9 The Year 2050",
+          "children": [
+            {
+              "title": "Lesson1"
+            },
+            {
+              "title": "Lesson2"
+            },
+            {
+              "title": "Lesson3"
+            },
+            {
+              "title": "Lesson4"
+            },
+            {
+              "title": "Lesson5"
+            },
+            {
+              "title": "Lesson6"
+            }
+          ]
+        },
+        {
+          "title": "Unit 10 Review 1"
+        },
+        {
+          "title": "Unit 11 Review 2"
+        },
+        {
+          "title": "Unit 12 Review 3"
+        }
+      ]
+    }
+  ]
+}
