@@ -1,0 +1,531 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "湘少版（三起）（2012）",
+  "name": "小学英语·湘少版（三起）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Hello!"
+        },
+        {
+          "title": "Unit 2 Good morning"
+        },
+        {
+          "title": "Unit 3 What's your name?"
+        },
+        {
+          "title": "Let's Know More Ⅰ"
+        },
+        {
+          "title": "AssessmentⅠ"
+        },
+        {
+          "title": "Unit 4 How old are you?"
+        },
+        {
+          "title": "Unit 5 This is my family"
+        },
+        {
+          "title": "Unit 6 Who's he?"
+        },
+        {
+          "title": "Let's Know More Ⅱ"
+        },
+        {
+          "title": "Assessment Ⅱ"
+        },
+        {
+          "title": "Unit 7  It's a dog"
+        },
+        {
+          "title": "Unit 8 What's this?"
+        },
+        {
+          "title": "Unit 9  It's a mouth"
+        },
+        {
+          "title": "Let's Know More Ⅲ"
+        },
+        {
+          "title": "Assessment Ⅲ"
+        },
+        {
+          "title": "Unit 10 Touch your head"
+        },
+        {
+          "title": "Unit 11 I like the bird"
+        },
+        {
+          "title": "Unit 12 Happy birthday!"
+        },
+        {
+          "title": "Let's Know More Ⅳ"
+        },
+        {
+          "title": "Assessment Ⅳ"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 How are you?"
+        },
+        {
+          "title": "Unit 2 Are you Lingling?"
+        },
+        {
+          "title": "Unit 3 What colour is this balloon？"
+        },
+        {
+          "title": "Let's Know More Ⅰ"
+        },
+        {
+          "title": "Assessment Ⅰ"
+        },
+        {
+          "title": "Unit 4 Look at the T-shirts"
+        },
+        {
+          "title": "Unit 5 What time is it?"
+        },
+        {
+          "title": "Unit 6 How many pens are there?"
+        },
+        {
+          "title": "Let's Know More Ⅱ"
+        },
+        {
+          "title": "Assessment Ⅱ"
+        },
+        {
+          "title": "Unit 7 Is this an orange?"
+        },
+        {
+          "title": "Unit 8 I like a sunny day."
+        },
+        {
+          "title": "Unit 9 What's the weather like?"
+        },
+        {
+          "title": "Let's Know More Ⅲ"
+        },
+        {
+          "title": "Assessment Ⅲ"
+        },
+        {
+          "title": "Unit 10 Is he a farmer?"
+        },
+        {
+          "title": "Unit 11 What's he?"
+        },
+        {
+          "title": "Unit 12 I go to school by bus."
+        },
+        {
+          "title": "Let's Know More Ⅳ"
+        },
+        {
+          "title": "Assessment Ⅳ"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Nice to meet you!"
+        },
+        {
+          "title": "Unit 2 It's a circle"
+        },
+        {
+          "title": "Unit 3 Look at this elephant"
+        },
+        {
+          "title": "Let's Know More Ⅰ"
+        },
+        {
+          "title": "Assessment Ⅰ"
+        },
+        {
+          "title": "Unit 4 These are flowers"
+        },
+        {
+          "title": "Unit 5 I like noodles"
+        },
+        {
+          "title": "Unit 6 Turn right!"
+        },
+        {
+          "title": "Let's Know More Ⅱ"
+        },
+        {
+          "title": "Assessment Ⅱ"
+        },
+        {
+          "title": "Unit 7 Whose is this?"
+        },
+        {
+          "title": "Unit 8 She wears a white and black sweater"
+        },
+        {
+          "title": "Unit 9 It's one hundred"
+        },
+        {
+          "title": "Let's Know More Ⅲ"
+        },
+        {
+          "title": "Assessment Ⅲ"
+        },
+        {
+          "title": "Unit 10 Welcome to our home!"
+        },
+        {
+          "title": "Unit 11  Where is the cat?"
+        },
+        {
+          "title": "Unit 12 Peter can jump high"
+        },
+        {
+          "title": "Let's Know More Ⅳ"
+        },
+        {
+          "title": "Assessment Ⅳ"
+        },
+        {
+          "title": "Let's Read More"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 It's on your head!"
+        },
+        {
+          "title": "Unit 2 Spring is warm"
+        },
+        {
+          "title": "Unit 3 What can you see?"
+        },
+        {
+          "title": "Let's Know More Ⅰ"
+        },
+        {
+          "title": "Assessment Ⅰ"
+        },
+        {
+          "title": "Unit 4 Can you write in English?"
+        },
+        {
+          "title": "Unit 5 Peter is writing."
+        },
+        {
+          "title": "Unit 6 What's Anne doing?"
+        },
+        {
+          "title": "Let's Know More Ⅱ"
+        },
+        {
+          "title": "Assessment Ⅱ"
+        },
+        {
+          "title": "Unit 7 Today is Saturday"
+        },
+        {
+          "title": "Unit 8 I come from China."
+        },
+        {
+          "title": "Unit 9 How much is it?"
+        },
+        {
+          "title": "Let's Know More Ⅲ"
+        },
+        {
+          "title": "Assessment Ⅲ"
+        },
+        {
+          "title": "Unit 10 He has two feet."
+        },
+        {
+          "title": "Unit 11 Do you have a ticket?"
+        },
+        {
+          "title": "Unit 12 Do you have any money?"
+        },
+        {
+          "title": "Let's Know More Ⅳ"
+        },
+        {
+          "title": "Assessment Ⅳ"
+        },
+        {
+          "title": "Let's read more."
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What does she look like?"
+        },
+        {
+          "title": "Unit 2 I'd like a hamburger"
+        },
+        {
+          "title": "Unit 3 Do you want some rice?"
+        },
+        {
+          "title": "Let's Know More Ⅰ"
+        },
+        {
+          "title": "Assessment Ⅰ"
+        },
+        {
+          "title": "Unit 4 Can I use your pencil, please?"
+        },
+        {
+          "title": "Unit 5 Can I have a pet?"
+        },
+        {
+          "title": "Unit 6 Which one do you want?"
+        },
+        {
+          "title": "Let's Know More  Ⅱ"
+        },
+        {
+          "title": "Assessment Ⅱ"
+        },
+        {
+          "title": "Unit 7 What time do you get up?"
+        },
+        {
+          "title": "Unit 8 Lingling helps her parents"
+        },
+        {
+          "title": "Unit 9 What's your hobby?"
+        },
+        {
+          "title": "Let's Know More  Ⅲ"
+        },
+        {
+          "title": "Assessment Ⅲ"
+        },
+        {
+          "title": "Unit 10  What does that sign mean?"
+        },
+        {
+          "title": "Unit 11 I'm sorry"
+        },
+        {
+          "title": "Unit 12 The Spring Festival"
+        },
+        {
+          "title": "Let's Know More Ⅳ"
+        },
+        {
+          "title": "Assessment Ⅳ"
+        },
+        {
+          "title": "Let's Read More"
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 We are going to read stories."
+        },
+        {
+          "title": "Unit 2 We are going to do some research."
+        },
+        {
+          "title": "Unit 3 Let's make a kite."
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Asswssment Ⅰ"
+        },
+        {
+          "title": "Unit 4 Don't talk here."
+        },
+        {
+          "title": "Unit 5 When's your birthday?"
+        },
+        {
+          "title": "Unit 6 I'll make a beautiful card"
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Asswssment Ⅱ"
+        },
+        {
+          "title": "Unit 7 There's a post office near my school."
+        },
+        {
+          "title": "Unit 8 Can you show me the way to the Xinhua Hotel?"
+        },
+        {
+          "title": "Unit 9 He's kind to children."
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Asswssment Ⅲ"
+        },
+        {
+          "title": "Unit 10 Where were you yesterday?"
+        },
+        {
+          "title": "Unit 11 Who was first?"
+        },
+        {
+          "title": "Unit 12 Where did you go?"
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Asswssment  Ⅳ"
+        },
+        {
+          "title": "Let's Read More"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 What did you do during the holidays?"
+        },
+        {
+          "title": "Unit 2  Katie always gets up early"
+        },
+        {
+          "title": "Unit 3  I like my computer"
+        },
+        {
+          "title": "Let's Know More Ⅰ"
+        },
+        {
+          "title": "AssessmentⅠ"
+        },
+        {
+          "title": "Unit 4  The Mid-Autumn Festival is coming"
+        },
+        {
+          "title": "Unit 5  It will be sunny and cool tomorrow"
+        },
+        {
+          "title": "Unit 6  I will bring a big bottle of orange juice"
+        },
+        {
+          "title": "Let's Know More  Ⅱ"
+        },
+        {
+          "title": "Assessment Ⅱ"
+        },
+        {
+          "title": "Unit 7  What can I do?"
+        },
+        {
+          "title": "Unit 8  We shouldn't waste water"
+        },
+        {
+          "title": "Unit 9  This bird is bigger than the first one"
+        },
+        {
+          "title": "Let's Know More Ⅲ"
+        },
+        {
+          "title": "Assessment Ⅲ"
+        },
+        {
+          "title": "Unit 10  I don't feel well today"
+        },
+        {
+          "title": "Unit 11 Shall we go to the theatre?"
+        },
+        {
+          "title": "Unit 12  It's Christmas again!"
+        },
+        {
+          "title": "Let's Know More Ⅳ"
+        },
+        {
+          "title": "Assessment Ⅳ"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 A family outing."
+        },
+        {
+          "title": "Unit 2 Some stories are more interesting."
+        },
+        {
+          "title": "Unit 3 We should learn to take care of ourselves."
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Assessment Ⅰ"
+        },
+        {
+          "title": "Unit 4 Planting trees is good for us."
+        },
+        {
+          "title": "Unit 5 Our Earth looks like this in space."
+        },
+        {
+          "title": "Unit 6 Anne wanted to dance."
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Assessment Ⅱ"
+        },
+        {
+          "title": "Unit 7 I'm not afraid!"
+        },
+        {
+          "title": "Unit 8 International Children's Day."
+        },
+        {
+          "title": "Unit 9 Look at these beautiful places in the world."
+        },
+        {
+          "title": "Let's Know More"
+        },
+        {
+          "title": "Assessment Ⅲ"
+        },
+        {
+          "title": "Let's Read More"
+        }
+      ]
+    }
+  ]
+}
