@@ -1,0 +1,1128 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "冀教版（2012）",
+  "name": "初中英语·冀教版（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1 School and Friends",
+          "children": [
+            {
+              "title": "Lesson 1：Hello!"
+            },
+            {
+              "title": "Lesson 2：Teacher and Students"
+            },
+            {
+              "title": "Lesson 3：Welcome to Our School"
+            },
+            {
+              "title": "Lesson 4：What Is It?"
+            },
+            {
+              "title": "Lesson 5：May I Have a Book?"
+            },
+            {
+              "title": "Lesson 6：Things for School"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Colours and Clothes",
+          "children": [
+            {
+              "title": "Lesson 7：Jenny's New Skirt"
+            },
+            {
+              "title": "Lesson 8：Danny's Favourite Colour"
+            },
+            {
+              "title": "Lesson 9：Whose Coat Is This?"
+            },
+            {
+              "title": "Lesson 10：Clothes for a Cold Day"
+            },
+            {
+              "title": "Lesson 11：Clothes around the World"
+            },
+            {
+              "title": "Lesson 12：Let's Go Shopping!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Body Parts and Feelings",
+          "children": [
+            {
+              "title": "Lesson 13：Body Parts"
+            },
+            {
+              "title": "Lesson 14：Colours and Feelings"
+            },
+            {
+              "title": "Lesson 15：Tall or Short"
+            },
+            {
+              "title": "Lesson 16：Happy or Sad"
+            },
+            {
+              "title": "Lesson 17：Seeing a Doctor"
+            },
+            {
+              "title": "Lesson 18：We All Look Different!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Food and Restaurants",
+          "children": [
+            {
+              "title": "Lesson 19：Time for Breakfast!"
+            },
+            {
+              "title": "Lesson 20：I Like the Supermarket!"
+            },
+            {
+              "title": "Lesson 21：At the Market"
+            },
+            {
+              "title": "Lesson 22：In the Restaurant"
+            },
+            {
+              "title": "Lesson 23：The Corner Store"
+            },
+            {
+              "title": "Lesson 24：Eat Good Food!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Family and Home",
+          "children": [
+            {
+              "title": "Lesson 25：Jenny's Family"
+            },
+            {
+              "title": "Lesson 26：Li Ming's Family"
+            },
+            {
+              "title": "Lesson 27：Danny at Home"
+            },
+            {
+              "title": "Lesson 28：A Family Picnic"
+            },
+            {
+              "title": "Lesson 29：A Birthday Card"
+            },
+            {
+              "title": "Lesson 30：Grandma's Birthday Party"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Let’s Go！",
+          "children": [
+            {
+              "title": "Lesson 31：Let's Go to the Bookstore!"
+            },
+            {
+              "title": "Lesson 32：At the Supermarket"
+            },
+            {
+              "title": "Lesson 33：Let's Go to the Zoo!"
+            },
+            {
+              "title": "Lesson 34：On the Farm"
+            },
+            {
+              "title": "Lesson 35：Let's Go to the Museum!"
+            },
+            {
+              "title": "Lesson 36：Let's Go to the Movie Theatre!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Days and Months",
+          "children": [
+            {
+              "title": "Lesson 37：Seasons and Weather"
+            },
+            {
+              "title": "Lesson 38：Nick's Busy Month"
+            },
+            {
+              "title": "Lesson 39：A Class Calendar"
+            },
+            {
+              "title": "Lesson 40：When Is Your Birthday?"
+            },
+            {
+              "title": "Lesson 41：Holidays"
+            },
+            {
+              "title": "Lesson 42：Happy Holidays!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Countries around the World",
+          "children": [
+            {
+              "title": "Lesson 43：Directions"
+            },
+            {
+              "title": "Lesson 44：Jack's Goodbye Party"
+            },
+            {
+              "title": "Lesson 45：China"
+            },
+            {
+              "title": "Lesson 46：Canada and the U.S."
+            },
+            {
+              "title": "Lesson 47：The U.K. and Australia"
+            },
+            {
+              "title": "Lesson 48：English-Speaking Countries"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1 A Trip to the Silk Road",
+          "children": [
+            {
+              "title": "Lesson 1：A Trip to China"
+            },
+            {
+              "title": "Lesson 2：Meet You in Beijing"
+            },
+            {
+              "title": "Lesson 3：A Visit to Xi'an"
+            },
+            {
+              "title": "Lesson 4：A Visit to Lanzhou"
+            },
+            {
+              "title": "Lesson 5：Another Stop along the Silk Road"
+            },
+            {
+              "title": "Lesson 6：Jenny's Diary"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 It's Show Time！",
+          "children": [
+            {
+              "title": "Lesson 7：What's Your Project about?"
+            },
+            {
+              "title": "Lesson 8：Marco Polo and the Silk Road"
+            },
+            {
+              "title": "Lesson 9：Danny's School Project"
+            },
+            {
+              "title": "Lesson 10：Music and Dance"
+            },
+            {
+              "title": "Lesson 11：Food in China"
+            },
+            {
+              "title": "Lesson 12：A Blog about the Silk Road"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 School Life",
+          "children": [
+            {
+              "title": "Lesson 13：How Is School Going?"
+            },
+            {
+              "title": "Lesson 14：Jenny's School Life"
+            },
+            {
+              "title": "Lesson 15：Making a Difference"
+            },
+            {
+              "title": "Lesson 16：We Are with You!"
+            },
+            {
+              "title": "Lesson 17：School Science Fair"
+            },
+            {
+              "title": "Lesson 18：Teaching in China"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 After-School Activities",
+          "children": [
+            {
+              "title": "Lesson 19：A Dinner Date"
+            },
+            {
+              "title": "Lesson 20：Join Our Club!"
+            },
+            {
+              "title": "Lesson 21：What Is Your Club Type?"
+            },
+            {
+              "title": "Lesson 22：Big Plans for the Weekend"
+            },
+            {
+              "title": "Lesson 23：A Weekend with Grandma"
+            },
+            {
+              "title": "Lesson 24：How Was Your Weekend?"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 I Love Learning English！",
+          "children": [
+            {
+              "title": "Lesson 25：A Phone Friend"
+            },
+            {
+              "title": "Lesson 26：Online Phone Calls"
+            },
+            {
+              "title": "Lesson 27：Amazing English"
+            },
+            {
+              "title": "Lesson 28：How Do I Learn English?"
+            },
+            {
+              "title": "Lesson 29：A Door to the World"
+            },
+            {
+              "title": "Lesson 30：Writing an E-mail in English"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Seasons",
+          "children": [
+            {
+              "title": "Lesson 31：What Strange Weather!"
+            },
+            {
+              "title": "Lesson 32：I Can't Wait for Winter!"
+            },
+            {
+              "title": "Lesson 33：Kim's Favourite Season"
+            },
+            {
+              "title": "Lesson 34：Steven's Report"
+            },
+            {
+              "title": "Lesson 35：Surfing in Sydney"
+            },
+            {
+              "title": "Lesson 36：Spring in China"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Sports and Good Health",
+          "children": [
+            {
+              "title": "Lesson 37：You Are What You Eat!"
+            },
+            {
+              "title": "Lesson 38：Stay Healthy!"
+            },
+            {
+              "title": "Lesson 39：Danny's Report"
+            },
+            {
+              "title": "Lesson 40：Move Your Body"
+            },
+            {
+              "title": "Lesson 41：Were People Healthy Then?"
+            },
+            {
+              "title": "Lesson 42：Know Yourself"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Summer Holiday Is Coming！",
+          "children": [
+            {
+              "title": "Lesson 43：Have a Good Summer!"
+            },
+            {
+              "title": "Lesson 44：Volunteering in Summer"
+            },
+            {
+              "title": "Lesson 45：Baseball Season"
+            },
+            {
+              "title": "Lesson 46：Get Ready for Summer Holiday!"
+            },
+            {
+              "title": "Lesson 47：Summer Plans"
+            },
+            {
+              "title": "Lesson 48：Li Ming's Summer Holiday"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Me and My Class",
+          "children": [
+            {
+              "title": "Lesson 1：Back to School"
+            },
+            {
+              "title": "Lesson 2：Many faces, One Picture"
+            },
+            {
+              "title": "Lesson 3：Getting to Know You!"
+            },
+            {
+              "title": "Lesson 4：Best Friends"
+            },
+            {
+              "title": "Lesson 5：Meet Ms. Liu"
+            },
+            {
+              "title": "Lesson 6：Jenny's Week"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 My Favourite School Subject",
+          "children": [
+            {
+              "title": "Lesson 7：Don't Be Late for Class!"
+            },
+            {
+              "title": "Lesson 8：E-mail Helps!"
+            },
+            {
+              "title": "Lesson 9：I Don't Want to Miss Geography!"
+            },
+            {
+              "title": "Lesson 10：Looking for Lisa"
+            },
+            {
+              "title": "Lesson 11：Lily Learns about China!"
+            },
+            {
+              "title": "Lesson 12：Karen's Hair Stood Up!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Families Celebrate Together",
+          "children": [
+            {
+              "title": "Lesson 13：I love Autumn"
+            },
+            {
+              "title": "Lesson 14：Happy Memories"
+            },
+            {
+              "title": "Lesson 15：A Present for Li Ming"
+            },
+            {
+              "title": "Lesson 16：Happy Thanksgiving!"
+            },
+            {
+              "title": "Lesson 17：Presents from Canada!"
+            },
+            {
+              "title": "Lesson 18：Li Ming's Birthday"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 My Neighbourhood",
+          "children": [
+            {
+              "title": "Lesson 19：The Best Neighbourhood"
+            },
+            {
+              "title": "Lesson 20：No Stopping!"
+            },
+            {
+              "title": "Lesson 21：Eat a Donut and Turn Right"
+            },
+            {
+              "title": "Lesson 22：I Like My Neighbourhood"
+            },
+            {
+              "title": "Lesson 23：People in My Neighbourhood"
+            },
+            {
+              "title": "Lesson 24：I Need a Map!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 My Future",
+          "children": [
+            {
+              "title": "Lesson 25：I Want to Be a Teacher!"
+            },
+            {
+              "title": "Lesson 26：What Will I Be?"
+            },
+            {
+              "title": "Lesson 27：What's Your Advice?"
+            },
+            {
+              "title": "Lesson 28：Rich or Poor? It Doesn't Matter!"
+            },
+            {
+              "title": "Lesson 29：Our Ambitions and Dreams"
+            },
+            {
+              "title": "Lesson 30：A Famous Friend?"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Go with Transportation！",
+          "children": [
+            {
+              "title": "Lesson 31：How Do You Travel?"
+            },
+            {
+              "title": "Lesson 32：Trains Go Faster!"
+            },
+            {
+              "title": "Lesson 33：Life on Wheels"
+            },
+            {
+              "title": "Lesson 34：Flying Donuts"
+            },
+            {
+              "title": "Lesson 35：Future Transportation"
+            },
+            {
+              "title": "Lesson 36：Clean Cars?"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Enjoy Your Hobby",
+          "children": [
+            {
+              "title": "Lesson 37：What's Your Hobby?"
+            },
+            {
+              "title": "Lesson 38：Hobbies Are Fun!"
+            },
+            {
+              "title": "Lesson 39：Danny's Hobby"
+            },
+            {
+              "title": "Lesson 40：What's Paul's Hobby?"
+            },
+            {
+              "title": "Lesson 41：Show and Tell!"
+            },
+            {
+              "title": "Lesson 42：The New Club"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Celebrating Me！",
+          "children": [
+            {
+              "title": "Lesson 43：What Makes You Unique?"
+            },
+            {
+              "title": "Lesson 44：Georgia Plays Basketball"
+            },
+            {
+              "title": "Lesson 45：Be Yourself!"
+            },
+            {
+              "title": "Lesson 46：My Dream"
+            },
+            {
+              "title": "Lesson 47：I Made It!"
+            },
+            {
+              "title": "Lesson 48：Li Ming's Report"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Spring Is Coming！",
+          "children": [
+            {
+              "title": "Lesson 1：How's the Weather?"
+            },
+            {
+              "title": "Lesson 2：It's Getting Warmer!"
+            },
+            {
+              "title": "Lesson 3：The Sun Is Rising"
+            },
+            {
+              "title": "Lesson 4：The Spring City"
+            },
+            {
+              "title": "Lesson 5：Babysitting on a Spring Day"
+            },
+            {
+              "title": "Lesson 6：Stories about Spring"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Plant a Plant！",
+          "children": [
+            {
+              "title": "Lesson 7：Planting Trees"
+            },
+            {
+              "title": "Lesson 8：Why Are Plants Important?"
+            },
+            {
+              "title": "Lesson 9：Gardening with Mary"
+            },
+            {
+              "title": "Lesson 10：Make Your Garden Grow!"
+            },
+            {
+              "title": "Lesson 11：Amazing Plants"
+            },
+            {
+              "title": "Lesson 12：Danny's Plant"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Animals Are Our Friends",
+          "children": [
+            {
+              "title": "Lesson 13：Danny's Big Scare"
+            },
+            {
+              "title": "Lesson 14：Amazing Animals"
+            },
+            {
+              "title": "Lesson 15：The Zoo Is Open"
+            },
+            {
+              "title": "Lesson 16：The Bear Escaped!"
+            },
+            {
+              "title": "Lesson 17：Save the Tigers"
+            },
+            {
+              "title": "Lesson 18：Friendship Between Animals"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 The Internet Connects Us",
+          "children": [
+            {
+              "title": "Lesson 19：How Do You Use the Internet?"
+            },
+            {
+              "title": "Lesson 20：A Computer Helps!"
+            },
+            {
+              "title": "Lesson 21：Books or Computers?"
+            },
+            {
+              "title": "Lesson 22：Travel on the Internet"
+            },
+            {
+              "title": "Lesson 23：The Internet—Good or Bad?"
+            },
+            {
+              "title": "Lesson 24：An E-mail to Grandpa"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Buying and Selling",
+          "children": [
+            {
+              "title": "Lesson 25：Raising money"
+            },
+            {
+              "title": "Lesson 26：Cookies,  Please!"
+            },
+            {
+              "title": "Lesson 27：Business English"
+            },
+            {
+              "title": "Lesson 28：Ms. Liu's Great Idea"
+            },
+            {
+              "title": "Lesson 29：How to Push a Product"
+            },
+            {
+              "title": "Lesson 30：A Cookie Sale"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Be a Champion!",
+          "children": [
+            {
+              "title": "Lesson 31：Don't Fall, Danny!"
+            },
+            {
+              "title": "Lesson 32：My Favourite Record"
+            },
+            {
+              "title": "Lesson 33：2 800 Years of Sports"
+            },
+            {
+              "title": "Lesson 34：Modern Olympics"
+            },
+            {
+              "title": "Lesson 35：The Dream Team"
+            },
+            {
+              "title": "Lesson 36：Classroom Olympics"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Know Our World",
+          "children": [
+            {
+              "title": "Lesson 37：Let's Learn Geography!"
+            },
+            {
+              "title": "Lesson 38：The World Is a Big Place"
+            },
+            {
+              "title": "Lesson 39：Ring Up or Call?"
+            },
+            {
+              "title": "Lesson 40：Body Language"
+            },
+            {
+              "title": "Lesson 41：A Class of the World"
+            },
+            {
+              "title": "Lesson 42：North America"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Save Our World",
+          "children": [
+            {
+              "title": "Lesson 43：Let's Clean Up!"
+            },
+            {
+              "title": "Lesson 44：Environment Clubs"
+            },
+            {
+              "title": "Lesson 45：Let's Sort Garbage!"
+            },
+            {
+              "title": "Lesson 46：Protect Our Environment"
+            },
+            {
+              "title": "Lesson 47：Connected to Nature"
+            },
+            {
+              "title": "Lesson 48：Garbage Is Interesting!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "九年级全册",
+      "children": [
+        {
+          "title": "Unit 1 Stay Healthy",
+          "children": [
+            {
+              "title": "Lesson 1：What's Wrong, Danny?"
+            },
+            {
+              "title": "Lesson 2：A Visit to the Dentist"
+            },
+            {
+              "title": "Lesson 3：Good Food, Good Health"
+            },
+            {
+              "title": "Lesson 4：Don't Smoke, Please!"
+            },
+            {
+              "title": "Lesson 5：Jane's Lucky Life"
+            },
+            {
+              "title": "Lesson 6：Stay Away from the Hospital"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Great People",
+          "children": [
+            {
+              "title": "Lesson 7：What Is the Meaning of Life?"
+            },
+            {
+              "title": "Lesson 8：A Universe of Thought"
+            },
+            {
+              "title": "Lesson 9：China's Most Famous \"Farmer\""
+            },
+            {
+              "title": "Lesson 10：Touch the World"
+            },
+            {
+              "title": "Lesson 11：To China, with Love"
+            },
+            {
+              "title": "Lesson 12：Guess My Hero!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Safety",
+          "children": [
+            {
+              "title": "Lesson 13：Be Careful, Danny!"
+            },
+            {
+              "title": "Lesson 14：Accidents Happen"
+            },
+            {
+              "title": "Lesson 15：My Helmet Saved My Life!"
+            },
+            {
+              "title": "Lesson 16：How Safe Is Your Home?"
+            },
+            {
+              "title": "Lesson 17：Staying Safe in an Earthquake"
+            },
+            {
+              "title": "Lesson 18：Never Catch a Dinosaur"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Stories and Poems",
+          "children": [
+            {
+              "title": "Lesson 19：A Story or a Poem?"
+            },
+            {
+              "title": "Lesson 20：Say It in Five"
+            },
+            {
+              "title": "Lesson 21：The Fable of the Woodcutter"
+            },
+            {
+              "title": "Lesson 22：The Giant (Ⅰ)"
+            },
+            {
+              "title": "Lesson 23：The Giant (Ⅱ)"
+            },
+            {
+              "title": "Lesson 24：Writing a Poem"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Look into Science",
+          "children": [
+            {
+              "title": "Lesson 25：Let's Do an Experiment!"
+            },
+            {
+              "title": "Lesson 26：Keep the Candle Burning"
+            },
+            {
+              "title": "Lesson 27：Planet Danny"
+            },
+            {
+              "title": "Lesson 28：The Study of Living Things"
+            },
+            {
+              "title": "Lesson 29：DNA—The Story of You"
+            },
+            {
+              "title": "Lesson 30：Science Affects Us"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 Movies and Theatre",
+          "children": [
+            {
+              "title": "Lesson 31：A Movie or a Play"
+            },
+            {
+              "title": "Lesson 32：Moving Pictures"
+            },
+            {
+              "title": "Lesson 33：The Fisherman and the Goldfish (I)"
+            },
+            {
+              "title": "Lesson 34：The Fisherman and the Goldfish (II)"
+            },
+            {
+              "title": "Lesson 35：Theatres Are Fun!"
+            },
+            {
+              "title": "Lesson 36：Making Plays Is Fun"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 7 Work for Peace",
+          "children": [
+            {
+              "title": "Lesson 37：Don't Fight!"
+            },
+            {
+              "title": "Lesson 38：Making School a Better Place"
+            },
+            {
+              "title": "Lesson 39：Having Good Relationships in Your Community"
+            },
+            {
+              "title": "Lesson 40：The UN—The Power of Words"
+            },
+            {
+              "title": "Lesson 41：Jenny's Good Advice"
+            },
+            {
+              "title": "Lesson 42：Peace at Last"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Culture Shapes Us",
+          "children": [
+            {
+              "title": "Lesson 43：A Visit to Chinatown"
+            },
+            {
+              "title": "Lesson 44：Popular Sayings"
+            },
+            {
+              "title": "Lesson 45：Different Manners"
+            },
+            {
+              "title": "Lesson 46：Home to Many Cultures"
+            },
+            {
+              "title": "Lesson 47：Good Manners"
+            },
+            {
+              "title": "Lesson 48：Supper with the Bradshaws"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 Communication",
+          "children": [
+            {
+              "title": "Lesson 49：Get Along with Others"
+            },
+            {
+              "title": "Lesson 50：Tips for Good Communication"
+            },
+            {
+              "title": "Lesson 51：What Could Be Wrong?"
+            },
+            {
+              "title": "Lesson 52：The Power of a Smile"
+            },
+            {
+              "title": "Lesson 53：Working in Groups"
+            },
+            {
+              "title": "Lesson 54：How Embarrassing!"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        },
+        {
+          "title": "Unit 10 Get Ready for the Future",
+          "children": [
+            {
+              "title": "Lesson 55：Look into the Future"
+            },
+            {
+              "title": "Lesson 56：Manage Your Time"
+            },
+            {
+              "title": "Lesson 57：Best Wishes"
+            },
+            {
+              "title": "Lesson 58：Ms. Liu's Speech"
+            },
+            {
+              "title": "Lesson 59：Keep Your Choices Open"
+            },
+            {
+              "title": "Lesson 60：Get a Good Education"
+            },
+            {
+              "title": "Unit Review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
