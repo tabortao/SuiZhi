@@ -1,0 +1,781 @@
+{
+  "schema": 1,
+  "stage": "高中",
+  "subject": "英语",
+  "curriculum": "冀教版",
+  "name": "高中英语·冀教版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Being a Teenager",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Friendship",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Dancing with Words",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Culture and Cultural Diversity",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Natural Disasters",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "WRAP IT UP!",
+          "children": [
+            {
+              "title": "UNIT 1 BEING A TEENAGER"
+            },
+            {
+              "title": "UNIT 2 FRIENDSHIP"
+            },
+            {
+              "title": "UNIT 3 DANCING WITH WORDS"
+            },
+            {
+              "title": "UNIT 4 CULTURE AND CULTURAL DIVERSITY"
+            },
+            {
+              "title": "UNIT 5 NATURAL DISASTERS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Family",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 School Life",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Be Active and Healthy!",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Waves of Technology",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Save the Planet",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "WRAP IT UP!",
+          "children": [
+            {
+              "title": "UNIT 1 FAMILY"
+            },
+            {
+              "title": "UNIT 2 SCHOOL LIFE"
+            },
+            {
+              "title": "UNIT 3 BE ACTIVE AND HEALTHY!"
+            },
+            {
+              "title": "UNIT 4 WAVES OF TECHNOLOGY"
+            },
+            {
+              "title": "UNIT 5 SAVE THE PLANET"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 Attitudes Towards Our Elders",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Managing Your Time",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 The Story of Success",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Literature for Identity",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Animals Around Us",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "WRAP IT UP!",
+          "children": [
+            {
+              "title": "UNIT 1 ATTITUDES TOWARDS OUR ELDERS"
+            },
+            {
+              "title": "UNIT 2 MANAGING YOUR TIME"
+            },
+            {
+              "title": "UNIT 3 THE STORY OF SUCCESS"
+            },
+            {
+              "title": "UNIT 4 LITERATURE FOR IDENTITY"
+            },
+            {
+              "title": "UNIT 5 ANIMALS AROUND US"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 What Kind of Learner Am I?",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Movie, Mirror of Life",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 More Than a  Meal",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 literature for Self-Understanding",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in  Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Learning Through Travel",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "WRAP IT UP!",
+          "children": [
+            {
+              "title": "UNIT 1 WHAT KIND OF LEARNER AM I?"
+            },
+            {
+              "title": "UNIT 2 MOVIE, MIRROR OF LIFE"
+            },
+            {
+              "title": "UNIT 3 MORE THAN A MEAL"
+            },
+            {
+              "title": "UNIT 4 LITERATURE FOR SELF-UNDERSTANDING"
+            },
+            {
+              "title": "UNIT 5 LEARNING THROUGH TRAVEL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第二册",
+      "children": [
+        {
+          "title": "Unit 1 Achieving My Best",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Let's Talk Music!",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Relieving Stress in Your Life",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Family Festivals",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Geography",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "WRAP IT UP!",
+          "children": [
+            {
+              "title": "UNIT 1 ACHIEVING MY BEST"
+            },
+            {
+              "title": "UNIT 2 LET'S TALK MUSIC!"
+            },
+            {
+              "title": "UNIT 3 RELIEVING STRESS IN YOUR LIFE"
+            },
+            {
+              "title": "UNIT 4 FAMILY FESTIVALS"
+            },
+            {
+              "title": "UNIT 5 GEOGRAPHY"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第三册",
+      "children": [
+        {
+          "title": "Unit 1 What's Being Gifted",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Science Fiction",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Confucius and Today's Society",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 The Rise of Bioengineering",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Self-Control",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "WRAP IT UP!",
+          "children": [
+            {
+              "title": "UNIT 1 WHAT'S BEING GIFTED"
+            },
+            {
+              "title": "UNIT 2 SCIENCE FICTION"
+            },
+            {
+              "title": "UNIT 3 CONFUCIUS AND TODAY'S SOCIETY"
+            },
+            {
+              "title": "UNIT 4 THE RISE OF BIOENGINEERING"
+            },
+            {
+              "title": "UNIT 5 SELF-CONTROL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第四册",
+      "children": [
+        {
+          "title": "Unit 1 Caring for Each Other",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Poetry-Calling Forth The Riches of Life",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Chinese Painting and Artists",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Rules Are Rules!",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Humankind and  Nature",
+          "children": [
+            {
+              "title": "Section 1 Reading for Meaning"
+            },
+            {
+              "title": "Section 2 Learning Through Practice"
+            },
+            {
+              "title": "Section 3 Using English in Context"
+            },
+            {
+              "title": "Section 4 Expanding Our Horizons"
+            }
+          ]
+        },
+        {
+          "title": "WRAP IT UP!",
+          "children": [
+            {
+              "title": "UNIT 1 CARING FOR EACH OTHER"
+            },
+            {
+              "title": "UNIT 2 POETRY — CALLING FORTH THE RICHES OF LIFE"
+            },
+            {
+              "title": "UNIT 3 CHINESE PAINTING AND ARTISTS"
+            },
+            {
+              "title": "UNIT 4 RULES ARE RULES!"
+            },
+            {
+              "title": "UNIT 5 HUMANKIND AND NATURE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
