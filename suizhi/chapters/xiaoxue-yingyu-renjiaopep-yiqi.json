@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "人教PEP版（一起）",
+  "name": "小学英语·人教PEP版（一起）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "一年级上册",
+      "children": [
+        {
+          "title": "Unit1 Hello!"
+        },
+        {
+          "title": "Unit2 My first class"
+        },
+        {
+          "title": "Unit3 Look, listen and learn"
+        },
+        {
+          "title": "Unit4 Ready for school"
+        },
+        {
+          "title": "Unit5 People around me"
+        }
+      ]
+    },
+    {
+      "title": "一年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Nice boys and girls"
+        },
+        {
+          "title": "Unit 2 Wash, brush, clean!"
+        },
+        {
+          "title": "Unit 3 Eat well"
+        },
+        {
+          "title": "Unit 4 My pet"
+        },
+        {
+          "title": "Unit 5 Everyone is special!"
+        }
+      ]
+    },
+    {
+      "title": "二年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Fun numbers and letters"
+        },
+        {
+          "title": "Unit 2 A great picture"
+        },
+        {
+          "title": "Unit 3 Helpful hands"
+        },
+        {
+          "title": "Unit 4 I'm happy!"
+        },
+        {
+          "title": "Unit 5 Work time"
+        },
+        {
+          "title": "Revision"
+        }
+      ]
+    },
+    {
+      "title": "二年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Put on my coat!"
+        },
+        {
+          "title": "Unit 2 Play safely"
+        },
+        {
+          "title": "Unit 3 I can do it!"
+        },
+        {
+          "title": "Unit 4 Let's design a park!"
+        },
+        {
+          "title": "Unit 5 Let's play together!"
+        }
+      ]
+    }
+  ]
+}
