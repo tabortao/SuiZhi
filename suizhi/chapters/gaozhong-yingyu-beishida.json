@@ -1,0 +1,690 @@
+{
+  "schema": 1,
+  "stage": "高中",
+  "subject": "英语",
+  "curriculum": "北师大版",
+  "name": "高中英语·北师大版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Life Choices",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 Lifestyles"
+            },
+            {
+              "title": "Lesson 2 Understanding and Coping with Stress"
+            },
+            {
+              "title": "Lesson 3 Your Life Is What You Make It"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Sports and Fitness",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 The Underdog"
+            },
+            {
+              "title": "Lesson 2 Rules of the Game"
+            },
+            {
+              "title": "Lesson 3 Running and Fitness"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Celebrations",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 Spring Festival"
+            },
+            {
+              "title": "Lesson 2 Special Occasions"
+            },
+            {
+              "title": "Lesson 3 Memories of Christmas"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 1 LIFE CHOICES"
+            },
+            {
+              "title": "UNIT 2 SPORTS AND FITNESS"
+            },
+            {
+              "title": "UNIT 3 CELEBRATIONS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第二册",
+      "children": [
+        {
+          "title": "Unit 4 Information Technology",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 Avatars"
+            },
+            {
+              "title": "Lesson 2 Apps"
+            },
+            {
+              "title": "Lesson 3 Internet and friendships"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Humans and Nature",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 A sea story"
+            },
+            {
+              "title": "Lesson 2 Professional rescue team"
+            },
+            {
+              "title": "Lesson 3 Race to the pole"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 The Admirable",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 A medical pioneer"
+            },
+            {
+              "title": "Lesson 2 History makers"
+            },
+            {
+              "title": "Lesson 3 The superhero behind superman"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 4 INFORMATION TECHNOLOGY"
+            },
+            {
+              "title": "UNIT 5 HUMANS AND NATURE"
+            },
+            {
+              "title": "UNIT 6 THE ADMIRABLE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "必修第三册",
+      "children": [
+        {
+          "title": "Unit 7 Art",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 Masterpieces"
+            },
+            {
+              "title": "Lesson 2 Beijing Opera"
+            },
+            {
+              "title": "Lesson 3 A Musical Genius"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Green Living",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 Roots and Shoots"
+            },
+            {
+              "title": "Lesson 2 Greening the Desert"
+            },
+            {
+              "title": "Lesson 3 \"White Bikes\" on the Road"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 Learning",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 Active Learning"
+            },
+            {
+              "title": "Lesson 2 Language Learning Tips"
+            },
+            {
+              "title": "Lesson 3 The Secrets of Your Memory"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 7 ART"
+            },
+            {
+              "title": "UNIT 8 GREEN LIVING"
+            },
+            {
+              "title": "UNIT 9 LEARNING"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第一册",
+      "children": [
+        {
+          "title": "Unit 1 Relationships",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 Teachers"
+            },
+            {
+              "title": "Lesson 2 How Do We Like Teachers' Feed back?"
+            },
+            {
+              "title": "Lesson 3 So Close, Yet So Far"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Success",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 Money vs Success"
+            },
+            {
+              "title": "Lesson 2 Top Five Secrets of Success"
+            },
+            {
+              "title": "Lesson 3 Getting to the Top"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Conservation",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 The Sixth Extinction"
+            },
+            {
+              "title": "Lesson 2 War on Plastic Packets"
+            },
+            {
+              "title": "Lesson 3 The Road to Destruction"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 1 RELATIONSHIPS"
+            },
+            {
+              "title": "UNIT 2 SUCCESS"
+            },
+            {
+              "title": "UNIT 3 CONSERVATION"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第二册",
+      "children": [
+        {
+          "title": "Unit 4 Humour",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 What's So Funny?"
+            },
+            {
+              "title": "Lesson 2 Why Do We Need Humour?"
+            },
+            {
+              "title": "Lesson 3 My Favourite Comedian"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 5 Education",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 Enlightening a Mind"
+            },
+            {
+              "title": "Lesson 2 The Objectives of Education"
+            },
+            {
+              "title": "Lesson 3 Understanding"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 6 The Media",
+          "children": [
+            {
+              "title": "Topic Talk"
+            },
+            {
+              "title": "Lesson 1 From Page to Screen"
+            },
+            {
+              "title": "Lesson 2 Questions about Media"
+            },
+            {
+              "title": "Lesson 3 The Advertising Game"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 4 HUMOUR"
+            },
+            {
+              "title": "UNIT 5 EDUCATION"
+            },
+            {
+              "title": "UNIT 6 THE MEDIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第三册",
+      "children": [
+        {
+          "title": "Unit 7 Careers",
+          "children": [
+            {
+              "title": "Topic talk: Careers"
+            },
+            {
+              "title": "Lesson 1 EQ:IQ"
+            },
+            {
+              "title": "Lesson 2 Career Skills"
+            },
+            {
+              "title": "Lesson 3 Meet the New Boss:You"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 8 Literature",
+          "children": [
+            {
+              "title": "Topic talk:Literature"
+            },
+            {
+              "title": "Lesson 1 The Last Leaf"
+            },
+            {
+              "title": "Lesson 2 Poetry"
+            },
+            {
+              "title": "Lesson 3 20,000Leagues Under the Sea"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 9 Human Biology",
+          "children": [
+            {
+              "title": "Topic talk: Human Biology"
+            },
+            {
+              "title": "Lesson 1 To Clone or Not to Clone"
+            },
+            {
+              "title": "Lesson 2 Brain Power"
+            },
+            {
+              "title": "Lesson 3 Epidemics Explained"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 7 CAREERS"
+            },
+            {
+              "title": "UNIT 8 LITERATURE"
+            },
+            {
+              "title": "UNIT 9 HUMAN BIOLOGY"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "选择性必修第四册",
+      "children": [
+        {
+          "title": "Unit 10 Connections",
+          "children": [
+            {
+              "title": "Topic talk:Connections"
+            },
+            {
+              "title": "Lesson 1 How Closely Connected Are We?"
+            },
+            {
+              "title": "Lesson 2 Community Spirit"
+            },
+            {
+              "title": "Lesson 3 Anne of Green Gables"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 11 Conflict and Compromise",
+          "children": [
+            {
+              "title": "Topic talk:Conflict and Compromise"
+            },
+            {
+              "title": "Lesson 1 Living in a Community"
+            },
+            {
+              "title": "Lesson 2 Dealing with Conflict"
+            },
+            {
+              "title": "Lesson 3 War Memories"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "Unit 12 Innovation",
+          "children": [
+            {
+              "title": "Topic talk: Innovation"
+            },
+            {
+              "title": "Lesson 1 Scientific Breakthroughs"
+            },
+            {
+              "title": "Lesson 2 Aha Moment"
+            },
+            {
+              "title": "Lesson 3 Stephen Hawking"
+            },
+            {
+              "title": "Writing Workshop"
+            },
+            {
+              "title": "Viewing Workshop"
+            },
+            {
+              "title": "Reading Club"
+            }
+          ]
+        },
+        {
+          "title": "WORKBOOK",
+          "children": [
+            {
+              "title": "UNIT 10 CONNECTIONS"
+            },
+            {
+              "title": "UNIT 11 CONFLICT AND COMPROMISE"
+            },
+            {
+              "title": "UNIT 12 INNOVATION"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
