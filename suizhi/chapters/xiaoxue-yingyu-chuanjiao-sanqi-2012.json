@@ -1,0 +1,595 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "川教版（三起）（2012）",
+  "name": "小学英语·川教版（三起）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Lesson A Hello!"
+        },
+        {
+          "title": "Lesson B I Love You"
+        },
+        {
+          "title": "Lesson C Goodbye!"
+        },
+        {
+          "title": "Lesson D I'm Sunny"
+        },
+        {
+          "title": "Lesson E Oh, You're Baby Bear!"
+        },
+        {
+          "title": "Lesson F Good Night!"
+        },
+        {
+          "title": "Lesson G Self-assessment"
+        },
+        {
+          "title": "Lesson H What's Your Name?"
+        },
+        {
+          "title": "Lesson I I Clap One"
+        },
+        {
+          "title": "Lesson J How Old Are You?"
+        },
+        {
+          "title": "Lesson K Let's Sing a Song"
+        },
+        {
+          "title": "Lesson L Time for Class"
+        },
+        {
+          "title": "Lesson M Where Are You?"
+        },
+        {
+          "title": "Lesson N Self-assessment"
+        },
+        {
+          "title": "Lesson O What Colour?"
+        },
+        {
+          "title": "Lesson P Find Your Partner"
+        },
+        {
+          "title": "Lesson Q Big or Small?"
+        },
+        {
+          "title": "Lesson R Apple, Apple, I Like You!"
+        },
+        {
+          "title": "Lesson S Happy Birthday to You!"
+        },
+        {
+          "title": "Lesson T Self-assessment"
+        },
+        {
+          "title": "Lesson U Merry Christmas!"
+        },
+        {
+          "title": "Lesson V Happy New Year!"
+        },
+        {
+          "title": "Lesson W One Foot and Two Feet"
+        },
+        {
+          "title": "Lesson X I Can Count"
+        },
+        {
+          "title": "Lesson Y They Can Dance"
+        },
+        {
+          "title": "Lesson Z Self-assessment"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Lesson A How Are You?"
+        },
+        {
+          "title": "Lesson B This Is My Son."
+        },
+        {
+          "title": "Lesson C I'm from the USA."
+        },
+        {
+          "title": "Lesson D Let's Play a Game."
+        },
+        {
+          "title": "Lesson E What's This?"
+        },
+        {
+          "title": "Lesson F What's That?"
+        },
+        {
+          "title": "Lesson G Self-assessment"
+        },
+        {
+          "title": "Lesson H What Day Is Today?"
+        },
+        {
+          "title": "Lesson I How's the Weather?"
+        },
+        {
+          "title": "Lesson J Fly a Kite"
+        },
+        {
+          "title": "Lesson K Do Like This."
+        },
+        {
+          "title": "Lesson L What a Beautiful Kite!"
+        },
+        {
+          "title": "Lesson M Animals on the Farm"
+        },
+        {
+          "title": "Lesson N Self-assessment"
+        },
+        {
+          "title": "Lesson O Can You Fly?"
+        },
+        {
+          "title": "Lesson P What Can You Do?"
+        },
+        {
+          "title": "Lesson Q Oh, Yucky!"
+        },
+        {
+          "title": "Lesson R How Yummy!"
+        },
+        {
+          "title": "Lesson S Good manners"
+        },
+        {
+          "title": "Lesson T Self-assessment"
+        },
+        {
+          "title": "Lesson U A Chicken or Seven Chickens?"
+        },
+        {
+          "title": "Lesson V How Many Rabbits?"
+        },
+        {
+          "title": "Lesson W So Many Ants!"
+        },
+        {
+          "title": "Lesson X It's Raining Hard."
+        },
+        {
+          "title": "Lesson Y ABC Song"
+        },
+        {
+          "title": "Lesson Z Self-assessment"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Our School Day",
+          "children": [
+            {
+              "title": "Lesson 1 What Time Is It?"
+            },
+            {
+              "title": "Lesson 2 Where Are You from?"
+            },
+            {
+              "title": "Lesson 3 Happy Teachers' Day!"
+            },
+            {
+              "title": "Lesson 4 What's the Game?"
+            },
+            {
+              "title": "Lesson 5 I Don't Like Coffee."
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Things Around Us",
+          "children": [
+            {
+              "title": "Lesson 1 It's Windy and Cool."
+            },
+            {
+              "title": "Lesson 2 What Season Is It Now?"
+            },
+            {
+              "title": "Lesson 3 What's Your Favourite Season?"
+            },
+            {
+              "title": "Lesson 4 What's for Your Breakfast?"
+            },
+            {
+              "title": "Lesson 5 Making a Spinner"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 About Me",
+          "children": [
+            {
+              "title": "Lesson 1 This Is Me"
+            },
+            {
+              "title": "Lesson 2 My Good Friends."
+            },
+            {
+              "title": "Lesson 3 My Favourite Colour"
+            },
+            {
+              "title": "Lesson 4 My Favourite Toy"
+            },
+            {
+              "title": "Lesson 5 My Pet dog."
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Our Lessons",
+          "children": [
+            {
+              "title": "Lesson 1 Let's Do Sums."
+            },
+            {
+              "title": "Lesson 2 What's the Missing Number?"
+            },
+            {
+              "title": "Lesson 3 Talking about Animals"
+            },
+            {
+              "title": "Lesson 4 Do you like swimming?"
+            },
+            {
+              "title": "Lesson 5 Where's the Spider?"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Meeting a New Teacher",
+          "children": [
+            {
+              "title": "Lesson 1 Who Is She?"
+            },
+            {
+              "title": "Lesson 2 Greeting Song"
+            },
+            {
+              "title": "Lesson 3 What Does It Mean?"
+            },
+            {
+              "title": "Lesson 4 What's Her Name?"
+            },
+            {
+              "title": "Lesson 5 What's He Like?"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Having a Picnic",
+          "children": [
+            {
+              "title": "Lesson 1 How about a Picnic?"
+            },
+            {
+              "title": "Lesson 2 Saying Cheese"
+            },
+            {
+              "title": "Lesson 3 Are You Tired?"
+            },
+            {
+              "title": "Lesson 4 What Do You Like?"
+            },
+            {
+              "title": "Lesson 5 What Are Those?"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Visiting a Zoo",
+          "children": [
+            {
+              "title": "Lesson 1 Where Are You Going?"
+            },
+            {
+              "title": "Lesson 2 There Is a Red Goldfish."
+            },
+            {
+              "title": "Lesson 3 There Are Many Animals."
+            },
+            {
+              "title": "Lesson 4 Welcome to the Dog Show!"
+            },
+            {
+              "title": "Lesson 5 Good News"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 4 Enjoying a Birthday",
+          "children": [
+            {
+              "title": "Lesson 1 You Look So Happy."
+            },
+            {
+              "title": "Lesson 2 This Is a Present for You."
+            },
+            {
+              "title": "Lesson 3 When Is Your Birthday?"
+            },
+            {
+              "title": "Lesson 4 Making a Party Hat"
+            },
+            {
+              "title": "Lesson 5 I Want Ten Cakes."
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Favourite Subjects",
+          "children": [
+            {
+              "title": "Lesson 1 Whose Book Is It?"
+            },
+            {
+              "title": "Lesson 2 I Have Music Class On Friday."
+            },
+            {
+              "title": "Lesson 3 What Subject Do You Like Best?"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Interesting Lessons",
+          "children": [
+            {
+              "title": "Lesson 1 What's the Missing Word?"
+            },
+            {
+              "title": "Lesson 2 What's an Insect?"
+            },
+            {
+              "title": "Lesson 3 Where Is the Eiffel Tower?"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Happy Family",
+          "children": [
+            {
+              "title": "Lesson 1 Welcome to My Home!"
+            },
+            {
+              "title": "Lesson 2 My Family Tree"
+            },
+            {
+              "title": "Lesson 3 What's Your Father's Job?"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "五年级下册",
+      "children": [
+        {
+          "title": "Unit 1 We Love Nature",
+          "children": [
+            {
+              "title": "Lesson 1 Planting Trees"
+            },
+            {
+              "title": "Lesson 2 Talking about Squirrels"
+            },
+            {
+              "title": "Lesson 3 A Book about Animals"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "UNIT 2 Four Seasons",
+          "children": [
+            {
+              "title": "Lesson 1 Seasons and Clothes"
+            },
+            {
+              "title": "Lesson 2 Seasons and  Months"
+            },
+            {
+              "title": "Lesson 3 Seasons and Culture"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "UNIT 3 A Birthday Party",
+          "children": [
+            {
+              "title": "Lesson 1 Coming to My Party"
+            },
+            {
+              "title": "Lesson 2 Buying a Present"
+            },
+            {
+              "title": "Lesson 3 Having a Birthday Party"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 School Life",
+          "children": [
+            {
+              "title": "Lesson 1 I'm New Here."
+            },
+            {
+              "title": "Lesson 2 Our School Is Beautiful."
+            },
+            {
+              "title": "Lesson 3 Happy Teachers' Day!"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Visiting Friends",
+          "children": [
+            {
+              "title": "Lesson 1 What a Nice Room!"
+            },
+            {
+              "title": "Lesson 2 How Did You Come Here?"
+            },
+            {
+              "title": "Lesson 3 What a Mess!"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Interesting Festivals",
+          "children": [
+            {
+              "title": "Lesson 1 Happy Halloween!"
+            },
+            {
+              "title": "Lesson 2 Thanksgiving Day"
+            },
+            {
+              "title": "Lesson 3 Merry Christmas!"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Different Jobs",
+          "children": [
+            {
+              "title": "Lesson 1 What Does Your Father Do?"
+            },
+            {
+              "title": "Lesson 2 Which Dress Is Better?"
+            },
+            {
+              "title": "Lesson 3 What's Wrong with You?"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 2 Colourful Life",
+          "children": [
+            {
+              "title": "Lesson 1 When Do You Get up?"
+            },
+            {
+              "title": "Lesson 2 Where Shall We Meet?"
+            },
+            {
+              "title": "Lesson 3 Tell What It Is by Feeling"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        },
+        {
+          "title": "Unit 3 Magic World",
+          "children": [
+            {
+              "title": "Lesson 1 He was a beautiful butterfly"
+            },
+            {
+              "title": "Lesson 2 How is New York?"
+            },
+            {
+              "title": "Lesson 3 It looks like a heart"
+            },
+            {
+              "title": "Self-assessment"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
