@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "stage": "小学",
+  "subject": "英语",
+  "curriculum": "人教大同版",
+  "name": "小学英语·人教大同版",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "三年级上册",
+      "children": [
+        {
+          "title": "Unit1 Making new friends"
+        },
+        {
+          "title": "Unit2 My family"
+        },
+        {
+          "title": "Unit3 In my schoolbag"
+        },
+        {
+          "title": "Unit4 In the classroom"
+        },
+        {
+          "title": "Unit5 Fun at the zoo"
+        },
+        {
+          "title": "Unit6 My puppets"
+        }
+      ]
+    },
+    {
+      "title": "三年级下册",
+      "children": [
+        {
+          "title": "Unit 1 All about fruit"
+        },
+        {
+          "title": "Unit 2 Dream toys"
+        },
+        {
+          "title": "Unit 3 Things in the park"
+        },
+        {
+          "title": "Unit 4 Actions"
+        },
+        {
+          "title": "Unit 5 Our clothes"
+        },
+        {
+          "title": "Unit 6 Our pets"
+        }
+      ]
+    },
+    {
+      "title": "四年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Places in a city"
+        },
+        {
+          "title": "Unit 2 Sports Day"
+        },
+        {
+          "title": "Unit 3 School surprise"
+        },
+        {
+          "title": "Unit 4 Food shopping"
+        },
+        {
+          "title": "Unit 5 Getting around"
+        },
+        {
+          "title": "Unit 6 Jobs Day"
+        }
+      ]
+    },
+    {
+      "title": "四年级下册",
+      "children": [
+        {
+          "title": "Unit 1 The weather outside"
+        },
+        {
+          "title": "Unit 2 Seasons of fun"
+        },
+        {
+          "title": "Unit 3 Time to get up"
+        },
+        {
+          "title": "Unit 4 A busy week"
+        },
+        {
+          "title": "Unit 5 Festival fun"
+        },
+        {
+          "title": "Unit 6 Story time"
+        }
+      ]
+    },
+    {
+      "title": "五年级上册",
+      "children": [
+        {
+          "title": "Unit 1 The new school year plan"
+        },
+        {
+          "title": "Unit 2 My weekly plan"
+        },
+        {
+          "title": "Unit 3 Having fun"
+        },
+        {
+          "title": "Unit 4 Fun with clubs"
+        },
+        {
+          "title": "Unit 5 My hometown"
+        },
+        {
+          "title": "Unit 6 Holidays"
+        }
+      ]
+    },
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 How do you feel?"
+        },
+        {
+          "title": "Unit 2 Let's get along!"
+        },
+        {
+          "title": "Unit 3 Read to learn"
+        },
+        {
+          "title": "Unit 4 Good manners"
+        },
+        {
+          "title": "Unit 5 Around the world"
+        },
+        {
+          "title": "Unit 6 World festivals"
+        }
+      ]
+    }
+  ]
+}
