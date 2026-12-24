@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "stage": "初中",
+  "subject": "英语",
+  "curriculum": "人教版（五四学制）（2012）",
+  "name": "初中英语·人教版（五四学制）（2012）",
+  "source": "public",
+  "updatedAt": "2026-12-24",
+  "nodes": [
+    {
+      "title": "六年级上册",
+      "children": [
+        {
+          "title": "Unit 1 Good morning!"
+        },
+        {
+          "title": "Unit 2 What's this in English?"
+        },
+        {
+          "title": "Unit 3 What color is it?"
+        },
+        {
+          "title": "Unit 4 My name's Gina."
+        },
+        {
+          "title": "Unit 5 This is my sister."
+        },
+        {
+          "title": "Unit 6 Is this your pencil?"
+        },
+        {
+          "title": "Unit 7 Where's my schoolbag?"
+        },
+        {
+          "title": "Unit 8 Do you have a soccer ball?"
+        }
+      ]
+    },
+    {
+      "title": "六年级下册",
+      "children": [
+        {
+          "title": "Unit 1  Do you like bananas?"
+        },
+        {
+          "title": "Unit 2  How much are these socks?"
+        },
+        {
+          "title": "Unit 3  When is your birthday?"
+        },
+        {
+          "title": "Unit 4  My favorite subject is science."
+        },
+        {
+          "title": "Unit 5  Can you play the guitar?"
+        },
+        {
+          "title": "Unit 6  What time do you go to school?"
+        },
+        {
+          "title": "Unit 7  How do you get to school?"
+        },
+        {
+          "title": "Unit 8  Don't eat in class."
+        }
+      ]
+    },
+    {
+      "title": "七年级上册",
+      "children": [
+        {
+          "title": "Unit 1  Why do you like pandas?"
+        },
+        {
+          "title": "Unit 2  I'm wathcing TV."
+        },
+        {
+          "title": "Unit 3  It's raining!"
+        },
+        {
+          "title": "Unit 4  Is there a post office near here?"
+        },
+        {
+          "title": "Unit 5  What does he look like?"
+        },
+        {
+          "title": "Unit 6  I'd like some noodles."
+        },
+        {
+          "title": "Unit 7  How was your school trip?"
+        },
+        {
+          "title": "Unit 8  What did you do last weekend?"
+        },
+        {
+          "title": "Unit 9  How often do you exercise?"
+        }
+      ]
+    },
+    {
+      "title": "七年级下册",
+      "children": [
+        {
+          "title": "Unit 1  Where did you go on vacation?"
+        },
+        {
+          "title": "Unit 2  I'm more outgoing than my sister."
+        },
+        {
+          "title": "Unit 3  What's the best movie theater?"
+        },
+        {
+          "title": "Unit 4  Do you want to watch a game show?"
+        },
+        {
+          "title": "Unit 5  I'm going to study computer science."
+        },
+        {
+          "title": "Unit 6  Will people have robots?"
+        },
+        {
+          "title": "Unit 7  How do you make a banana milk shake?"
+        },
+        {
+          "title": "Unit 8  Can you come to my party?"
+        },
+        {
+          "title": "Unit 9  If you go to the party, you'll have a great time!"
+        }
+      ]
+    },
+    {
+      "title": "八年级上册",
+      "children": [
+        {
+          "title": "Unit 1  What's the matter?"
+        },
+        {
+          "title": "Unit 2  I’ll help to clean up the city parks."
+        },
+        {
+          "title": "Unit 3  Could you please clean your room?"
+        },
+        {
+          "title": "Unit 4  Why don't you talk to your parents?"
+        },
+        {
+          "title": "Unit 5  What were you doing when the rainstorm came?"
+        },
+        {
+          "title": "Unit 6  An old man tried to move the mountains."
+        },
+        {
+          "title": "Unit 7  What's the highest mountain in the world?"
+        }
+      ]
+    },
+    {
+      "title": "八年级下册",
+      "children": [
+        {
+          "title": "Unit 1 Have you read Treasure Island yet?"
+        },
+        {
+          "title": "Unit 2 Have you ever been to a museum?"
+        },
+        {
+          "title": "Unit 3 I have had this bike for three years."
+        },
+        {
+          "title": "Unit 4 How can we become good learners?"
+        },
+        {
+          "title": "Unit 5 I think that mooncakes are delicious."
+        },
+        {
+          "title": "Unit 6 Could you please tell me where the restrooms are?"
+        },
+        {
+          "title": "Unit 7 I used to be afraid of the dark."
+        }
+      ]
+    },
+    {
+      "title": "九年级全册"
+    }
+  ]
+}
