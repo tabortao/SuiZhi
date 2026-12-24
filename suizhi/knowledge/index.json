@@ -44,11 +44,83 @@
     },
     {
       "stage": "初中",
+      "subject": "道德与法治",
+      "name": "初中道德与法治知识点",
+      "file": "chuzhong-daodeyufazhi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1747
+    },
+    {
+      "stage": "初中",
+      "subject": "地理",
+      "name": "初中地理知识点",
+      "file": "chuzhong-dili.json",
+      "updated": "2026-12-24",
+      "nodeCount": 998
+    },
+    {
+      "stage": "初中",
+      "subject": "化学",
+      "name": "初中化学知识点",
+      "file": "chuzhong-huaxue.json",
+      "updated": "2026-12-24",
+      "nodeCount": 672
+    },
+    {
+      "stage": "初中",
+      "subject": "科学",
+      "name": "初中科学知识点",
+      "file": "chuzhong-kexue.json",
+      "updated": "2026-12-24",
+      "nodeCount": 981
+    },
+    {
+      "stage": "初中",
+      "subject": "历史",
+      "name": "初中历史知识点",
+      "file": "chuzhong-lishi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1593
+    },
+    {
+      "stage": "初中",
+      "subject": "历史与社会",
+      "name": "初中历史与社会知识点",
+      "file": "chuzhong-lishiyushehui.json",
+      "updated": "2026-12-24",
+      "nodeCount": 241
+    },
+    {
+      "stage": "初中",
+      "subject": "生物",
+      "name": "初中生物知识点",
+      "file": "chuzhong-shengwu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 487
+    },
+    {
+      "stage": "初中",
       "subject": "数学",
       "name": "初中数学知识点",
       "file": "chuzhong-shuxue.json",
       "updated": "2026-12-23",
       "nodeCount": 1696
+    },
+    {
+      "stage": "初中",
+      "subject": "物理",
+      "name": "初中物理知识点",
+      "file": "chuzhong-wuli.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1372
+    },
+    {
+      "stage": "初中",
+      "subject": "信息技术",
+      "name": "初中信息技术知识点",
+      "file": "chuzhong-xinxijishu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 147
     },
     {
       "stage": "初中",
@@ -68,11 +140,99 @@
     },
     {
       "stage": "高中",
+      "subject": "地理",
+      "name": "高中地理知识点",
+      "file": "gaozhong-dili.json",
+      "updated": "2026-12-24",
+      "nodeCount": 906
+    },
+    {
+      "stage": "高中",
+      "subject": "化学",
+      "name": "高中化学知识点",
+      "file": "gaozhong-huaxue.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1730
+    },
+    {
+      "stage": "高中",
+      "subject": "历史",
+      "name": "高中历史知识点",
+      "file": "gaozhong-lishi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1313
+    },
+    {
+      "stage": "高中",
+      "subject": "日语",
+      "name": "高中日语知识点",
+      "file": "gaozhong-riyu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1115
+    },
+    {
+      "stage": "高中",
+      "subject": "生物",
+      "name": "高中生物知识点",
+      "file": "gaozhong-shengwu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 633
+    },
+    {
+      "stage": "高中",
       "subject": "数学",
       "name": "高中数学知识点",
       "file": "gaozhong-shuxue.json",
       "updated": "2026-12-23",
       "nodeCount": 2131
+    },
+    {
+      "stage": "高中",
+      "subject": "通用技术",
+      "name": "高中通用技术知识点",
+      "file": "gaozhong-tongyongjishu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 136
+    },
+    {
+      "stage": "高中",
+      "subject": "物理",
+      "name": "高中物理知识点",
+      "file": "gaozhong-wuli.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1272
+    },
+    {
+      "stage": "高中",
+      "subject": "信息技术",
+      "name": "高中信息技术知识点",
+      "file": "gaozhong-xinxijishu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 452
+    },
+    {
+      "stage": "高中",
+      "subject": "英语",
+      "name": "高中英语知识点",
+      "file": "gaozhong-yingyu.json",
+      "updated": "2026-12-24",
+      "nodeCount": 823
+    },
+    {
+      "stage": "高中",
+      "subject": "语文",
+      "name": "高中语文知识点",
+      "file": "gaozhong-yuwen.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1312
+    },
+    {
+      "stage": "高中",
+      "subject": "政治",
+      "name": "高中政治知识点",
+      "file": "gaozhong-zhengzhi.json",
+      "updated": "2026-12-24",
+      "nodeCount": 1586
     }
   ]
 }
