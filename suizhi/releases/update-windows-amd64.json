@@ -1,42 +1,42 @@
 {
-  "version": "0.16.1",
-  "notes": "### Fixed\n\n- 切题录题页面编辑或 AI 排版后直接点「存入题库」，智能题库里保存的是最新修改排版的内容。\n- 题目卡片上新建标签可直接回车创建，不再提示「至少需要选择年级与科目」。",
-  "date": "2026-12-29T12:23:23Z",
-  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.16.1/suizhi-0.16.1-windows-amd64.tar.gz",
-  "size": 117673200,
-  "signature": "6kGqpAh3RuuavRPeeGyVYDHXdvKfi9XPzmvfA6gzCMk3/BC2EX6RmE9hsHxy5vrGHq0KVGyVxlliO8+brLU/Dg==",
+  "version": "0.17.0",
+  "notes": "### Added\n\n- 智能题库工具栏新增刷新按钮，从其他页面进入时也会自动刷新。\n- 题目列表可按章节顺序排序，筛选面板中可切回「最新录入」；MCP 搜索支持 sort=chapter。\n- 配置了视觉大模型时，识别完成自动用 AI 判断题型、检查错误并优化排版。\n- 疑似重复题目可选择「不加入题库」「加入题库」或「替换旧题目」（新题入题库并删除旧题）。\n\n### Changed\n\n- 识别结果默认按题目拆分为单题卡片，合并为一张卡片改为手动选择；图片识别完成后直接追加到当前页面，不再需要点「追加题目」「替换题目」。\n- 去掉「AI 校对」勾选项，配置了视觉大模型即自动执行。\n\n### Fixed\n\n- 学科、课程、年级、学期只保留下拉菜单中存在的值（学科不再写成「初中数学」），MCP 保存题目同样处理。\n- `\\wideparen{AB}` 等弧线记号在题目页与公式编辑器正常显示。\n- 选择题识别后即使被归为内容块，也会恢复选项并作为选择题显示；「拆分为单体」第一次点击即可正确显示选项。",
+  "date": "2026-12-31T09:51:12Z",
+  "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.17.0/suizhi-0.17.0-windows-amd64.tar.gz",
+  "size": 117656630,
+  "signature": "wzfq1nDfhhC8xt8VQzV8/H7D4kOiqkXFCQnW2Va5NwxbyK0/Xqomn5R8E2BSm+XyuQIglnlHVei5NUQqtEKwCA==",
   "deltas": [
     {
+      "from": "0.16.1",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.17.0/suizhi-0.16.1-to-0.17.0-windows-amd64.delta",
+      "size": 2084334,
+      "signature": "ZPy5Uz6GxV0ck1YxAiUjEvufGV28wVuhZXWTcww5Cr418F164JfKHbqEJn4EYUSkndXM8iwh7633kMFufkGMCw=="
+    },
+    {
       "from": "0.16.0",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.16.1/suizhi-0.16.0-to-0.16.1-windows-amd64.delta",
-      "size": 72038339,
-      "signature": "bLzQE+QauyyDb0L0GSWOcp6VhHn9mVTZfeL/bD7xfJYoPEf5y4Fd1ANqJhsvdVoNY8vy4y8FJrFiZBbiRh4JBA=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.17.0/suizhi-0.16.0-to-0.17.0-windows-amd64.delta",
+      "size": 72551050,
+      "signature": "bpKFhRU+BPpoui2Kcr/R5YP5W8ZvHyql1I8whmDpiBqYF/cOPd2+uf9ca2ZoHSo9262rZpVm0Q/T1FjiyIb/Dg=="
     },
     {
       "from": "0.15.1",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.16.1/suizhi-0.15.1-to-0.16.1-windows-amd64.delta",
-      "size": 51138305,
-      "signature": "+sstOkpaueAR9SRDpJ8FKKKiDt7OA+3BYuiPZyY4os/VXb28ne9+piB/ZQEMF+mwKmuVecNwpRC9lhmLtGh7CQ=="
-    },
-    {
-      "from": "0.15.0",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.16.1/suizhi-0.15.0-to-0.16.1-windows-amd64.delta",
-      "size": 68784043,
-      "signature": "h6uJqlHZmsP2fXJbDFNWUcvVKNWOsHV8Z1SGz1haoTinTKuhmvs3hVRdJufRjSfDJPvgzuVevY6AJ69RXIOkAg=="
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.17.0/suizhi-0.15.1-to-0.17.0-windows-amd64.delta",
+      "size": 51147071,
+      "signature": "1oXAljVcseIWuvTeubx/kZiJa3QdbZPnrkvESyqO4yQ6U87OlnCWle7EH/6augQpmpM3oNXUvTVAp7Pcis0rBw=="
     }
   ],
   "previous": [
+    {
+      "version": "0.16.1",
+      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.16.1/suizhi-0.16.1-windows-amd64.tar.gz",
+      "size": 117673200,
+      "signature": "6kGqpAh3RuuavRPeeGyVYDHXdvKfi9XPzmvfA6gzCMk3/BC2EX6RmE9hsHxy5vrGHq0KVGyVxlliO8+brLU/Dg=="
+    },
     {
       "version": "0.16.0",
       "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.16.0/suizhi-0.16.0-windows-amd64.tar.gz",
       "size": 48250922,
       "signature": "s9DoD5l7Iu3GTTmVfmUUrEzFcuCawHaor9xzt+iNQKuUEhyUb1VGs5BfhVIA1N7jrtW/GxuwSQpW+ESu9n6CAQ=="
-    },
-    {
-      "version": "0.15.1",
-      "url": "https://github.com/tabortao/SuiZhi/releases/download/v0.15.1/suizhi-0.15.1-windows-amd64.tar.gz",
-      "size": 69647142,
-      "signature": "RgWh+oPN0Ytth+ftBpGxw3xdzsTBc5Tr6RXgarzXE+TMnD2W01nXBrflgvs9rW72mAVgjIS0obGnaIdVaH/xBA=="
     }
   ]
 }
